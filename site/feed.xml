@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>The New York Times Slant</title>
+    <link>https://nyt-slant.netlify.app/</link>
+    <description>All the news fit to spin.</description>
+    <language>en-us</language>
+    <item>
+      <title>The New York Times Slant — Saturday, December 26, 2026</title>
+      <link>https://nyt-slant.netlify.app/editions/2026-12-26.html</link>
+      <guid isPermaLink="true">https://nyt-slant.netlify.app/editions/2026-12-26.html</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality; Rubio Finds in History a Blueprint for a New U.S. Imperialism; Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities; Judge Orders ICE to Stop Hiding Detainees’ Locations; How Trump Found a U.N. Partner for His Deportation Campaign; Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid; G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push</description>
+    </item>
+  </channel>
+</rss>

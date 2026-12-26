@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-26",
+  "edition_label": "Saturday, December 26, 2026",
+  "edition_number": 1,
+  "sources_checked": [
+    "NYT Homepage (RSS)",
+    "NYT Politics (RSS)",
+    "NYT U.S. (RSS)"
+  ],
+  "intro": "Seven New York Times political stories from the past few days, drawn from the Homepage, Politics and U.S. feeds. Each gets a straight summary of what happened, then a breakdown of how the Times framed it.",
+  "stories": [
+    {
+      "headline": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+      "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "section": "Politics",
+      "feeds": [
+        "Politics",
+        "U.S."
+      ],
+      "published": "December 25, 2026",
+      "byline": "Katie Rogers",
+      "deck": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+      "facts": "Katie Rogers reports on President Trump’s three-week working vacation at Mar-a-Lago. During the stay he signed a bipartisan farm bill, held an event for the Trump Accounts program, took part in the NORAD Santa Tracker calls on Christmas Eve, and hosted Israeli Prime Minister Gadi Eisenkot. He told reporters he intends to sign a bipartisan bill tightening semiconductor export controls, and he said he has veto power over the Democratic-controlled Congress that takes over in January but would rather negotiate. The story notes that congressional investigations of his administration are expected next year.",
+      "slant": [
+        "The headline sorts the world into two places: “Washington’s Reality” and Mar-a-Lago, which sits “outside” it. The first line makes the same move: “There is reality, and then there is Mar-a-Lago.” Before any fact arrives, the reader has been told the president is living somewhere unreal.",
+        "The print and syndicated headline goes further: “Inside the cosseted world of Mar-a-Lago, Trump holds Washington realities at bay.” “Cosseted” is the writer’s judgment, not a reported fact.",
+        "The deck says Trump spent the holiday “airing grievances about the praise he feels he is owed.” That is motive-reading. He complained he doesn’t “get credit for what we do.” The Times translated that into a claim about what he feels he deserves.",
+        "Then comes the set dressing: “influencers, gadflies and Cabinet officials waiting to applaud him,” speed painters, violists, opera singers, “stuffed elves riding robot lawn mowers.” Mar-a-Lago becomes “the gilded citadel of Trump’s movement,” and its rooms “sets where Trump can act out a version of his presidency.” Tractors at the farm-bill signing were “strategically placed.” The scene is written as theater.",
+        "A parenthetical breaks in to note a social media post from earlier in the week, a cartoon graveyard of Republican critics, and adds that one of those critics, former Sen. Ben Sasse, “is a terminal cancer patient.” It has nothing to do with the vacation. It is there to leave a mark.",
+        "The outside voices are critics. Unnamed “allies of Trump worry that the president does not seem to be grasping the extent of what awaits him.” Republican strategist Doug Heye mocks “whatever Kool-Aid they’ll be drinking at Mar-a-Lago on New Year’s.” No one who spent the week with the president is quoted defending how he spent it."
+      ]
+    },
+    {
+      "headline": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "section": "Politics",
+      "feeds": [
+        "Politics",
+        "U.S."
+      ],
+      "published": "December 26, 2026",
+      "byline": "Edward Wong",
+      "deck": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
+      "facts": "Edward Wong examines a series of speeches Secretary of State Marco Rubio gave this year, including one on Pnyx hill in Athens on Oct. 7, and how they frame the Trump administration’s foreign policy. The article ties that framing to the war against Iran, threats to annex Greenland and Canada, and what the president has called “our conquest of Venezuela.” Rubio is also the White House national security adviser.",
+      "slant": [
+        "“Imperialism” is the Times’s word, and the headline presents it as a finding: Rubio “finds” a “blueprint” for it. Nothing in the headline or deck indicates Rubio used the term himself.",
+        "The headline changed as the story traveled. The web headline names imperialism. The version carried in print and on some syndication sites reads “To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong.” Another version reads “Rubio, the Top Diplomat, Embraces Imperial Power Over Talk.” Three headlines, one theme: empire.",
+        "The deck says Rubio promotes the idea that Western nations “can act only if they take pride in their histories of conquest and expansion.” “Only if” turns an argument about national confidence into a precondition, and “conquest and expansion” supplies the menace.",
+        "The opening, as quoted by Political Wire, says the administration “has embraced a view of history that endorses the uncaged wielding of imperial power.” “Uncaged” is a loaded verb. It describes power as an animal let loose.",
+        "The same passage says Rubio “has framed the administration’s aggressive drive in grandiose and classical terms.” “Grandiose” is a sneer at the rhetoric, delivered by the narrator.",
+        "A note on scope: the Times article is paywalled, so this breakdown sticks to the headlines, the deck and the opening paragraphs as quoted by Political Wire. It does not make claims about parts of the article we could not read."
+      ]
+    },
+    {
+      "headline": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+      "section": "Politics",
+      "feeds": [
+        "Politics",
+        "U.S."
+      ],
+      "published": "December 24, 2026",
+      "byline": "Zolan Kanno-Youngs and Hamed Aleaziz",
+      "deck": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
+      "facts": "The State Department issued an order paving the way for deportation of more than 4,400 Somali refugees who came through the U.S. refugee program but have not yet received green cards. The White House said Secretary of State Marco Rubio determined the group presented “serious adverse foreign policy consequences,” and that refugees who leave voluntarily would be offered $3,000. A federal judge in Boston temporarily blocked the order on Dec. 23 while a legal challenge proceeds. The State Department cited “heightened terrorism concerns” and “rampant” fraud concerns. The story recounts Trump’s past statements about Somali immigrants and notes that the vast majority of the roughly 260,000 people of Somali heritage in the U.S. are citizens.",
+      "slant": [
+        "The headline states the conclusion: the policy “Shows How He Targets Nationalities.” That is the reporters’ thesis, written as a news headline.",
+        "The deck adds “wall off entire communities” and an “aggressive immigration overhaul.” Both are the paper’s language.",
+        "The story sets up the administration’s stated rationale, going after the “worst of the worst,” and knocks it down with a “But”: Trump’s “unrelenting focus on people of Somali descent shows his willingness to target entire nationalities.” The verdict comes in paragraph two.",
+        "The administration’s security argument gets little room. The State Department cited terrorism and fraud concerns. The story answers the terrorism point itself, noting refugees are screened by U.S. national security agencies, and faults the department for not saying how many of the 4,400 had been investigated or convicted. DHS pointed to six arrests. Those answers may be fair. But they come from the reporters, while the case against the policy comes from a long list of named critics.",
+        "That list: a Columbia law professor on “collectively punishing” nationalities, a Minneapolis imam on being “scapegoated,” historian Allen Lichtman calling it “an escalation and a racist targeting,” advocacy groups comparing it to Japanese American internment, and the U.N. human rights chief. No independent voice defends the policy.",
+        "The White House is described as not responding “directly” to the discrimination charge and declining “to provide evidence of a security risk that could be posed by an entire nationality.” The story sets the test and then reports that the administration failed it."
+      ]
+    },
+    {
+      "headline": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+      "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
+      "section": "U.S.",
+      "feeds": [
+        "U.S."
+      ],
+      "published": "December 24, 2026",
+      "byline": "Mattathias Schwartz",
+      "deck": "Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.",
+      "facts": "Judge Allison D. Burroughs of the Federal District Court in Massachusetts issued a temporary order requiring ICE to restore the locations of detainees with final deportation orders to its online detainee locator while a lawsuit proceeds. ICE began removing those detainees from the locator in September. The judge noted the agency had shared that information “for more than a decade” and wrote that government lawyers “have offered no explanation for why the change was made.” The plaintiff groups said the change affected more than 20,000 people. DHS has said detainees have “several ways” to communicate with family and lawyers.",
+      "slant": [
+        "“Hiding” is the plaintiffs’ word, and the headline adopts it as the Times’s own. The ruling found that ICE removed the information and never explained why. It did not establish intent to hide.",
+        "The story repeats the plaintiffs’ phrase “mass disappearance,” in quotation marks but without a counterweight in the same breath.",
+        "The government’s side does appear. It argued the change was a “revision” not subject to judicial review and that location information could be obtained elsewhere. DHS said detainees have “several ways” to reach family and lawyers. Those points sit well down in the story, after the ruling and the plaintiffs’ claims.",
+        "The story calls the order “the second blow to the administration’s policies in two days” from Massachusetts, “a destination for legal challenges to the Trump White House.” That is scorekeeping language.",
+        "The deck gives the floor to “lawyers for the detainees.” Their complaint is a legitimate part of the story. It is also the only perspective in the summary readers see before clicking."
+      ]
+    },
+    {
+      "headline": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "section": "World",
+      "feeds": [
+        "Politics"
+      ],
+      "published": "December 24, 2026",
+      "byline": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega",
+      "deck": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+      "facts": "The Times reports that the Trump administration awarded tens of millions of dollars to the International Organization for Migration, a U.N. agency, to help handle immigrants the U.S. deported to third countries, including Panama and the Central African Republic. More than a dozen deportees told the Times that agency officials pressured them to return to their home countries. The agency said it repatriates people only with consent and after counseling and screening, and that “accepting funding to help people is not an endorsement of the policy.” Some deportees said they were grateful for the agency’s help with food, housing and transportation. The State Department said implementing the administration’s immigration policies “is a top priority.”",
+      "slant": [
+        "This is a reported investigation built on documents, recordings and interviews, and the deportees’ accounts are real reporting. The framing still leans hard.",
+        "The headline calls it Trump’s “deportation campaign,” and says he “found a U.N. partner,” as if a humanitarian agency had been recruited into the effort.",
+        "The story says the U.S. sends immigrants to third countries and “leaves it to the UN and host governments — some of which have histories of human rights abuse — to figure out what happens next.” The dash is the writers’ editorial aside.",
+        "“Returning to their home countries, deportees said in interviews, was anything but voluntary.” The sentence is built on the interviews, then delivered in the narrator’s voice.",
+        "The responses are there: the agency’s statement, career diplomats who argue it is better to have the agency involved, and a deportee who said “They gave me a phone. I never expected that.” They are surrounded by accounts of pressure, threats and bad conditions, and by critics who say the agency is “operationalizing and legitimizing” the policy."
+      ]
+    },
+    {
+      "headline": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+      "section": "Politics",
+      "feeds": [
+        "Homepage",
+        "Politics",
+        "U.S."
+      ],
+      "published": "December 26, 2026",
+      "byline": "Michael Gold",
+      "deck": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.",
+      "facts": "Michael Gold reports that discharge petitions, which let a majority of House members force a bill to the floor over the speaker’s objection, succeeded nine times this Congress. That compares with four successes between 1995 and 2024, and it is the most of any Congress since the current rules were set in 1935. The measures included bills to release the Epstein files, protect a group of Haitian immigrants from deportation, and restore expired Affordable Care Act subsidies. Speaker Mike Johnson opposed the tactic. With Democrats holding 260 seats next year, Republicans will have a harder time using it.",
+      "slant": [
+        "The deck splits one act into two labels. Republicans who signed the petitions are “rogue Republicans.” Democrats who signed the same petitions are “determined Democrats.” Breaking with leadership is defiance on one side and resolve on the other.",
+        "“Commandeered the House floor” describes a procedure written into House rules as a takeover.",
+        "The headline says the G.O.P. “Tried to Avoid” the votes. A speaker deciding what reaches the floor is doing the job. “Avoid” makes it sound like dodging.",
+        "The story says this Congress was shaped by Johnson’s “minimalist view of his own chamber’s independence and his adherence to Mr. Trump’s agenda.” That is a judgment about the speaker, delivered as background.",
+        "To be fair, the piece is largely a procedural explainer, and the numbers are the news. The tilt is in the labels."
+      ]
+    },
+    {
+      "headline": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+      "section": "Politics",
+      "feeds": [
+        "Homepage",
+        "Politics",
+        "U.S."
+      ],
+      "published": "December 26, 2026",
+      "byline": "Bayliss Wagner",
+      "deck": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
+      "facts": "Bayliss Wagner reports on a debate inside the Republican Party after midterm losses driven by voter frustration over the cost of living: whether to stick with President Trump’s populist approach or return to the smaller-government, free-market policies the party long favored. Vice President JD Vance has argued Republicans must do more for the working class and has pointed to proposals such as capping credit-card interest rates and lowering drug prices. Senators including Tom Cotton, Ted Cruz and Rand Paul, along with former Vice President Mike Pence and former Gov. Chris Christie, are identified with the free-market wing. Both sides are positioning ahead of the 2028 nomination.",
+      "slant": [
+        "The deck casts one faction as the rightful owners who were pushed aside: “old-school, small-government Republicans” were “marginalized during the Trump era” and now hope “to wrest back influence.” “Wrest back” implies something was taken from them.",
+        "The story is a real policy debate, and it quotes both wings. The tilt shows up in how the narrator closes the argument.",
+        "Near the end, the Times writes that fiscally conservative Republicans could struggle to repackage “a 40-year-old political philosophy — one that the party’s voters have repeatedly rejected in favor of Trump’s approach.” That is the paper settling which side the voters have chosen.",
+        "Sen. Bernie Sanders, a Democrat, is brought in to judge Vance’s populism: “good politics” but “empty rhetoric.” A story about an argument inside the Republican Party hands a verdict to the leader of the other party’s left.",
+        "Vance’s tiebreaking vote for the 2025 domestic policy law is introduced through critics: “Left-wing populists have argued that Vance is no friend of the working class,” and the law is described as one they “criticized” as “a tax break for the rich” that is expected to cut Medicaid. The criticism is attributed, but it is the frame the reader gets for his record.",
+        "The closing quote from Scott Lincicome of the Cato Institute says the best outlook for the Reagan wing is that Vance “wins in a cakewalk and then gets crushed in the general.” It is a quote, and it is also the note the story chooses to leave hanging."
+      ]
+    }
+  ]
+}
