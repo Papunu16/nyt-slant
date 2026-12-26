@@ -5,10 +5,11 @@
   "sources_checked": [
     "NYT Homepage (RSS)",
     "NYT Politics (RSS)",
-    "NYT U.S. (RSS)"
+    "NYT U.S. (RSS)",
+    "NYT sitemaps and syndicated copies for earlier coverage"
   ],
-  "intro": "Seven New York Times political stories from the past few days, drawn from the Homepage, Politics and U.S. feeds. Each gets a straight summary of what happened, then a breakdown of how the Times framed it.",
-  "stories": [
+  "intro": "Ten analyses in two columns. On the left, five current Times stories with slant against Trump and the GOP. On the right, five cases of how the Times has treated Democrats and progressive causes. Each gets a straight summary of the facts, then a breakdown of the framing.",
+  "against_gop": [
     {
       "headline": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
       "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
@@ -28,27 +29,12 @@
         "Then comes the set dressing: “influencers, gadflies and Cabinet officials waiting to applaud him,” speed painters, violists, opera singers, “stuffed elves riding robot lawn mowers.” Mar-a-Lago becomes “the gilded citadel of Trump’s movement,” and its rooms “sets where Trump can act out a version of his presidency.” Tractors at the farm-bill signing were “strategically placed.” The scene is written as theater.",
         "A parenthetical breaks in to note a social media post from earlier in the week, a cartoon graveyard of Republican critics, and adds that one of those critics, former Sen. Ben Sasse, “is a terminal cancer patient.” It has nothing to do with the vacation. It is there to leave a mark.",
         "The outside voices are critics. Unnamed “allies of Trump worry that the president does not seem to be grasping the extent of what awaits him.” Republican strategist Doug Heye mocks “whatever Kool-Aid they’ll be drinking at Mar-a-Lago on New Year’s.” No one who spent the week with the president is quoted defending how he spent it."
-      ]
-    },
-    {
-      "headline": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-      "section": "Politics",
-      "feeds": [
-        "Politics",
-        "U.S."
       ],
-      "published": "December 26, 2026",
-      "byline": "Edward Wong",
-      "deck": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
-      "facts": "Edward Wong examines a series of speeches Secretary of State Marco Rubio gave this year, including one on Pnyx hill in Athens on Oct. 7, and how they frame the Trump administration’s foreign policy. The article ties that framing to the war against Iran, threats to annex Greenland and Canada, and what the president has called “our conquest of Venezuela.” Rubio is also the White House national security adviser.",
-      "slant": [
-        "“Imperialism” is the Times’s word, and the headline presents it as a finding: Rubio “finds” a “blueprint” for it. Nothing in the headline or deck indicates Rubio used the term himself.",
-        "The headline changed as the story traveled. The web headline names imperialism. The version carried in print and on some syndication sites reads “To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong.” Another version reads “Rubio, the Top Diplomat, Embraces Imperial Power Over Talk.” Three headlines, one theme: empire.",
-        "The deck says Rubio promotes the idea that Western nations “can act only if they take pride in their histories of conquest and expansion.” “Only if” turns an argument about national confidence into a precondition, and “conquest and expansion” supplies the menace.",
-        "The opening, as quoted by Political Wire, says the administration “has embraced a view of history that endorses the uncaged wielding of imperial power.” “Uncaged” is a loaded verb. It describes power as an animal let loose.",
-        "The same passage says Rubio “has framed the administration’s aggressive drive in grandiose and classical terms.” “Grandiose” is a sneer at the rhetoric, delivered by the narrator.",
-        "A note on scope: the Times article is paywalled, so this breakdown sticks to the headlines, the deck and the opening paragraphs as quoted by Political Wire. It does not make claims about parts of the article we could not read."
+      "sources": [
+        {
+          "label": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+          "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html"
+        }
       ]
     },
     {
@@ -70,6 +56,12 @@
         "The administration’s security argument gets little room. The State Department cited terrorism and fraud concerns. The story answers the terrorism point itself, noting refugees are screened by U.S. national security agencies, and faults the department for not saying how many of the 4,400 had been investigated or convicted. DHS pointed to six arrests. Those answers may be fair. But they come from the reporters, while the case against the policy comes from a long list of named critics.",
         "That list: a Columbia law professor on “collectively punishing” nationalities, a Minneapolis imam on being “scapegoated,” historian Allen Lichtman calling it “an escalation and a racist targeting,” advocacy groups comparing it to Japanese American internment, and the U.N. human rights chief. No independent voice defends the policy.",
         "The White House is described as not responding “directly” to the discrimination charge and declining “to provide evidence of a security risk that could be posed by an entire nationality.” The story sets the test and then reports that the administration failed it."
+      ],
+      "sources": [
+        {
+          "label": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html"
+        }
       ]
     },
     {
@@ -89,6 +81,12 @@
         "The government’s side does appear. It argued the change was a “revision” not subject to judicial review and that location information could be obtained elsewhere. DHS said detainees have “several ways” to reach family and lawyers. Those points sit well down in the story, after the ruling and the plaintiffs’ claims.",
         "The story calls the order “the second blow to the administration’s policies in two days” from Massachusetts, “a destination for legal challenges to the Trump White House.” That is scorekeeping language.",
         "The deck gives the floor to “lawyers for the detainees.” Their complaint is a legitimate part of the story. It is also the only perspective in the summary readers see before clicking."
+      ],
+      "sources": [
+        {
+          "label": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+          "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html"
+        }
       ]
     },
     {
@@ -108,6 +106,12 @@
         "The story says the U.S. sends immigrants to third countries and “leaves it to the UN and host governments — some of which have histories of human rights abuse — to figure out what happens next.” The dash is the writers’ editorial aside.",
         "“Returning to their home countries, deportees said in interviews, was anything but voluntary.” The sentence is built on the interviews, then delivered in the narrator’s voice.",
         "The responses are there: the agency’s statement, career diplomats who argue it is better to have the agency involved, and a deportee who said “They gave me a phone. I never expected that.” They are surrounded by accounts of pressure, threats and bad conditions, and by critics who say the agency is “operationalizing and legitimizing” the policy."
+      ],
+      "sources": [
+        {
+          "label": "How Trump Found a U.N. Partner for His Deportation Campaign",
+          "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html"
+        }
       ]
     },
     {
@@ -129,28 +133,146 @@
         "The headline says the G.O.P. “Tried to Avoid” the votes. A speaker deciding what reaches the floor is doing the job. “Avoid” makes it sound like dodging.",
         "The story says this Congress was shaped by Johnson’s “minimalist view of his own chamber’s independence and his adherence to Mr. Trump’s agenda.” That is a judgment about the speaker, delivered as background.",
         "To be fair, the piece is largely a procedural explainer, and the numbers are the news. The tilt is in the labels."
+      ],
+      "sources": [
+        {
+          "label": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
+        }
+      ]
+    }
+  ],
+  "toward_democrats": [
+    {
+      "headline": "Before the Debate, Biden’s Decline Was Framed as a Story About Misleading Videos",
+      "topic": "Soft-pedaling Biden’s decline (2023–2024)",
+      "url": "https://www.nytimes.com/2024/06/21/us/politics/biden-age-videos.html",
+      "section": "U.S. / Politics",
+      "published": "June 21, 2024",
+      "byline": "Katie Glueck, Tiffany Hsu and Ang Li",
+      "sources": [
+        {
+          "label": "Biden Battles Age Doubts and a Trail of Misleading Videos (online headline: “How Misleading Videos Are Trailing Biden as He Battles Age Doubts”), June 21, 2024",
+          "url": "https://www.nytimes.com/2024/06/21/us/politics/biden-age-videos.html"
+        },
+        {
+          "label": "A Raspy Biden Struggles in Prime Time, June 27, 2024",
+          "url": "https://www.nytimes.com/2024/06/27/us/politics/biden-debate-performance.html"
+        },
+        {
+          "label": "Editorial: To Serve His Country, President Biden Should Leave the Race, June 28, 2024",
+          "url": "https://www.nytimes.com/2024/06/28/opinion/biden-election-debate-trump.html"
+        }
+      ],
+      "facts": "A week before the June 27, 2024 debate, the Times published “Biden Battles Age Doubts and a Trail of Misleading Videos,” which ran online as “How Misleading Videos Are Trailing Biden as He Battles Age Doubts.” Its summary said a flurry of recent clips, “many of them edited or lacking context,” laid bare Biden’s challenge in persuading voters he had the energy for a second term. At the debate, Biden struggled, and the Times reported that he had inflamed concerns about his age and mental acuity. The next day the editorial board called on him to leave the race, writing that voters “cannot be expected to ignore what was instead plain to see: Biden is not the man he was four years ago.”",
+      "slant": [
+        "On June 21, 2024, the story readers saw online was headlined “How Misleading Videos Are Trailing Biden as He Battles Age Doubts.” The frame was the videos, not the doubts.",
+        "The summary said the clips were “many of them edited or lacking context.” The story did note that some clips were “simply brief, unedited clips of an octogenarian president who is an uneven public speaker.” But that line sat well below an opening built around a “distorted, online version of himself.”",
+        "The story treated the G7 clip, in which Biden appeared to wander off, as one that “lacked important context,” explaining that he was greeting paratroopers. It quoted former Rep. Adam Kinzinger, a Republican supporting Biden, saying viewers who saw only the clips would think “there’s something wrong.” It quoted the Biden campaign saying Republicans were “distorting footage.”",
+        "Six days later came the debate. The Times’s own report, “A Raspy Biden Struggles in Prime Time,” said Biden “needed to calm concerns about his age and mental acuity. Instead, he inflamed them.” The next day the editorial board said he should leave the race.",
+        "National Review’s Philip Klein later compared the June 21 story with post-debate coverage. On June 21, he wrote, the Times described a clip of Biden being escorted out of an event by Jill Biden as one where “a longer video showed” him greeting veterans first. After the debate, the Times wrote that Biden “seemed confused at points during a D-Day anniversary ceremony” and “appeared to freeze up” at a Juneteenth celebration. Klein’s conclusion: some of the same incidents were “misleading” before the debate and “evidence of decline” after it.",
+        "That is the soft-pedal. The concerns were real enough for the editorial board to act on within days. A week earlier, the news story’s headline told readers the problem was the videos."
       ]
     },
     {
-      "headline": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
-      "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-      "section": "Politics",
-      "feeds": [
-        "Homepage",
-        "Politics",
-        "U.S."
+      "headline": "A Progressive Wins the Primary, and the Times Publishes the Case for Taking Notes",
+      "topic": "Favorable framing of progressive candidates in primaries",
+      "url": "https://www.nytimes.com/2025/06/25/opinion/zohran-mamdani-democratic-party.html",
+      "section": "Opinion",
+      "published": "June 25, 2025",
+      "byline": "Rebecca Kirszner Katz",
+      "sources": [
+        {
+          "label": "Opinion guest essay: Democratic Leaders Tried to Crush Zohran Mamdani. They Should Have Been Taking Notes., June 25, 2025",
+          "url": "https://www.nytimes.com/2025/06/25/opinion/zohran-mamdani-democratic-party.html"
+        },
+        {
+          "label": "A New Political Star Emerges Out of a Fractured Democratic Party, June 25, 2025",
+          "url": "https://www.nytimes.com/2025/06/25/nyregion/democratic-party-zohran-mamdani.html"
+        }
       ],
-      "published": "December 26, 2026",
-      "byline": "Bayliss Wagner",
-      "deck": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
-      "facts": "Bayliss Wagner reports on a debate inside the Republican Party after midterm losses driven by voter frustration over the cost of living: whether to stick with President Trump’s populist approach or return to the smaller-government, free-market policies the party long favored. Vice President JD Vance has argued Republicans must do more for the working class and has pointed to proposals such as capping credit-card interest rates and lowering drug prices. Senators including Tom Cotton, Ted Cruz and Rand Paul, along with former Vice President Mike Pence and former Gov. Chris Christie, are identified with the free-market wing. Both sides are positioning ahead of the 2028 nomination.",
+      "facts": "Zohran Mamdani, a democratic socialist state assemblyman, beat former Gov. Andrew Cuomo in the June 2025 Democratic primary for New York City mayor. The day after, the Times published a guest essay by Rebecca Kirszner Katz headlined “Democratic Leaders Tried to Crush Zohran Mamdani. They Should Have Been Taking Notes.” Its summary: “Democratic leaders have a curiosity problem, and it’s losing them elections.” A news story the same day, “A New Political Star Emerges Out of a Fractured Democratic Party,” said Mamdani’s emergence “is likely to divide national Democrats.”",
       "slant": [
-        "The deck casts one faction as the rightful owners who were pushed aside: “old-school, small-government Republicans” were “marginalized during the Trump era” and now hope “to wrest back influence.” “Wrest back” implies something was taken from them.",
-        "The story is a real policy debate, and it quotes both wings. The tilt shows up in how the narrator closes the argument.",
-        "Near the end, the Times writes that fiscally conservative Republicans could struggle to repackage “a 40-year-old political philosophy — one that the party’s voters have repeatedly rejected in favor of Trump’s approach.” That is the paper settling which side the voters have chosen.",
-        "Sen. Bernie Sanders, a Democrat, is brought in to judge Vance’s populism: “good politics” but “empty rhetoric.” A story about an argument inside the Republican Party hands a verdict to the leader of the other party’s left.",
-        "Vance’s tiebreaking vote for the 2025 domestic policy law is introduced through critics: “Left-wing populists have argued that Vance is no friend of the working class,” and the law is described as one they “criticized” as “a tax break for the rich” that is expected to cut Medicaid. The criticism is attributed, but it is the frame the reader gets for his record.",
-        "The closing quote from Scott Lincicome of the Cato Institute says the best outlook for the Reagan wing is that Vance “wins in a cakewalk and then gets crushed in the general.” It is a quote, and it is also the note the story chooses to leave hanging."
+        "The guest essay’s headline casts the party establishment as the aggressor and Mamdani as the lesson: leaders “Tried to Crush” him and “Should Have Been Taking Notes.” That is advocacy, published on the Opinion page the day after his win.",
+        "The summary line turns one primary result into a verdict on the national party: Democratic leaders “have a curiosity problem, and it’s losing them elections.”",
+        "The news story’s headline, “A New Political Star Emerges,” gives the winner the star treatment. Its summary is more measured, saying his rise “is likely to divide national Democrats, who are already torn about what the party should stand for.”",
+        "This is Opinion, not the news report, and guest essays argue a point of view by design. The question is which points of view get the platform at the moment of victory. Nine days earlier, the editorial board had told voters Mamdani did not “deserve a spot on New Yorkers’ ballots.” Both ran in the same Opinion section. The difference is that the board’s warning came before the votes were counted, and the celebration came after.",
+        "A note on scope: the essay is paywalled, so this breakdown relies on its headline, its summary and the timing of publication, not on a reading of the full text."
+      ]
+    },
+    {
+      "headline": "On Mamdani, the Times Argued With Itself, and the Editorial Board Went First",
+      "topic": "Editorial and news treatment of Zohran Mamdani (2025)",
+      "url": "https://www.nytimes.com/2025/06/16/opinion/new-york-mayor-election-advice.html",
+      "section": "Opinion",
+      "published": "June 16, 2025",
+      "byline": "The Editorial Board",
+      "sources": [
+        {
+          "label": "Editorial: Our Advice to Voters in a Vexing Race for New York Mayor, June 16, 2025",
+          "url": "https://www.nytimes.com/2025/06/16/opinion/new-york-mayor-election-advice.html"
+        },
+        {
+          "label": "Opinion guest essay: Democratic Leaders Tried to Crush Zohran Mamdani. They Should Have Been Taking Notes., June 25, 2025",
+          "url": "https://www.nytimes.com/2025/06/25/opinion/zohran-mamdani-democratic-party.html"
+        },
+        {
+          "label": "Bret Stephens: Why Mamdani Frightens Jews Like Me, Oct. 21, 2025",
+          "url": "https://www.nytimes.com/2025/10/21/opinion/zohran-mamdani-israel-gaza-jewish.html"
+        }
+      ],
+      "facts": "On June 16, 2025, a week before the Democratic mayoral primary, the Times editorial board published “Our Advice to Voters in a Vexing Race for New York Mayor.” The board said it was not endorsing a candidate. It wrote: “We do not believe that Mr. Mamdani deserves a spot on New Yorkers’ ballots. His experience is too thin, and his agenda reads like a turbocharged version of Mr. de Blasio’s dismaying mayoralty.” Of Cuomo, it wrote: “we have serious objections to his ethics and conduct, even if he would be better for New York’s future than Mr. Mamdani.” Mamdani won the primary on June 24 and the general election in November.",
+      "slant": [
+        "Start with what the record shows: on Mamdani, the Times did not speak with one voice, and its editorial board was hostile to him.",
+        "The board had stopped making endorsements in local races. It weighed in anyway, and the advice was aimed at one candidate: voters should not give Mamdani “a spot on New Yorkers’ ballots.”",
+        "The language was dismissive. His agenda was “a turbocharged version of Mr. de Blasio’s dismaying mayoralty.” He “wants the government to operate grocery stores, as if customer service and retail sales were strengths of the public sector,” as quoted by amNewYork. Cuomo, who resigned as governor after sexual harassment allegations, which he denied, was judged “better for New York’s future than Mr. Mamdani.”",
+        "The Opinion section later made room for the other side. The June 25 guest essay said Democratic leaders who tried to crush Mamdani “Should Have Been Taking Notes.” In October, Bret Stephens wrote “Why Mamdani Frightens Jews Like Me,” describing “a candidate who stands out for his monomania, double standards and affinity for extremists.”",
+        "So the fair description is a split, not a single slant toward progressive causes. The institutional voice, the editorial board, told readers not to rank the progressive. Individual contributors argued it out afterward. Anyone claiming the Times carried Mamdani has to get past the board’s own words."
+      ]
+    },
+    {
+      "headline": "The Editorial Board’s Standing Advice to Democrats: Move to the Center",
+      "topic": "Repeated “move to the center” lecturing of Democrats",
+      "url": "https://www.nytimes.com/2025/10/20/opinion/moderation-strategy-democrat-republican-center.html",
+      "section": "Opinion",
+      "published": "October 20, 2025",
+      "byline": "The Editorial Board",
+      "sources": [
+        {
+          "label": "Editorial: America Still Has a Political Center, and It’s the Key to Winning (also published as “The Partisans Are Wrong: Moving to the Center Is the Way to Win”), Oct. 20, 2025",
+          "url": "https://www.nytimes.com/2025/10/20/opinion/moderation-strategy-democrat-republican-center.html"
+        }
+      ],
+      "facts": "On Oct. 20, 2025, the Times editorial board published “America Still Has a Political Center, and It’s the Key to Winning,” also published under the headline “The Partisans Are Wrong: Moving to the Center Is the Way to Win.” The board argued that candidates closer to the center, in both parties, “continue to fare better in most elections than those farther to the right or left.” It wrote that “there are no progressives in the mold of Alexandria Ocasio-Cortez or Bernie Sanders who represent a swing district or state,” and that the Democrats who win tough races “work hard to signal to voters that they are less progressive than their party.”",
+      "slant": [
+        "The headline picks a side in an argument inside the Democratic Party: “The Partisans Are Wrong.” The partisans it names include “some of the country’s highest-profile Democrats,” who “identify as democratic socialists.”",
+        "The board presents its conclusion as settled fact: “The evidence is vast.” It says left-wing Democrats and right-wing Republicans who argue for turning out the base “are wrong.”",
+        "The advice lands hardest on the left of the Democratic Party. Progressives are told that none of them wins swing seats, and that winners “signal to voters that they are less progressive than their party.”",
+        "Critics challenged the evidence. Adam Bonica, a Stanford political scientist, wrote that measures based on how voters actually perceive candidates show moderation has little or no significant advantage, and that using the editorial’s own data, Democrats would have gained zero additional seats by running more moderates in competitive seats. He also noted that the editorial counts Tammy Baldwin as a successful moderate, while Wisconsin voters perceive her as progressive. Those are his findings, not ours, but they are the context the editorial’s certainty leaves out.",
+        "This one is not a case of slant toward progressives. It is the opposite: the editorial board lecturing Democrats to move away from them. It belongs in this edition because it shows the board’s preference, and that preference shapes how the paper’s institutional voice treats the party’s left."
+      ]
+    },
+    {
+      "headline": "A Democrat Under Scrutiny, and an Accuser Who Says the Times Buried Her Evidence",
+      "topic": "Protective coverage of Democratic candidates under scrutiny",
+      "url": "https://www.nytimes.com/2026/06/04/us/politics/platner-maine-senate-girlfriends-relationships.html",
+      "section": "U.S. / Politics",
+      "published": "June 4, 2026",
+      "byline": "Katie Glueck and Lisa Lerer",
+      "sources": [
+        {
+          "label": "Several Women Who Dated Graham Platner Recall ‘Unsettling’ Behavior, June 4, 2026",
+          "url": "https://www.nytimes.com/2026/06/04/us/politics/platner-maine-senate-girlfriends-relationships.html"
+        }
+      ],
+      "facts": "On June 4, 2026, the Times published “Several Women Who Dated Graham Platner Recall ‘Unsettling’ Behavior,” about the Democratic Senate candidate in Maine. According to The Hill’s account of the story, several women described relationships as “unsettling” and “toxic.” One, Lyndsey Fifield, alleged that Platner twisted her arm behind her back, shoved her into a bedroom and held the door closed. The Times said it could not independently verify the claims around roughness. The story also included defenses of Platner from three other women who dated him, whose interviews TheWrap reported were arranged by his campaign. Platner said he had “too often self-medicated with alcohol and was far from a perfect boyfriend” and called characterizations beyond that “politically motivated.” In July, Politico reported that another former girlfriend, Jenny Racicot, said Platner had forced her to have sex despite her repeated objections. Platner called that allegation “categorically false.”",
+      "slant": [
+        "The Times broke a damaging story about a Democratic candidate. That counts in its favor, and it should be said first.",
+        "The dispute is about how the story was framed. Fifield later accused the paper of downplaying her account. She pointed to the line that the Times “could not corroborate” her story “despite talking to two of my friends,” and said the paper called two friends who could confirm the relationship but “simply did not call the other three,” according to National Review. She also said she gave reporters the names of former roommates and screenshots of texts, and that friends she confided in told the Times so.",
+        "TheWrap reported that Fifield asked why the story said “nobody could corroborate” when she had offered sources who could, and why it devoted “11 paragraphs” to her work history in Republican politics. Those are her allegations.",
+        "The story also gave space to three women who defended Platner, in interviews TheWrap reported were arranged by his campaign, and it noted Fifield’s conservative background.",
+        "The Times rejected the charge. Spokesman Charlie Stadtlander told National Review the article “brought to light a pattern of unsettling behavior by Graham Platner and included many of the details that women shared with us that were on the record and confirmable,” and that it “provided readers with context about what the women were and were not willing to share at the time.” He credited Politico with advancing “this public understanding with even more information.”",
+        "The later Politico report, with a sexual assault allegation, is what drove Democratic lawmakers to rescind endorsements. Readers can weigh the accuser’s account against the Times’s response. What is not in dispute is that the sharpest allegation came from somewhere else a month later."
       ]
     }
   ]

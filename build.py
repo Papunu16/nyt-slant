@@ -12,28 +12,34 @@ Reads every edition in editions/YYYY-MM-DD.json and writes plain HTML/CSS to sit
 
 Usage:
   python3 build.py            # build
-  python3 build.py --check    # build, then validate output (links, required sections)
+  python3 build.py --check    # build, then validate output (links, anchors, required sections)
 
-Edition JSON schema (editions/YYYY-MM-DD.json):
+Edition JSON schema (editions/YYYY-MM-DD.json), dual-column format:
 {
   "date": "YYYY-MM-DD",
   "edition_label": "Saturday, December 26, 2026",
   "edition_number": 1,
   "intro": "optional one-paragraph intro",
-  "stories": [
-    {
-      "headline": "Exact NYT headline",
-      "url": "https://www.nytimes.com/...",
-      "section": "Politics",
-      "feeds": ["Homepage", "Politics"],
-      "published": "December 26, 2026",
-      "byline": "Reporter Name",
-      "deck": "NYT summary line (optional)",
-      "facts": "Neutral TL;DR",
-      "slant": ["Paragraph 1", "Paragraph 2"]
-    }
-  ]
+  "against_gop": [ story, ... ],        # left column: "Slant Against Trump / GOP"
+  "toward_democrats": [ story, ... ]    # right column: "Slant Toward Democrats / Progressive Causes"
 }
+
+story:
+{
+  "headline": "Headline shown in the index and analysis (NYT headline for news stories)",
+  "url": "https://www.nytimes.com/...",          # primary source
+  "sources": [{"label": "...", "url": "https://www.nytimes.com/..."}],   # optional, defaults to url
+  "topic": "optional topic label",
+  "section": "Politics",
+  "feeds": ["Homepage", "Politics"],
+  "published": "December 26, 2026",
+  "byline": "Reporter Name",
+  "deck": "NYT summary line (optional)",
+  "facts": "Neutral TL;DR",
+  "slant": ["Paragraph 1", "Paragraph 2"]
+}
+
+Legacy format with a flat "stories" list is still supported (rendered as one list).
 No JavaScript. Standard library only.
 """
 import html
@@ -56,9 +62,28 @@ SITE_URL = "https://nyt-slant.netlify.app"
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
+SIDES = [
+    ("against_gop", "against", "Slant Against Trump / GOP"),
+    ("toward_democrats", "dems", "Slant Toward Democrats / Progressive Causes"),
+]
+
 
 def e(text):
     return html.escape(str(text), quote=True)
+
+
+def validate_story(path, s, where):
+    for key in ("headline", "url", "facts", "slant"):
+        if not s.get(key):
+            raise SystemExit(f"{path.name}: {where} missing '{key}'")
+    urls = [s["url"]] + [x.get("url", "") for x in s.get("sources") or []]
+    for u in urls:
+        if not str(u).startswith("https://www.nytimes.com/"):
+            raise SystemExit(f"{path.name}: {where} url is not an nytimes.com link: {u}")
+    if isinstance(s["slant"], str):
+        s["slant"] = [s["slant"]]
+    if not s.get("sources"):
+        s["sources"] = [{"label": s["headline"], "url": s["url"]}]
 
 
 def load_editions():
@@ -69,17 +94,25 @@ def load_editions():
         data = json.loads(path.read_text(encoding="utf-8"))
         if data.get("date") != path.stem:
             raise SystemExit(f"{path.name}: 'date' must match the filename")
-        stories = data.get("stories") or []
-        if not stories:
-            raise SystemExit(f"{path.name}: no stories")
-        for i, s in enumerate(stories, 1):
-            for key in ("headline", "url", "facts", "slant"):
-                if not s.get(key):
-                    raise SystemExit(f"{path.name}: story {i} missing '{key}'")
-            if not str(s["url"]).startswith("https://www.nytimes.com/"):
-                raise SystemExit(f"{path.name}: story {i} url is not an nytimes.com link: {s['url']}")
-            if isinstance(s["slant"], str):
-                s["slant"] = [s["slant"]]
+        if data.get("against_gop") or data.get("toward_democrats"):
+            data["_dual"] = True
+            total = 0
+            for key, _, _ in SIDES:
+                group = data.get(key) or []
+                for i, s in enumerate(group, 1):
+                    validate_story(path, s, f"{key} story {i}")
+                total += len(group)
+            if not total:
+                raise SystemExit(f"{path.name}: no stories")
+            data["_count"] = total
+        else:
+            data["_dual"] = False
+            stories = data.get("stories") or []
+            if not stories:
+                raise SystemExit(f"{path.name}: no stories")
+            for i, s in enumerate(stories, 1):
+                validate_story(path, s, f"story {i}")
+            data["_count"] = len(stories)
         editions.append(data)
     if not editions:
         raise SystemExit("No editions found in editions/")
@@ -111,7 +144,7 @@ def page(title, body, css_href, home_href, archive_href, description):
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{home_href}feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='%23dc2626' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 </head>
-<body>
+<body id="top">
 <div class="topbar">
   <div class="wrap">
     <span>Daily media analysis <span class="dot">&#9632;</span> Independent commentary</span>
@@ -146,58 +179,142 @@ def masthead(ed, home_href):
     <h1><a href="{home_href}">{e(SITE_NAME)}</a></h1>
     <p class="subhead">{e(SUBHEAD)}</p>
     <div class="edition-line">
-      {num_html}<strong>{e(label_for(ed))}</strong><span class="rule" aria-hidden="true"></span><span>{len(ed["stories"])} stories</span>
+      {num_html}<strong>{e(label_for(ed))}</strong><span class="rule" aria-hidden="true"></span><span>{ed["_count"]} analyses</span>
     </div>
   </div>
 </header>"""
 
 
-def story_html(i, s):
+def anchor(slug, i):
+    return f"story-{slug}-{i}"
+
+
+def index_html(ed):
+    cols = []
+    for key, slug, title in SIDES:
+        group = ed.get(key) or []
+        items = []
+        for i, s in enumerate(group, 1):
+            meta = " &middot; ".join(x for x in [e(s.get("section", "")), e(s.get("published", ""))] if x)
+            items.append(
+                f'<li><a href="#{anchor(slug, i)}"><span class="idx-num">{i:02d}</span>'
+                f'<span class="idx-text"><span class="idx-headline">{e(s["headline"])}</span>'
+                f'<span class="idx-meta">{meta}</span></span></a></li>'
+            )
+        cols.append(f"""    <div class="index-col side-{slug}">
+      <div class="index-col-head">
+        <h3>{e(title)}</h3>
+        <span class="index-count">{len(group)} stories</span>
+      </div>
+      <ol class="index-list">
+{chr(10).join(items)}
+      </ol>
+    </div>""")
+    intro = f'<p class="index-intro">{e(ed["intro"])}</p>' if ed.get("intro") else ""
+    return f"""<section class="today" id="todays-edition" aria-labelledby="today-title">
+  <div class="today-head">
+    <h2 id="today-title">In Today&rsquo;s Edition</h2>
+    <span class="today-rule" aria-hidden="true"></span>
+  </div>
+  {intro}
+  <div class="index-grid">
+{chr(10).join(cols)}
+  </div>
+</section>"""
+
+
+def sources_html(s):
+    srcs = s.get("sources") or []
+    if len(srcs) == 1:
+        u = srcs[0]["url"]
+        return f'<a class="source-link" href="{e(u)}" target="_blank" rel="noopener noreferrer">Read the original on nytimes.com &rarr;</a>'
+    items = "\n".join(
+        f'        <li><a href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(x["label"])}</a></li>' for x in srcs
+    )
+    return f"""<div class="sources">
+        <span class="sources-label">Sources on nytimes.com</span>
+        <ul>
+{items}
+        </ul>
+      </div>"""
+
+
+def story_html(slug, side_title, i, s, show_nyt_headline):
     feeds = s.get("feeds") or []
-    sec = s.get("section") or ""
-    if feeds:
-        sec_text = " &middot; ".join(e(f) for f in feeds)
-    else:
-        sec_text = e(sec)
+    sec_text = " &middot; ".join(e(f) for f in feeds) if feeds else e(s.get("section", ""))
     byline = f'<span class="byline">By {e(s["byline"])}</span>' if s.get("byline") else ""
+    topic = f'<p class="topic">Topic: {e(s["topic"])}</p>' if s.get("topic") else ""
     deck = ""
     if s.get("deck"):
         deck = f'<p class="deck"><span class="deck-label">NYT summary</span>{e(s["deck"])}</p>'
-    slant = "\n".join(f"      <p>{e(p)}</p>" for p in s["slant"])
-    return f"""  <article class="story" id="story-{i}">
-    <div class="story-meta">
-      <span class="story-num">{i:02d}</span>
-      <span class="sec">{sec_text}</span>
-      <span class="date">{e(s.get("published", ""))}</span>
-      {byline}
-    </div>
-    <div class="story-body">
-      <h2><a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["headline"])}</a></h2>
-      {deck}
-      <a class="source-link" href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">Read the original on nytimes.com &rarr;</a>
-      <div class="block facts">
-        <h3>The Facts</h3>
-        <p>{e(s["facts"])}</p>
+    if show_nyt_headline:
+        heading = f'<h3 class="story-title"><a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["headline"])}</a></h3>'
+    else:
+        heading = f'<h3 class="story-title">{e(s["headline"])}</h3>'
+    slant = "\n".join(f"        <p>{e(p)}</p>" for p in s["slant"])
+    return f"""    <article class="story side-{slug}" id="{anchor(slug, i)}">
+      <div class="story-meta">
+        <span class="story-num">{i:02d}</span>
+        <span class="sec">{sec_text}</span>
+        <span class="date">{e(s.get("published", ""))}</span>
+        {byline}
       </div>
-      <div class="block slant">
-        <h3>The Slant</h3>
+      <div class="story-body">
+        <p class="badge">{e(side_title)}</p>
+        {topic}
+        {heading}
+        {deck}
+        {sources_html(s)}
+        <div class="block facts">
+          <h4>The Facts</h4>
+          <p>{e(s["facts"])}</p>
+        </div>
+        <div class="block slant">
+          <h4>The Slant</h4>
 {slant}
+        </div>
+        <p class="back-link"><a href="#todays-edition">&uarr; Back to In Today&rsquo;s Edition</a></p>
       </div>
+    </article>"""
+
+
+def analyses_html(ed):
+    parts = []
+    for key, slug, title in SIDES:
+        group = ed.get(key) or []
+        if not group:
+            continue
+        show_nyt = slug == "against"
+        stories = "\n".join(story_html(slug, title, i, s, show_nyt) for i, s in enumerate(group, 1))
+        parts.append(f"""  <section class="side-group side-{slug}" id="group-{slug}" aria-label="{e(title)}">
+    <div class="side-head">
+      <h2>{e(title)}</h2>
+      <span class="side-count">{len(group)} analyses</span>
     </div>
-  </article>"""
+{stories}
+  </section>""")
+    return "\n".join(parts)
+
+
+def legacy_html(ed):
+    stories = "\n".join(story_html("against", "Slant Against Trump / GOP", i, s, True) for i, s in enumerate(ed["stories"], 1))
+    return f'<section class="side-group side-against">\n{stories}\n</section>'
 
 
 ABOUT = """<section class="about" id="about">
-  <div class="wrap" style="display:contents">
   <p class="section-label">About / How It Works</p>
   <div>
     <h2>The facts first. Then the framing.</h2>
-    <p>The New York Times sets the agenda for much of the political press. It also writes from a point of view. This site separates the two, every morning.</p>
+    <p>The New York Times sets the agenda for much of the political press. It also writes from a point of view. This site separates the two, every morning, and tracks the slant in both directions.</p>
     <ol class="steps">
-      <li><span class="n">01</span><h3>The daily pull</h3><p>Each morning we pull the top political stories from The New York Times homepage, Politics section and U.S. section.</p></li>
+      <li><span class="n">01</span><h3>The daily pull</h3><p>Each morning we pull the top political stories from The New York Times homepage, Politics section and U.S. section, and review the paper&rsquo;s news and opinion coverage of both parties.</p></li>
       <li><span class="n">02</span><h3>The Facts</h3><p>For each story we pick, a short, neutral TL;DR of what actually happened. No adjectives doing the arguing.</p></li>
       <li><span class="n">03</span><h3>The Slant</h3><p>Then we call out the slant directly: loaded language, framing, omissions and selective sourcing, with the story&rsquo;s own words as evidence.</p></li>
     </ol>
+    <div class="two-sides">
+      <div class="side-against"><h3>Slant Against Trump / GOP</h3><p>Coverage that frames President Trump, his administration or the Republican Party through loaded language, hostile framing, missing context or one-sided sourcing.</p></div>
+      <div class="side-dems"><h3>Slant Toward Democrats / Progressive Causes</h3><p>Coverage that treats Democrats or progressive causes more favorably, softens scrutiny of them, or frames their critics and rivals more harshly. Where the record cuts the other way, we say so.</p></div>
+    </div>
     <div class="lookfor">
       <h3>What we look for</h3>
       <dl>
@@ -207,44 +324,38 @@ ABOUT = """<section class="about" id="about">
         <dt>Selective sourcing</dt><dd>Who gets quoted, who gets the last word, and which critics are treated as authorities.</dd>
       </dl>
     </div>
-    <p style="margin-top:22px">We focus on coverage of President Trump, his administration and the Republican Party, where the tilt is most consistent. We don&rsquo;t use scores or rankings. Every point is tied to the article&rsquo;s own headline, summary or text, and quotations are the Times&rsquo;s words or those of the people it quotes.</p>
-  </div>
+    <p style="margin-top:22px">We don&rsquo;t use scores or rankings. Every point is tied to the article&rsquo;s own headline, summary or text, and quotations are the Times&rsquo;s words or those of the people it quotes. Criticism of the Times&rsquo;s coverage from other outlets is attributed to those outlets.</p>
   </div>
 </section>"""
 
 
-def archive_list(editions, prefix, current_date=None):
+def archive_list(editions, prefix):
     items = []
     for ed in editions:
         href = f"{prefix}editions/{ed['date']}.html"
         mark = " (latest)" if ed is editions[0] else ""
         items.append(
             f'<li><a href="{href}">{e(label_for(ed))}{mark}</a>'
-            f'<span class="count">{len(ed["stories"])} stories</span></li>'
+            f'<span class="count">{ed["_count"]} analyses</span></li>'
         )
     return "\n".join(items)
 
 
 def edition_page(ed, editions, is_home):
     prefix = "" if is_home else "../"
-    intro = ed.get("intro") or ""
-    intro_html = ""
-    if intro:
-        intro_html = f"""<section class="edition-intro">
-  <div class="wrap" style="display:contents">
-    <p class="section-label">In this edition</p>
-    <p>{e(intro)}</p>
-  </div>
-</section>"""
-    stories = "\n".join(story_html(i, s) for i, s in enumerate(ed["stories"], 1))
-    about = ABOUT if is_home else ABOUT.replace('id="about"', 'id="about"')
+    if ed["_dual"]:
+        top = index_html(ed)
+        body_stories = analyses_html(ed)
+    else:
+        top = ""
+        body_stories = legacy_html(ed)
     body = f"""{masthead(ed, prefix or "./")}
 <main class="wrap">
-{intro_html}
-<section class="stories" aria-label="Stories">
-{stories}
-</section>
-{about}
+{top}
+<div class="analyses">
+{body_stories}
+</div>
+{ABOUT}
 <section class="archive" id="archive">
   <p class="section-label">Archive</p>
   <ul>
@@ -258,7 +369,6 @@ def edition_page(ed, editions, is_home):
 
 
 def archive_index(editions):
-    latest = editions[0]
     body = f"""<header class="masthead">
   <div class="wrap">
     <p class="kicker">A daily read of the paper of record</p>
@@ -278,12 +388,21 @@ def archive_index(editions):
     return page(f"Archive — {SITE_NAME}", body, "../styles.css", "../", "index.html", f"All editions of {SITE_NAME}.")
 
 
+def all_stories(ed):
+    if ed["_dual"]:
+        out = []
+        for key, _, _ in SIDES:
+            out.extend(ed.get(key) or [])
+        return out
+    return ed["stories"]
+
+
 def rss(editions):
     items = []
     for ed in editions:
         d = datetime.strptime(ed["date"], "%Y-%m-%d").replace(hour=12, tzinfo=timezone.utc)
         link = f"{SITE_URL}/editions/{ed['date']}.html"
-        heads = "; ".join(s["headline"] for s in ed["stories"])
+        heads = "; ".join(s["headline"] for s in all_stories(ed))
         items.append(f"""    <item>
       <title>{e(SITE_NAME)} — {e(label_for(ed))}</title>
       <link>{link}</link>
@@ -316,36 +435,62 @@ def build():
     (OUT / "editions" / "index.html").write_text(archive_index(editions), encoding="utf-8")
     (OUT / "feed.xml").write_text(rss(editions), encoding="utf-8")
     (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
-    print(f"Built {len(editions)} edition(s). Latest: {editions[0]['date']} ({len(editions[0]['stories'])} stories)")
+    print(f"Built {len(editions)} edition(s). Latest: {editions[0]['date']} ({editions[0]['_count']} analyses)")
     return editions
 
 
 def check(editions):
     errors = []
     index = (OUT / "index.html").read_text(encoding="utf-8")
-    for needle in (SITE_NAME, SUBHEAD, 'id="about"', "About / How It Works", "The Facts", "The Slant"):
+    latest = editions[0]
+    needles = [SITE_NAME, SUBHEAD, 'id="about"', "About / How It Works", "The Facts", "The Slant"]
+    if latest["_dual"]:
+        needles += ["In Today&rsquo;s Edition", "Slant Against Trump / GOP", "Slant Toward Democrats / Progressive Causes"]
+    for needle in needles:
         if needle not in index:
             errors.append(f"index.html missing: {needle}")
     if "<script" in index.lower():
         errors.append("index.html contains a script tag")
-    latest = editions[0]
-    for s in latest["stories"]:
+    ids = set(re.findall(r'id="([^"]+)"', index))
+    if latest["_dual"]:
+        for key, slug, _ in SIDES:
+            group = latest.get(key) or []
+            for i, s in enumerate(group, 1):
+                a = anchor(slug, i)
+                if f'href="#{a}"' not in index:
+                    errors.append(f"index missing link to #{a}")
+                if a not in ids:
+                    errors.append(f"missing analysis anchor {a}")
+    for s in all_stories(latest):
         if e(s["headline"]) not in index:
             errors.append(f"index.html missing headline: {s['headline']}")
-        if e(s["url"]) not in index:
-            errors.append(f"index.html missing url: {s['url']}")
-    if index.count('<article class="story"') != len(latest["stories"]):
-        errors.append("story count mismatch")
+        for src in s["sources"]:
+            if e(src["url"]) not in index:
+                errors.append(f"index.html missing url: {src['url']}")
+    n_articles = index.count('<article class="story')
+    if n_articles != latest["_count"]:
+        errors.append(f"story count mismatch: {n_articles} vs {latest['_count']}")
     for f in OUT.rglob("*.html"):
         text = f.read_text(encoding="utf-8")
-        for href in re.findall(r'(?:href)="([^"#][^"]*)"', text):
+        page_ids = set(re.findall(r'id="([^"]+)"', text))
+        for href in re.findall(r'href="([^"]+)"', text):
             if href.startswith(("http://", "https://", "data:", "mailto:")):
                 continue
-            target = (f.parent / href.split("#")[0]).resolve()
-            if href.endswith("/"):
-                target = target / "index.html"
+            if href.startswith("#"):
+                if href[1:] not in page_ids:
+                    errors.append(f"{f.relative_to(OUT)}: broken anchor {href}")
+                continue
+            path_part, _, frag = href.partition("#")
+            if path_part in ("./", "../"):
+                target = (f.parent / path_part / "index.html").resolve()
+            else:
+                target = (f.parent / path_part).resolve()
+                if path_part.endswith("/"):
+                    target = target / "index.html"
             if not target.exists():
                 errors.append(f"{f.relative_to(OUT)}: broken local link {href}")
+            elif frag and f'id="{frag}"' not in target.read_text(encoding="utf-8"):
+                errors.append(f"{f.relative_to(OUT)}: broken anchor {href}")
     if errors:
         print("CHECK FAILED")
         for err in errors:
