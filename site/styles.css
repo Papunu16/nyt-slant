@@ -1,4 +1,4 @@
-/* The Biased Post-Times — stylesheet */
+/* SLANT — stylesheet */
 :root {
   --bg: #0b0b0c;
   --bg-raised: #121214;
@@ -285,3 +285,23 @@ footer p { margin: 6px 0 0; max-width: 640px; }
 .meter.compact .meter-label { font-size: 10px; }
 .meter.compact .meter-bar i { width: 8px; height: 6px; }
 .meter.compact .meter-num { font-size: 11px; padding: 0 6px; }
+
+
+/* Explainer banner under the masthead */
+.explainer {
+  background: #12090a;
+  border-bottom: 1px solid var(--line-strong);
+  border-top: 3px solid var(--accent);
+}
+.explainer p {
+  margin: 0;
+  padding: 16px 0;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: clamp(17px, 2.2vw, 22px);
+  line-height: 1.4;
+  color: var(--ink);
+}
+@media (max-width: 760px) {
+  .explainer p { padding: 14px 0; font-size: 17px; }
+}

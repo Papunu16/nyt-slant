@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build The Biased Post-Times static site.
+Build the SLANT static site.
 
 Reads every edition in editions/YYYY-MM-DD.json and writes plain HTML/CSS to site/:
 
@@ -56,7 +56,7 @@ EDITIONS_DIR = ROOT / "editions"
 ASSETS_DIR = ROOT / "assets"
 OUT = ROOT / "site"
 
-SITE_NAME = "The Biased Post-Times"
+SITE_NAME = "SLANT"
 SUBHEAD = "All the news fit to spin."
 SITE_URL = "https://nyt-slant.netlify.app"
 
@@ -336,7 +336,7 @@ ABOUT = """<section class="about" id="about">
   <p class="section-label">About / How It Works</p>
   <div>
     <h2>The facts first. Then the framing.</h2>
-    <p>The Biased Post-Times reads the political coverage in The New York Times, The Washington Post and the Los Angeles Times. Three papers. Two directions. We separate what happened from how it was told.</p>
+    <p>SLANT reads the political coverage in The New York Times, The Washington Post and the Los Angeles Times. Three papers. Two directions. We separate what happened from how it was told.</p>
     <ol class="steps">
       <li><span class="n">01</span><h3>The daily pull</h3><p>We pull top political stories from the New York Times, the Washington Post and the Los Angeles Times, news and opinion, and look at how each paper treats both parties.</p></li>
       <li><span class="n">02</span><h3>The Facts</h3><p>One or two sentences. What actually happened. No adjectives doing the arguing.</p></li>
@@ -380,6 +380,11 @@ def edition_page(ed, editions, is_home):
         top = ""
         body_stories = legacy_html(ed)
     body = f"""{masthead(ed, prefix or "./")}
+<div class="explainer">
+  <div class="wrap">
+    <p>How the left-wing mainstream media slants the truth. Daily. Here is your daily dose of bias.</p>
+  </div>
+</div>
 <main class="wrap">
 {top}
 <div class="analyses">
@@ -474,8 +479,10 @@ def check(editions):
     index = (OUT / "index.html").read_text(encoding="utf-8")
     latest = editions[0]
     needles = [SITE_NAME, SUBHEAD, 'id="about"', "About / How It Works", "The Facts", "The Slant", "Slant Meter", "Washington Post", "Los Angeles Times"]
-    if "The New York Times Slant" in index:
-        errors.append("index.html still uses the old site name")
+    if "The New York Times Slant" in index or "The Biased Post-Times" in index:
+        errors.append("index.html still uses an old site name")
+    if "How the left-wing mainstream media slants the truth. Daily. Here is your daily dose of bias." not in index:
+        errors.append("index.html missing explainer banner")
     if latest["_dual"]:
         needles += ["In Today&rsquo;s Edition", "Slant Against Trump / GOP", "Slant Toward Democrats / Progressive Causes"]
     for needle in needles:

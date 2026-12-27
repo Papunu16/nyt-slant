@@ -1,4 +1,4 @@
-# The Biased Post-Times
+# SLANT
 
 **All the news fit to spin.**
 
@@ -29,9 +29,9 @@ Each day's edition is a JSON file. `build.py` turns every edition into plain HTM
 
 ## Page layout
 
-The masthead is **The Biased Post-Times**, with the subhead **All the news fit to spin.**
+The masthead is **SLANT**, with the subhead **All the news fit to spin.**
 
-Under the masthead, the homepage opens with **In Today's Edition**, a two-column index (stacked on mobile):
+Right under the masthead is the explainer banner: “How the left-wing mainstream media slants the truth. Daily. Here is your daily dose of bias.” Below that, the homepage opens with **In Today's Edition**, a two-column index (stacked on mobile):
 
 - Left, **Slant Against Trump / GOP** (deep red accent)
 - Right, **Slant Toward Democrats / Progressive Causes** (steel blue accent)
@@ -82,7 +82,7 @@ Each index headline links to its full analysis further down the page (`#story-ag
 
 The older flat format, a single `stories` list, still builds as one list without the two-column index. Stories in that format still need `outlet` and `slant_meter`.
 
-`build.py` checks that the `date` matches the filename, that every story has a headline, an allowed outlet, a source URL, facts, slant and a `slant_meter` from 1 to 10, and (with `--check`) that the output contains **The Biased Post-Times**, the subhead, "In Today's Edition", both column titles, the About section, outlet tags, Slant Meter values, and every story, that every index link points to an existing analysis anchor, and that there are no broken local links.
+`build.py` checks that the `date` matches the filename, that every story has a headline, an allowed outlet, a source URL, facts, slant and a `slant_meter` from 1 to 10, and (with `--check`) that the output contains **SLANT**, the subhead, "In Today's Edition", both column titles, the About section, outlet tags, Slant Meter values, and every story, that every index link points to an existing analysis anchor, and that there are no broken local links.
 
 ## Publishing a daily update
 
@@ -94,6 +94,6 @@ The older flat format, a single `stories` list, still builds as one list without
 3. Build and validate: `python3 build.py --check`
 4. Commit `editions/`, `site/` and any changed source files, and push to `main`.
 5. Deploy to the Netlify site (site ID `6015921f-2c3c-46b6-b25e-63142d67ef45`). The public URL stays https://nyt-slant.netlify.app.
-6. Verify the live site returns HTTP 200 and shows **The Biased Post-Times**.
+6. Verify the live site returns HTTP 200 and shows **SLANT**.
 
 Past editions stay available at `/editions/YYYY-MM-DD.html` and are listed on `/editions/`.
