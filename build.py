@@ -161,6 +161,7 @@ def page(title, body, css_href, home_href, archive_href, description):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://nyt-slant.netlify.app/slant-logo.png">
 <link rel="stylesheet" href="{css_href}">
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{home_href}feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='%23dc2626' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
@@ -197,7 +198,8 @@ def masthead(ed, home_href):
     return f"""<header class="masthead">
   <div class="wrap">
     <p class="kicker">A daily read of the New York Times, Washington Post and Los Angeles Times</p>
-    <h1><a href="{home_href}">{e(SITE_NAME)}</a></h1>
+    <h1 class="sr-only"><a href="{home_href}">{e(SITE_NAME)}</a></h1>
+    <a class="logo-link" href="{home_href}"><img class="logo" src="{home_href}slant-logo.png" width="1088" height="300" alt="SLANT"></a>
     <p class="subhead">{e(SUBHEAD)}</p>
     <div class="edition-line">
       {num_html}<strong>{e(label_for(ed))}</strong><span class="rule" aria-hidden="true"></span><span>{ed["_count"]} analyses</span>
@@ -419,7 +421,8 @@ def archive_index(editions):
     body = f"""<header class="masthead">
   <div class="wrap">
     <p class="kicker">A daily read of the New York Times, Washington Post and Los Angeles Times</p>
-    <h1><a href="../">{e(SITE_NAME)}</a></h1>
+    <h1 class="sr-only"><a href="../">{e(SITE_NAME)}</a></h1>
+    <a class="logo-link" href="../"><img class="logo" src="../slant-logo.png" width="1088" height="300" alt="SLANT"></a>
     <p class="subhead">{e(SUBHEAD)}</p>
     <div class="edition-line"><strong>Archive</strong><span class="rule" aria-hidden="true"></span><span>{len(editions)} edition{"s" if len(editions) != 1 else ""}</span></div>
   </div>
@@ -476,6 +479,14 @@ def build():
         shutil.rmtree(OUT)
     (OUT / "editions").mkdir(parents=True)
     shutil.copyfile(ASSETS_DIR / "styles.css", OUT / "styles.css")
+    logo = ASSETS_DIR / "slant-logo.png"
+    logo_b64 = ASSETS_DIR / "slant-logo.png.b64"
+    if not logo.exists() and logo_b64.exists():
+        import base64
+        logo.write_bytes(base64.b64decode(logo_b64.read_text()))
+    if not logo.exists():
+        raise SystemExit("assets/slant-logo.png is missing")
+    shutil.copyfile(logo, OUT / "slant-logo.png")
     (OUT / "index.html").write_text(edition_page(editions[0], editions, True), encoding="utf-8")
     for ed in editions:
         (OUT / "editions" / f"{ed['date']}.html").write_text(edition_page(ed, editions, False), encoding="utf-8")
@@ -495,6 +506,15 @@ def check(editions):
         errors.append("index.html still uses an old site name")
     if "How the left-wing mainstream media slants the truth. Daily. Here is your daily dose of bias." not in index:
         errors.append("index.html missing explainer banner")
+    if 'src="slant-logo.png"' not in index and 'src="./slant-logo.png"' not in index:
+        errors.append("index.html missing logo image")
+    if 'alt="SLANT"' not in index:
+        errors.append("index.html logo missing alt SLANT")
+    if 'og:image' not in index:
+        errors.append("index.html missing og:image")
+    logo_out = OUT / "slant-logo.png"
+    if not logo_out.exists() or logo_out.stat().st_size < 1000:
+        errors.append("site/slant-logo.png missing or empty")
     if latest["_dual"]:
         needles += ["In Today&rsquo;s Edition", "Slant Against Trump / GOP", "Slant Toward Democrats / Progressive Causes"]
     for needle in needles:
