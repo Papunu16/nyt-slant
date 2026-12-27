@@ -1,4 +1,4 @@
-/* The New York Times Slant — stylesheet */
+/* The Biased Post-Times — stylesheet */
 :root {
   --bg: #0b0b0c;
   --bg-raised: #121214;
@@ -252,3 +252,36 @@ footer p { margin: 6px 0 0; max-width: 640px; }
   .two-sides { grid-template-columns: 1fr; }
   .idx-headline { font-size: 18px; }
 }
+
+
+/* Outlet tag and Slant Meter */
+.outlet-line { margin: 0 0 8px; }
+.outlet {
+  display: inline-block;
+  font-family: var(--sans); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700;
+  color: var(--ink-soft); border-bottom: 1px solid var(--line-strong); padding-bottom: 2px;
+}
+.meter {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin: 0 0 14px;
+  font-family: var(--sans);
+}
+.meter-label {
+  font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 700;
+}
+.meter-bar { display: inline-flex; gap: 3px; align-items: center; }
+.meter-bar i {
+  display: block; width: 12px; height: 8px; background: #2a2a2e; border: 1px solid #3a3a40;
+}
+.side-against .meter-bar i.on { background: var(--accent-bright); border-color: var(--accent-bright); }
+.side-dems .meter-bar i.on { background: var(--steel); border-color: var(--steel); }
+.meter-num {
+  font-size: 13px; font-weight: 700; letter-spacing: 0.04em; color: var(--ink);
+  border: 1px solid var(--line-strong); padding: 1px 7px;
+}
+.side-against .meter-num { color: #fecaca; border-color: var(--accent); }
+.side-dems .meter-num { color: var(--steel); border-color: var(--steel-dim); }
+.meter.compact { margin: 8px 0 0; gap: 7px; }
+.meter.compact .meter-label { font-size: 10px; }
+.meter.compact .meter-bar i { width: 8px; height: 6px; }
+.meter.compact .meter-num { font-size: 11px; padding: 0 6px; }

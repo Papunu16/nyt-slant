@@ -3,33 +3,22 @@
   "edition_label": "Saturday, December 26, 2026",
   "edition_number": 1,
   "sources_checked": [
-    "NYT Homepage (RSS)",
-    "NYT Politics (RSS)",
-    "NYT U.S. (RSS)",
-    "NYT sitemaps and syndicated copies for earlier coverage"
+    "NYT Homepage, Politics and U.S. RSS",
+    "Washington Post Politics and National RSS",
+    "Los Angeles Times Politics and Opinion RSS"
   ],
-  "intro": "Ten analyses in two columns. On the left, five current Times stories with slant against Trump and the GOP. On the right, five cases of how the Times has treated Democrats and progressive causes. Each gets a straight summary of the facts, then a breakdown of the framing.",
+  "intro": "Ten stories. Two columns. Five on the left lean against Trump and the GOP. Five on the right lean toward Democrats and progressive causes. Facts first. Then the slant. Each one gets a Slant Meter from 1 to 10.",
   "against_gop": [
     {
       "headline": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+      "outlet": "New York Times",
       "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
       "section": "Politics",
-      "feeds": [
-        "Politics",
-        "U.S."
-      ],
       "published": "December 25, 2026",
       "byline": "Katie Rogers",
-      "deck": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-      "facts": "Katie Rogers reports on President Trump’s three-week working vacation at Mar-a-Lago. During the stay he signed a bipartisan farm bill, held an event for the Trump Accounts program, took part in the NORAD Santa Tracker calls on Christmas Eve, and hosted Israeli Prime Minister Gadi Eisenkot. He told reporters he intends to sign a bipartisan bill tightening semiconductor export controls, and he said he has veto power over the Democratic-controlled Congress that takes over in January but would rather negotiate. The story notes that congressional investigations of his administration are expected next year.",
-      "slant": [
-        "The headline sorts the world into two places: “Washington’s Reality” and Mar-a-Lago, which sits “outside” it. The first line makes the same move: “There is reality, and then there is Mar-a-Lago.” Before any fact arrives, the reader has been told the president is living somewhere unreal.",
-        "The print and syndicated headline goes further: “Inside the cosseted world of Mar-a-Lago, Trump holds Washington realities at bay.” “Cosseted” is the writer’s judgment, not a reported fact.",
-        "The deck says Trump spent the holiday “airing grievances about the praise he feels he is owed.” That is motive-reading. He complained he doesn’t “get credit for what we do.” The Times translated that into a claim about what he feels he deserves.",
-        "Then comes the set dressing: “influencers, gadflies and Cabinet officials waiting to applaud him,” speed painters, violists, opera singers, “stuffed elves riding robot lawn mowers.” Mar-a-Lago becomes “the gilded citadel of Trump’s movement,” and its rooms “sets where Trump can act out a version of his presidency.” Tractors at the farm-bill signing were “strategically placed.” The scene is written as theater.",
-        "A parenthetical breaks in to note a social media post from earlier in the week, a cartoon graveyard of Republican critics, and adds that one of those critics, former Sen. Ben Sasse, “is a terminal cancer patient.” It has nothing to do with the vacation. It is there to leave a mark.",
-        "The outside voices are critics. Unnamed “allies of Trump worry that the president does not seem to be grasping the extent of what awaits him.” Republican strategist Doug Heye mocks “whatever Kool-Aid they’ll be drinking at Mar-a-Lago on New Year’s.” No one who spent the week with the president is quoted defending how he spent it."
-      ],
+      "slant_meter": 8,
+      "facts": "Katie Rogers reported on President Trump’s Christmas working vacation at Mar-a-Lago, where he signed a bipartisan farm bill and hosted Israeli Prime Minister Gadi Eisenkot.",
+      "slant": "The headline parks Mar-a-Lago “Outside Washington’s Reality,” and the first line piles on: “There is reality, and then there is Mar-a-Lago.” The deck says he spent the holiday “airing grievances about the praise he feels he is owed,” a mind-read of his complaint that he doesn’t “get credit for what we do.” The club becomes “the gilded citadel of Trump’s movement,” and the critics get the last word, including Doug Heye mocking “whatever Kool-Aid they’ll be drinking at Mar-a-Lago.”",
       "sources": [
         {
           "label": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
@@ -39,24 +28,14 @@
     },
     {
       "headline": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "outlet": "New York Times",
       "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
       "section": "Politics",
-      "feeds": [
-        "Politics",
-        "U.S."
-      ],
       "published": "December 24, 2026",
       "byline": "Zolan Kanno-Youngs and Hamed Aleaziz",
-      "deck": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
-      "facts": "The State Department issued an order paving the way for deportation of more than 4,400 Somali refugees who came through the U.S. refugee program but have not yet received green cards. The White House said Secretary of State Marco Rubio determined the group presented “serious adverse foreign policy consequences,” and that refugees who leave voluntarily would be offered $3,000. A federal judge in Boston temporarily blocked the order on Dec. 23 while a legal challenge proceeds. The State Department cited “heightened terrorism concerns” and “rampant” fraud concerns. The story recounts Trump’s past statements about Somali immigrants and notes that the vast majority of the roughly 260,000 people of Somali heritage in the U.S. are citizens.",
-      "slant": [
-        "The headline states the conclusion: the policy “Shows How He Targets Nationalities.” That is the reporters’ thesis, written as a news headline.",
-        "The deck adds “wall off entire communities” and an “aggressive immigration overhaul.” Both are the paper’s language.",
-        "The story sets up the administration’s stated rationale, going after the “worst of the worst,” and knocks it down with a “But”: Trump’s “unrelenting focus on people of Somali descent shows his willingness to target entire nationalities.” The verdict comes in paragraph two.",
-        "The administration’s security argument gets little room. The State Department cited terrorism and fraud concerns. The story answers the terrorism point itself, noting refugees are screened by U.S. national security agencies, and faults the department for not saying how many of the 4,400 had been investigated or convicted. DHS pointed to six arrests. Those answers may be fair. But they come from the reporters, while the case against the policy comes from a long list of named critics.",
-        "That list: a Columbia law professor on “collectively punishing” nationalities, a Minneapolis imam on being “scapegoated,” historian Allen Lichtman calling it “an escalation and a racist targeting,” advocacy groups comparing it to Japanese American internment, and the U.N. human rights chief. No independent voice defends the policy.",
-        "The White House is described as not responding “directly” to the discrimination charge and declining “to provide evidence of a security risk that could be posed by an entire nationality.” The story sets the test and then reports that the administration failed it."
-      ],
+      "slant_meter": 8,
+      "facts": "The State Department issued an order paving the way to deport more than 4,400 Somali refugees who came through the refugee program and do not yet have green cards. A federal judge in Boston temporarily blocked it on Dec. 23.",
+      "slant": "The headline is the verdict: the push “Shows How He Targets Nationalities.” The deck adds “wall off entire communities” and an “aggressive immigration overhaul.” By paragraph two, the story says Trump’s “unrelenting focus on people of Somali descent shows his willingness to target entire nationalities,” while critics call it “a racist targeting.”",
       "sources": [
         {
           "label": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
@@ -66,22 +45,14 @@
     },
     {
       "headline": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+      "outlet": "New York Times",
       "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
       "section": "U.S.",
-      "feeds": [
-        "U.S."
-      ],
       "published": "December 24, 2026",
       "byline": "Mattathias Schwartz",
-      "deck": "Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.",
-      "facts": "Judge Allison D. Burroughs of the Federal District Court in Massachusetts issued a temporary order requiring ICE to restore the locations of detainees with final deportation orders to its online detainee locator while a lawsuit proceeds. ICE began removing those detainees from the locator in September. The judge noted the agency had shared that information “for more than a decade” and wrote that government lawyers “have offered no explanation for why the change was made.” The plaintiff groups said the change affected more than 20,000 people. DHS has said detainees have “several ways” to communicate with family and lawyers.",
-      "slant": [
-        "“Hiding” is the plaintiffs’ word, and the headline adopts it as the Times’s own. The ruling found that ICE removed the information and never explained why. It did not establish intent to hide.",
-        "The story repeats the plaintiffs’ phrase “mass disappearance,” in quotation marks but without a counterweight in the same breath.",
-        "The government’s side does appear. It argued the change was a “revision” not subject to judicial review and that location information could be obtained elsewhere. DHS said detainees have “several ways” to reach family and lawyers. Those points sit well down in the story, after the ruling and the plaintiffs’ claims.",
-        "The story calls the order “the second blow to the administration’s policies in two days” from Massachusetts, “a destination for legal challenges to the Trump White House.” That is scorekeeping language.",
-        "The deck gives the floor to “lawyers for the detainees.” Their complaint is a legitimate part of the story. It is also the only perspective in the summary readers see before clicking."
-      ],
+      "slant_meter": 6,
+      "facts": "A federal judge in Massachusetts ordered ICE to restore the locations of detainees with final deportation orders to its online locator while a lawsuit proceeds. The judge wrote that government lawyers “have offered no explanation for why the change was made.”",
+      "slant": "“Hiding” is the plaintiffs’ word, and the headline adopts it as the Times’s own. The ruling found the locations were pulled and never explained, but it did not establish that ICE meant to hide them. Later the story calls the order “the second blow to the administration’s policies in two days,” which is scorekeeping, not reporting.",
       "sources": [
         {
           "label": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
@@ -90,189 +61,124 @@
       ]
     },
     {
-      "headline": "How Trump Found a U.N. Partner for His Deportation Campaign",
-      "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-      "section": "World",
-      "feeds": [
-        "Politics"
-      ],
-      "published": "December 24, 2026",
-      "byline": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega",
-      "deck": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-      "facts": "The Times reports that the Trump administration awarded tens of millions of dollars to the International Organization for Migration, a U.N. agency, to help handle immigrants the U.S. deported to third countries, including Panama and the Central African Republic. More than a dozen deportees told the Times that agency officials pressured them to return to their home countries. The agency said it repatriates people only with consent and after counseling and screening, and that “accepting funding to help people is not an endorsement of the policy.” Some deportees said they were grateful for the agency’s help with food, housing and transportation. The State Department said implementing the administration’s immigration policies “is a top priority.”",
-      "slant": [
-        "This is a reported investigation built on documents, recordings and interviews, and the deportees’ accounts are real reporting. The framing still leans hard.",
-        "The headline calls it Trump’s “deportation campaign,” and says he “found a U.N. partner,” as if a humanitarian agency had been recruited into the effort.",
-        "The story says the U.S. sends immigrants to third countries and “leaves it to the UN and host governments — some of which have histories of human rights abuse — to figure out what happens next.” The dash is the writers’ editorial aside.",
-        "“Returning to their home countries, deportees said in interviews, was anything but voluntary.” The sentence is built on the interviews, then delivered in the narrator’s voice.",
-        "The responses are there: the agency’s statement, career diplomats who argue it is better to have the agency involved, and a deportee who said “They gave me a phone. I never expected that.” They are surrounded by accounts of pressure, threats and bad conditions, and by critics who say the agency is “operationalizing and legitimizing” the policy."
-      ],
+      "headline": "From Trump, sound and fury that increasingly signifies nothing",
+      "outlet": "Los Angeles Times",
+      "url": "https://www.latimes.com/politics/story/2026-12-06/trump-lameduck-social-influence-waning-john-wayne-airport-orange-county",
+      "section": "Commentary",
+      "published": "December 6, 2026",
+      "byline": "Mark Z. Barabak",
+      "slant_meter": 9,
+      "facts": "Mark Z. Barabak argued that Trump’s political influence is fading after the midterms, using Orange County’s vote to strip John Wayne’s name from its airport as the example.",
+      "slant": "The column opens by inviting readers to “breathe a sigh of collective relief” as the “dark Trump era” hits its “King Canute phase.” It calls his posts “a steady stream of verbal effluent” and says the right was “eager for some new reason to rage and snarl” after the Democrats’ “midterm tsunami.” It’s labeled commentary. It still swings hard.",
       "sources": [
         {
-          "label": "How Trump Found a U.N. Partner for His Deportation Campaign",
-          "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html"
+          "label": "Commentary: From Trump, sound and fury that increasingly signifies nothing",
+          "url": "https://www.latimes.com/politics/story/2026-12-06/trump-lameduck-social-influence-waning-john-wayne-airport-orange-county"
         }
       ]
     },
     {
-      "headline": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-      "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-      "section": "Politics",
-      "feeds": [
-        "Homepage",
-        "Politics",
-        "U.S."
-      ],
+      "headline": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+      "outlet": "Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
+      "section": "National Security",
       "published": "December 26, 2026",
-      "byline": "Michael Gold",
-      "deck": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.",
-      "facts": "Michael Gold reports that discharge petitions, which let a majority of House members force a bill to the floor over the speaker’s objection, succeeded nine times this Congress. That compares with four successes between 1995 and 2024, and it is the most of any Congress since the current rules were set in 1935. The measures included bills to release the Epstein files, protect a group of Haitian immigrants from deportation, and restore expired Affordable Care Act subsidies. Speaker Mike Johnson opposed the tactic. With Democrats holding 260 seats next year, Republicans will have a harder time using it.",
-      "slant": [
-        "The deck splits one act into two labels. Republicans who signed the petitions are “rogue Republicans.” Democrats who signed the same petitions are “determined Democrats.” Breaking with leadership is defiance on one side and resolve on the other.",
-        "“Commandeered the House floor” describes a procedure written into House rules as a takeover.",
-        "The headline says the G.O.P. “Tried to Avoid” the votes. A speaker deciding what reaches the floor is doing the job. “Avoid” makes it sound like dodging.",
-        "The story says this Congress was shaped by Johnson’s “minimalist view of his own chamber’s independence and his adherence to Mr. Trump’s agenda.” That is a judgment about the speaker, delivered as background.",
-        "To be fair, the piece is largely a procedural explainer, and the numbers are the news. The tilt is in the labels."
-      ],
+      "byline": "Noah Robertson",
+      "slant_meter": 6,
+      "facts": "The Post reported that the Pentagon is struggling with personnel costs tied to higher recruiting, as lawmakers question financial management under Defense Secretary Pete Hegseth.",
+      "slant": "The headline sets up the boast, then knocks it down: “Hegseth touted a recruiting boom. Paying everyone is proving difficult.” The story notes the recruiting wave “began to take shape late in the Biden administration,” undercutting the claim that the numbers are a Trump-era turnaround. A senior Pentagon official called the criticism “an attempt to besmirch the Trump administration.” That answer shows up, but the headline has already scored the point.",
       "sources": [
         {
-          "label": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-          "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
+          "label": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
         }
       ]
     }
   ],
   "toward_democrats": [
     {
-      "headline": "Before the Debate, Biden’s Decline Was Framed as a Story About Misleading Videos",
-      "topic": "Soft-pedaling Biden’s decline (2023–2024)",
+      "headline": "How Misleading Videos Are Trailing Biden as He Battles Age Doubts",
+      "outlet": "New York Times",
       "url": "https://www.nytimes.com/2024/06/21/us/politics/biden-age-videos.html",
-      "section": "U.S. / Politics",
+      "section": "Politics",
       "published": "June 21, 2024",
       "byline": "Katie Glueck, Tiffany Hsu and Ang Li",
+      "slant_meter": 7,
+      "facts": "A week before the June 27, 2024 debate, the Times ran a story on Biden and age doubts that centered on videos it described as misleading. After the debate, the paper said he had inflamed those concerns, and the editorial board called on him to leave the race.",
+      "slant": "The online headline made the videos the story: “How Misleading Videos Are Trailing Biden as He Battles Age Doubts.” The summary said the clips were “many of them edited or lacking context.” Six days later, the Times’s own debate story said Biden “inflamed” concerns about his age and mental acuity. The doubts got soft-pedaled until they couldn’t be.",
       "sources": [
         {
-          "label": "Biden Battles Age Doubts and a Trail of Misleading Videos (online headline: “How Misleading Videos Are Trailing Biden as He Battles Age Doubts”), June 21, 2024",
+          "label": "How Misleading Videos Are Trailing Biden as He Battles Age Doubts",
           "url": "https://www.nytimes.com/2024/06/21/us/politics/biden-age-videos.html"
-        },
-        {
-          "label": "A Raspy Biden Struggles in Prime Time, June 27, 2024",
-          "url": "https://www.nytimes.com/2024/06/27/us/politics/biden-debate-performance.html"
-        },
-        {
-          "label": "Editorial: To Serve His Country, President Biden Should Leave the Race, June 28, 2024",
-          "url": "https://www.nytimes.com/2024/06/28/opinion/biden-election-debate-trump.html"
         }
-      ],
-      "facts": "A week before the June 27, 2024 debate, the Times published “Biden Battles Age Doubts and a Trail of Misleading Videos,” which ran online as “How Misleading Videos Are Trailing Biden as He Battles Age Doubts.” Its summary said a flurry of recent clips, “many of them edited or lacking context,” laid bare Biden’s challenge in persuading voters he had the energy for a second term. At the debate, Biden struggled, and the Times reported that he had inflamed concerns about his age and mental acuity. The next day the editorial board called on him to leave the race, writing that voters “cannot be expected to ignore what was instead plain to see: Biden is not the man he was four years ago.”",
-      "slant": [
-        "On June 21, 2024, the story readers saw online was headlined “How Misleading Videos Are Trailing Biden as He Battles Age Doubts.” The frame was the videos, not the doubts.",
-        "The summary said the clips were “many of them edited or lacking context.” The story did note that some clips were “simply brief, unedited clips of an octogenarian president who is an uneven public speaker.” But that line sat well below an opening built around a “distorted, online version of himself.”",
-        "The story treated the G7 clip, in which Biden appeared to wander off, as one that “lacked important context,” explaining that he was greeting paratroopers. It quoted former Rep. Adam Kinzinger, a Republican supporting Biden, saying viewers who saw only the clips would think “there’s something wrong.” It quoted the Biden campaign saying Republicans were “distorting footage.”",
-        "Six days later came the debate. The Times’s own report, “A Raspy Biden Struggles in Prime Time,” said Biden “needed to calm concerns about his age and mental acuity. Instead, he inflamed them.” The next day the editorial board said he should leave the race.",
-        "National Review’s Philip Klein later compared the June 21 story with post-debate coverage. On June 21, he wrote, the Times described a clip of Biden being escorted out of an event by Jill Biden as one where “a longer video showed” him greeting veterans first. After the debate, the Times wrote that Biden “seemed confused at points during a D-Day anniversary ceremony” and “appeared to freeze up” at a Juneteenth celebration. Klein’s conclusion: some of the same incidents were “misleading” before the debate and “evidence of decline” after it.",
-        "That is the soft-pedal. The concerns were real enough for the editorial board to act on within days. A week earlier, the news story’s headline told readers the problem was the videos."
       ]
     },
     {
-      "headline": "A Progressive Wins the Primary, and the Times Publishes the Case for Taking Notes",
-      "topic": "Favorable framing of progressive candidates in primaries",
-      "url": "https://www.nytimes.com/2025/06/25/opinion/zohran-mamdani-democratic-party.html",
+      "headline": "Pelosi looks back on history-making career with pride, thanks and just a few regrets",
+      "outlet": "Los Angeles Times",
+      "url": "https://www.latimes.com/politics/story/2026-12-09/nancy-pelosi-former-house-speaker-reflections-history-making-career",
+      "section": "Commentary",
+      "published": "December 9, 2026",
+      "byline": "Mark Z. Barabak",
+      "slant_meter": 8,
+      "facts": "Mark Z. Barabak wrote about Nancy Pelosi’s farewell speech and exit interview as her House career wound down.",
+      "slant": "The column says “there is no way to objectively deny Pelosi’s accomplishments and her consequence.” It says she “wielded power like a rapier” and “twice helped rescue the country from economic collapse.” Republican attacks are brushed off as ads making her “the exemplar of all that is supposedly bad and stupid about Democrats.” That’s a send-off, not a scrutiny.",
+      "sources": [
+        {
+          "label": "Commentary: Pelosi looks back on history-making career with pride, thanks and just a few regrets",
+          "url": "https://www.latimes.com/politics/story/2026-12-09/nancy-pelosi-former-house-speaker-reflections-history-making-career"
+        }
+      ]
+    },
+    {
+      "headline": "With Trump and GOP on the run, Democrats have a chance to make a new New Deal",
+      "outlet": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-11-05/democrats-election-victory-trump-new-deal",
+      "section": "Commentary",
+      "published": "November 5, 2026",
+      "byline": "Michael Hiltzik",
+      "slant_meter": 9,
+      "facts": "Michael Hiltzik urged Democrats to use their new congressional majorities to rebuild Franklin Roosevelt’s New Deal after the midterms.",
+      "slant": "The headline cheers “With Trump and GOP on the run,” and the deck says “Let the rebuilding begin.” Hiltzik calls Trump appointees “blithering nincompoops” and describes the Republican agenda as a “project to dismantle” the New Deal. Warnings about “Biden-era left-wing overreach” get waved off as a Wall Street Journal line. The column is rooting for the Democratic program.",
+      "sources": [
+        {
+          "label": "Commentary: With Trump and GOP on the run, Democrats have a chance to make a new New Deal",
+          "url": "https://www.latimes.com/business/story/2026-11-05/democrats-election-victory-trump-new-deal"
+        }
+      ]
+    },
+    {
+      "headline": "On fiscal discipline, it's Democrats versus budget-busting Republicans",
+      "outlet": "Los Angeles Times",
+      "url": "https://www.latimes.com/opinion/story/2026-12-10/democratic-congress-budget-discipline-trump-budget-debt",
       "section": "Opinion",
-      "published": "June 25, 2025",
-      "byline": "Rebecca Kirszner Katz",
+      "published": "December 10, 2026",
+      "byline": "Jackie Calmes",
+      "slant_meter": 8,
+      "facts": "Jackie Calmes argued that Democrats, not Republicans, are the party that takes the federal budget seriously, as Democrats prepare to take control of Congress.",
+      "slant": "The headline picks the winner: “it’s Democrats versus budget-busting Republicans.” The deck calls the GOP “the party of reckless spending” and Trump “more destructive” than any other Republican. Calmes writes that “Only one party takes the budget seriously, and it’s not the one that’s generally credited as such,” so Democrats get defended and Republicans get the label.",
       "sources": [
         {
-          "label": "Opinion guest essay: Democratic Leaders Tried to Crush Zohran Mamdani. They Should Have Been Taking Notes., June 25, 2025",
-          "url": "https://www.nytimes.com/2025/06/25/opinion/zohran-mamdani-democratic-party.html"
-        },
-        {
-          "label": "A New Political Star Emerges Out of a Fractured Democratic Party, June 25, 2025",
-          "url": "https://www.nytimes.com/2025/06/25/nyregion/democratic-party-zohran-mamdani.html"
+          "label": "Column: On fiscal discipline, it's Democrats versus budget-busting Republicans",
+          "url": "https://www.latimes.com/opinion/story/2026-12-10/democratic-congress-budget-discipline-trump-budget-debt"
         }
-      ],
-      "facts": "Zohran Mamdani, a democratic socialist state assemblyman, beat former Gov. Andrew Cuomo in the June 2025 Democratic primary for New York City mayor. The day after, the Times published a guest essay by Rebecca Kirszner Katz headlined “Democratic Leaders Tried to Crush Zohran Mamdani. They Should Have Been Taking Notes.” Its summary: “Democratic leaders have a curiosity problem, and it’s losing them elections.” A news story the same day, “A New Political Star Emerges Out of a Fractured Democratic Party,” said Mamdani’s emergence “is likely to divide national Democrats.”",
-      "slant": [
-        "The guest essay’s headline casts the party establishment as the aggressor and Mamdani as the lesson: leaders “Tried to Crush” him and “Should Have Been Taking Notes.” That is advocacy, published on the Opinion page the day after his win.",
-        "The summary line turns one primary result into a verdict on the national party: Democratic leaders “have a curiosity problem, and it’s losing them elections.”",
-        "The news story’s headline, “A New Political Star Emerges,” gives the winner the star treatment. Its summary is more measured, saying his rise “is likely to divide national Democrats, who are already torn about what the party should stand for.”",
-        "This is Opinion, not the news report, and guest essays argue a point of view by design. The question is which points of view get the platform at the moment of victory. Nine days earlier, the editorial board had told voters Mamdani did not “deserve a spot on New Yorkers’ ballots.” Both ran in the same Opinion section. The difference is that the board’s warning came before the votes were counted, and the celebration came after.",
-        "A note on scope: the essay is paywalled, so this breakdown relies on its headline, its summary and the timing of publication, not on a reading of the full text."
       ]
     },
     {
-      "headline": "On Mamdani, the Times Argued With Itself, and the Editorial Board Went First",
-      "topic": "Editorial and news treatment of Zohran Mamdani (2025)",
-      "url": "https://www.nytimes.com/2025/06/16/opinion/new-york-mayor-election-advice.html",
-      "section": "Opinion",
-      "published": "June 16, 2025",
-      "byline": "The Editorial Board",
+      "headline": "Inside the Democrats’ AI-powered ‘election protection’ operation",
+      "outlet": "Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/12/22/inside-democrats-ai-powered-election-protection-operation/",
+      "section": "Politics",
+      "published": "December 22, 2026",
+      "byline": "Patrick Marley",
+      "slant_meter": 7,
+      "facts": "The Post reported on an AI research team inside Marc Elias’s law firm that tracked election administration for Democrats before the midterms and is being pointed at 2028.",
+      "slant": "The story opens with a verdict: “When President Donald Trump and his allies started tearing up the rules of elections, Democrats were prepared.” Trump is the rule-breaker, and Democrats are the prepared defenders. The firm’s work is framed as countering “attempts to restrict voting,” while the RNC’s charge that Democrats want to “gut election safeguards” comes later, after the frame is set.",
       "sources": [
         {
-          "label": "Editorial: Our Advice to Voters in a Vexing Race for New York Mayor, June 16, 2025",
-          "url": "https://www.nytimes.com/2025/06/16/opinion/new-york-mayor-election-advice.html"
-        },
-        {
-          "label": "Opinion guest essay: Democratic Leaders Tried to Crush Zohran Mamdani. They Should Have Been Taking Notes., June 25, 2025",
-          "url": "https://www.nytimes.com/2025/06/25/opinion/zohran-mamdani-democratic-party.html"
-        },
-        {
-          "label": "Bret Stephens: Why Mamdani Frightens Jews Like Me, Oct. 21, 2025",
-          "url": "https://www.nytimes.com/2025/10/21/opinion/zohran-mamdani-israel-gaza-jewish.html"
+          "label": "Inside the Democrats’ AI-powered ‘election protection’ operation",
+          "url": "https://www.washingtonpost.com/politics/2026/12/22/inside-democrats-ai-powered-election-protection-operation/"
         }
-      ],
-      "facts": "On June 16, 2025, a week before the Democratic mayoral primary, the Times editorial board published “Our Advice to Voters in a Vexing Race for New York Mayor.” The board said it was not endorsing a candidate. It wrote: “We do not believe that Mr. Mamdani deserves a spot on New Yorkers’ ballots. His experience is too thin, and his agenda reads like a turbocharged version of Mr. de Blasio’s dismaying mayoralty.” Of Cuomo, it wrote: “we have serious objections to his ethics and conduct, even if he would be better for New York’s future than Mr. Mamdani.” Mamdani won the primary on June 24 and the general election in November.",
-      "slant": [
-        "Start with what the record shows: on Mamdani, the Times did not speak with one voice, and its editorial board was hostile to him.",
-        "The board had stopped making endorsements in local races. It weighed in anyway, and the advice was aimed at one candidate: voters should not give Mamdani “a spot on New Yorkers’ ballots.”",
-        "The language was dismissive. His agenda was “a turbocharged version of Mr. de Blasio’s dismaying mayoralty.” He “wants the government to operate grocery stores, as if customer service and retail sales were strengths of the public sector,” as quoted by amNewYork. Cuomo, who resigned as governor after sexual harassment allegations, which he denied, was judged “better for New York’s future than Mr. Mamdani.”",
-        "The Opinion section later made room for the other side. The June 25 guest essay said Democratic leaders who tried to crush Mamdani “Should Have Been Taking Notes.” In October, Bret Stephens wrote “Why Mamdani Frightens Jews Like Me,” describing “a candidate who stands out for his monomania, double standards and affinity for extremists.”",
-        "So the fair description is a split, not a single slant toward progressive causes. The institutional voice, the editorial board, told readers not to rank the progressive. Individual contributors argued it out afterward. Anyone claiming the Times carried Mamdani has to get past the board’s own words."
-      ]
-    },
-    {
-      "headline": "The Editorial Board’s Standing Advice to Democrats: Move to the Center",
-      "topic": "Repeated “move to the center” lecturing of Democrats",
-      "url": "https://www.nytimes.com/2025/10/20/opinion/moderation-strategy-democrat-republican-center.html",
-      "section": "Opinion",
-      "published": "October 20, 2025",
-      "byline": "The Editorial Board",
-      "sources": [
-        {
-          "label": "Editorial: America Still Has a Political Center, and It’s the Key to Winning (also published as “The Partisans Are Wrong: Moving to the Center Is the Way to Win”), Oct. 20, 2025",
-          "url": "https://www.nytimes.com/2025/10/20/opinion/moderation-strategy-democrat-republican-center.html"
-        }
-      ],
-      "facts": "On Oct. 20, 2025, the Times editorial board published “America Still Has a Political Center, and It’s the Key to Winning,” also published under the headline “The Partisans Are Wrong: Moving to the Center Is the Way to Win.” The board argued that candidates closer to the center, in both parties, “continue to fare better in most elections than those farther to the right or left.” It wrote that “there are no progressives in the mold of Alexandria Ocasio-Cortez or Bernie Sanders who represent a swing district or state,” and that the Democrats who win tough races “work hard to signal to voters that they are less progressive than their party.”",
-      "slant": [
-        "The headline picks a side in an argument inside the Democratic Party: “The Partisans Are Wrong.” The partisans it names include “some of the country’s highest-profile Democrats,” who “identify as democratic socialists.”",
-        "The board presents its conclusion as settled fact: “The evidence is vast.” It says left-wing Democrats and right-wing Republicans who argue for turning out the base “are wrong.”",
-        "The advice lands hardest on the left of the Democratic Party. Progressives are told that none of them wins swing seats, and that winners “signal to voters that they are less progressive than their party.”",
-        "Critics challenged the evidence. Adam Bonica, a Stanford political scientist, wrote that measures based on how voters actually perceive candidates show moderation has little or no significant advantage, and that using the editorial’s own data, Democrats would have gained zero additional seats by running more moderates in competitive seats. He also noted that the editorial counts Tammy Baldwin as a successful moderate, while Wisconsin voters perceive her as progressive. Those are his findings, not ours, but they are the context the editorial’s certainty leaves out.",
-        "This one is not a case of slant toward progressives. It is the opposite: the editorial board lecturing Democrats to move away from them. It belongs in this edition because it shows the board’s preference, and that preference shapes how the paper’s institutional voice treats the party’s left."
-      ]
-    },
-    {
-      "headline": "A Democrat Under Scrutiny, and an Accuser Who Says the Times Buried Her Evidence",
-      "topic": "Protective coverage of Democratic candidates under scrutiny",
-      "url": "https://www.nytimes.com/2026/06/04/us/politics/platner-maine-senate-girlfriends-relationships.html",
-      "section": "U.S. / Politics",
-      "published": "June 4, 2026",
-      "byline": "Katie Glueck and Lisa Lerer",
-      "sources": [
-        {
-          "label": "Several Women Who Dated Graham Platner Recall ‘Unsettling’ Behavior, June 4, 2026",
-          "url": "https://www.nytimes.com/2026/06/04/us/politics/platner-maine-senate-girlfriends-relationships.html"
-        }
-      ],
-      "facts": "On June 4, 2026, the Times published “Several Women Who Dated Graham Platner Recall ‘Unsettling’ Behavior,” about the Democratic Senate candidate in Maine. According to The Hill’s account of the story, several women described relationships as “unsettling” and “toxic.” One, Lyndsey Fifield, alleged that Platner twisted her arm behind her back, shoved her into a bedroom and held the door closed. The Times said it could not independently verify the claims around roughness. The story also included defenses of Platner from three other women who dated him, whose interviews TheWrap reported were arranged by his campaign. Platner said he had “too often self-medicated with alcohol and was far from a perfect boyfriend” and called characterizations beyond that “politically motivated.” In July, Politico reported that another former girlfriend, Jenny Racicot, said Platner had forced her to have sex despite her repeated objections. Platner called that allegation “categorically false.”",
-      "slant": [
-        "The Times broke a damaging story about a Democratic candidate. That counts in its favor, and it should be said first.",
-        "The dispute is about how the story was framed. Fifield later accused the paper of downplaying her account. She pointed to the line that the Times “could not corroborate” her story “despite talking to two of my friends,” and said the paper called two friends who could confirm the relationship but “simply did not call the other three,” according to National Review. She also said she gave reporters the names of former roommates and screenshots of texts, and that friends she confided in told the Times so.",
-        "TheWrap reported that Fifield asked why the story said “nobody could corroborate” when she had offered sources who could, and why it devoted “11 paragraphs” to her work history in Republican politics. Those are her allegations.",
-        "The story also gave space to three women who defended Platner, in interviews TheWrap reported were arranged by his campaign, and it noted Fifield’s conservative background.",
-        "The Times rejected the charge. Spokesman Charlie Stadtlander told National Review the article “brought to light a pattern of unsettling behavior by Graham Platner and included many of the details that women shared with us that were on the record and confirmable,” and that it “provided readers with context about what the women were and were not willing to share at the time.” He credited Politico with advancing “this public understanding with even more information.”",
-        "The later Politico report, with a sexual assault allegation, is what drove Democratic lawmakers to rescind endorsements. Readers can weigh the accuser’s account against the Times’s response. What is not in dispute is that the sharpest allegation came from somewhere else a month later."
       ]
     }
   ]

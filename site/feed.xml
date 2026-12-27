@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>The New York Times Slant</title>
+    <title>The Biased Post-Times</title>
     <link>https://nyt-slant.netlify.app/</link>
     <description>All the news fit to spin.</description>
     <language>en-us</language>
     <item>
-      <title>The New York Times Slant — Saturday, December 26, 2026</title>
+      <title>The Biased Post-Times — Saturday, December 26, 2026</title>
       <link>https://nyt-slant.netlify.app/editions/2026-12-26.html</link>
       <guid isPermaLink="true">https://nyt-slant.netlify.app/editions/2026-12-26.html</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality; Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities; Judge Orders ICE to Stop Hiding Detainees’ Locations; How Trump Found a U.N. Partner for His Deportation Campaign; Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid; Before the Debate, Biden’s Decline Was Framed as a Story About Misleading Videos; A Progressive Wins the Primary, and the Times Publishes the Case for Taking Notes; On Mamdani, the Times Argued With Itself, and the Editorial Board Went First; The Editorial Board’s Standing Advice to Democrats: Move to the Center; A Democrat Under Scrutiny, and an Accuser Who Says the Times Buried Her Evidence</description>
+      <description>Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality; Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities; Judge Orders ICE to Stop Hiding Detainees’ Locations; From Trump, sound and fury that increasingly signifies nothing; Hegseth touted a recruiting boom. Paying everyone is proving difficult.; How Misleading Videos Are Trailing Biden as He Battles Age Doubts; Pelosi looks back on history-making career with pride, thanks and just a few regrets; With Trump and GOP on the run, Democrats have a chance to make a new New Deal; On fiscal discipline, it&#x27;s Democrats versus budget-busting Republicans; Inside the Democrats’ AI-powered ‘election protection’ operation</description>
     </item>
   </channel>
 </rss>
