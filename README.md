@@ -2,7 +2,7 @@
 
 **All the news fit to spin.**
 
-Daily analysis of political coverage from The New York Times, The Washington Post and the Los Angeles Times. Live site: https://nyt-slant.netlify.app
+Daily analysis of political coverage from The New York Times, The Washington Post, the Los Angeles Times, Politico, The Atlantic, CNN and MS NOW (MSNBC). Live site: https://nyt-slant.netlify.app
 
 ## How the site is built
 
@@ -36,7 +36,7 @@ Right under the masthead is the explainer banner: “How the left-wing mainstrea
 - Left, **Slant Against Trump / GOP** (deep red accent)
 - Right, **Slant Toward Democrats / Progressive Causes** (steel blue accent)
 
-Each index headline links to its full analysis further down the page (`#story-against-N` or `#story-dems-N`). The index shows a compact Slant Meter. Each analysis carries a side badge, an outlet tag (New York Times, Washington Post, or Los Angeles Times), a linked headline, a 1–10 Slant Meter, a 1–2 sentence **The Facts**, a 2–4 sentence **The Slant**, and a "Back to In Today's Edition" link.
+Each index headline links to its full analysis further down the page (`#story-against-N` or `#story-dems-N`). The index shows a compact Slant Meter. Each analysis carries a side badge, an outlet tag (New York Times, Washington Post, Los Angeles Times, Politico, The Atlantic, CNN, or MS NOW), a linked headline, a 1–10 Slant Meter, a 2–3 sentence **The Facts**, a 4–6 sentence **The Slant**, and a highlighted call-out, and a "Back to In Today's Edition" link.
 
 ## Edition format
 
@@ -74,13 +74,13 @@ Each index headline links to its full analysis further down the page (`#story-ag
 }
 ```
 
-`outlet` must be `New York Times`, `Washington Post`, or `Los Angeles Times`.
+`outlet` must be one of `New York Times`, `Washington Post`, `Los Angeles Times`, `Politico`, `The Atlantic`, `CNN`, or `MS NOW`.
 
 `slant_meter` is an integer from 1 to 10, where 10 is the most slanted.
 
 Each story also needs `callout_label` (`The Big Slant` or `What They Left Out / Massaged`) and `callout_text`, rendered as a highlighted box at the bottom of The Slant. `big_slant` is accepted as an alias for `callout_text`.
 
-`sources` is optional. If omitted, the story's `url` is used as the single source. Every URL must be a real link on `nytimes.com`, `washingtonpost.com`, or `latimes.com`.
+`sources` is optional. If omitted, the story's `url` is used as the single source. Every URL must be a real link on `nytimes.com`, `washingtonpost.com`, `latimes.com`, `politico.com`, `theatlantic.com`, `cnn.com`, `ms.now`, or `msnbc.com`.
 
 The older flat format, a single `stories` list, still builds as one list without the two-column index. Stories in that format still need `outlet` and `slant_meter`.
 
@@ -92,6 +92,10 @@ The older flat format, a single `stories` list, still builds as one list without
    - NYT: https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml, https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml, https://rss.nytimes.com/services/xml/rss/nyt/US.xml
    - Washington Post: https://feeds.washingtonpost.com/rss/politics, https://feeds.washingtonpost.com/rss/national
    - Los Angeles Times: https://www.latimes.com/politics/rss2.0.xml, https://www.latimes.com/opinion/rss2.0.xml
+   - Politico
+   - The Atlantic
+   - CNN Politics
+   - MS NOW: https://www.ms.now/feed (also check msnbc.com)
 2. Write the new edition to `editions/YYYY-MM-DD.json` (use the next `edition_number`), with 5 stories in `against_gop` and 5 in `toward_democrats`.
 3. Build and validate: `python3 build.py --check`
 4. Commit `editions/`, `site/` and any changed source files, and push to `main`.

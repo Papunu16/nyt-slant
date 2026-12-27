@@ -76,8 +76,24 @@ ALLOWED_HOSTS = (
     "https://www.nytimes.com/",
     "https://www.washingtonpost.com/",
     "https://www.latimes.com/",
+    "https://www.politico.com/",
+    "https://www.theatlantic.com/",
+    "https://www.cnn.com/",
+    "https://edition.cnn.com/",
+    "https://www.ms.now/",
+    "https://ms.now/",
+    "https://www.msnbc.com/",
+    "https://msnbc.com/",
 )
-OUTLETS = {"New York Times", "Washington Post", "Los Angeles Times"}
+OUTLETS = {
+    "New York Times",
+    "Washington Post",
+    "Los Angeles Times",
+    "Politico",
+    "The Atlantic",
+    "CNN",
+    "MS NOW",
+}
 
 
 def validate_story(path, s, where):
@@ -92,7 +108,7 @@ def validate_story(path, s, where):
     urls = [s["url"]] + [x.get("url", "") for x in s.get("sources") or []]
     for u in urls:
         if not any(str(u).startswith(h) for h in ALLOWED_HOSTS):
-            raise SystemExit(f"{path.name}: {where} url is not an NYT, Washington Post, or Los Angeles Times link: {u}")
+            raise SystemExit(f"{path.name}: {where} url is not from the seven-outlet source pool: {u}")
     if isinstance(s["slant"], str):
         s["slant"] = [s["slant"]]
     if not s.get("sources"):
@@ -184,7 +200,7 @@ def page(title, body, css_href, home_href, archive_href, description):
       <div class="fname">{e(SITE_NAME)}</div>
       <p>{e(SUBHEAD)}</p>
     </div>
-    <p>Independent commentary and criticism of news coverage. Not affiliated with The New York Times, The Washington Post, or the Los Angeles Times. Headlines link to the original articles.</p>
+    <p>Independent commentary and criticism of news coverage. Not affiliated with The New York Times, The Washington Post, the Los Angeles Times, Politico, The Atlantic, CNN, or MS NOW. Headlines link to the original articles.</p>
   </div>
 </footer>
 </body>
@@ -197,7 +213,7 @@ def masthead(ed, home_href):
     num_html = f'<span>Edition No. {int(num)}</span><span class="rule" aria-hidden="true"></span>' if num else ""
     return f"""<header class="masthead">
   <div class="wrap">
-    <p class="kicker">A daily read of the New York Times, Washington Post and Los Angeles Times</p>
+    <p class="kicker">A daily read of seven outlets: NYT, Washington Post, Los Angeles Times, Politico, The Atlantic, CNN and MS NOW</p>
     <h1 class="sr-only"><a href="{home_href}">{e(SITE_NAME)}</a></h1>
     <a class="logo-link" href="{home_href}"><img class="logo" src="{home_href}slant-logo.png" width="1088" height="300" alt="SLANT"></a>
     <p class="subhead">{e(SUBHEAD)}</p>
@@ -350,11 +366,11 @@ ABOUT = """<section class="about" id="about">
   <p class="section-label">About / How It Works</p>
   <div>
     <h2>The facts first. Then the framing.</h2>
-    <p>SLANT reads the political coverage in The New York Times, The Washington Post and the Los Angeles Times. Three papers. Two directions. We separate what happened from how it was told.</p>
+    <p>SLANT reads the political coverage in The New York Times, The Washington Post, the Los Angeles Times, Politico, The Atlantic, CNN and MS NOW. Seven outlets. Two directions. We separate what happened from how it was told.</p>
     <ol class="steps">
-      <li><span class="n">01</span><h3>The daily pull</h3><p>We pull top political stories from the New York Times, the Washington Post and the Los Angeles Times, news and opinion, and look at how each paper treats both parties.</p></li>
-      <li><span class="n">02</span><h3>The Facts</h3><p>One or two sentences. What actually happened. No adjectives doing the arguing.</p></li>
-      <li><span class="n">03</span><h3>The Slant</h3><p>Two to four sentences. Loaded words, headline framing, omissions, selective sourcing. Quoted from the piece.</p></li>
+      <li><span class="n">01</span><h3>The daily pull</h3><p>We pull top political stories from The New York Times, The Washington Post, the Los Angeles Times, Politico, The Atlantic, CNN and MS NOW, news and opinion, and look at how each outlet treats both parties.</p></li>
+      <li><span class="n">02</span><h3>The Facts</h3><p>Two or three sentences. What actually happened. No adjectives doing the arguing.</p></li>
+      <li><span class="n">03</span><h3>The Slant</h3><p>Four to six sentences. Loaded words, headline framing, omissions, selective sourcing. Quoted from the piece. Each one ends with a call-out: The Big Slant, or What They Left Out / Massaged.</p></li>
     </ol>
     <div class="two-sides">
       <div class="side-against"><h3>Slant Against Trump / GOP</h3><p>Coverage that frames President Trump, his administration or the Republican Party through loaded language, hostile framing, missing context or one-sided sourcing.</p></div>
@@ -413,14 +429,14 @@ def edition_page(ed, editions, is_home):
 </section>
 </main>"""
     title = f"{SITE_NAME} — {label_for(ed)}" if not is_home else f"{SITE_NAME} — {SUBHEAD}"
-    desc = f"{SITE_NAME}. {SUBHEAD} Daily analysis of framing, loaded language, omissions and selective sourcing in political coverage from The New York Times, The Washington Post and the Los Angeles Times."
+    desc = f"{SITE_NAME}. {SUBHEAD} Daily analysis of framing, loaded language, omissions and selective sourcing in political coverage from The New York Times, The Washington Post, the Los Angeles Times, Politico, The Atlantic, CNN and MS NOW."
     return page(title, body, f"{prefix}styles.css", prefix or "./", f"{prefix}editions/index.html", desc)
 
 
 def archive_index(editions):
     body = f"""<header class="masthead">
   <div class="wrap">
-    <p class="kicker">A daily read of the New York Times, Washington Post and Los Angeles Times</p>
+    <p class="kicker">A daily read of seven outlets: NYT, Washington Post, Los Angeles Times, Politico, The Atlantic, CNN and MS NOW</p>
     <h1 class="sr-only"><a href="../">{e(SITE_NAME)}</a></h1>
     <a class="logo-link" href="../"><img class="logo" src="../slant-logo.png" width="1088" height="300" alt="SLANT"></a>
     <p class="subhead">{e(SUBHEAD)}</p>
