@@ -97,6 +97,14 @@ def validate_story(path, s, where):
         s["slant"] = [s["slant"]]
     if not s.get("sources"):
         s["sources"] = [{"label": s["headline"], "url": s["url"]}]
+    label = s.get("callout_label")
+    text = s.get("callout_text") or s.get("big_slant")
+    if not label or not text:
+        raise SystemExit(f"{path.name}: {where} missing callout_label and callout_text")
+    if label not in ("The Big Slant", "What They Left Out / Massaged"):
+        raise SystemExit(f"{path.name}: {where} callout_label must be 'The Big Slant' or 'What They Left Out / Massaged'")
+    s["callout_label"] = label
+    s["callout_text"] = text
 
 
 def load_editions():
@@ -303,6 +311,10 @@ def story_html(slug, side_title, i, s, show_nyt_headline):
         <div class="block slant">
           <h4>The Slant</h4>
 {slant}
+          <aside class="callout">
+            <p class="callout-label">{e(s["callout_label"])}</p>
+            <p class="callout-text">{e(s["callout_text"])}</p>
+          </aside>
         </div>
         <p class="back-link"><a href="#todays-edition">&uarr; Back to In Today&rsquo;s Edition</a></p>
       </div>
@@ -520,6 +532,10 @@ def check(editions):
             errors.append(f"missing meter value {n}/10 for {s['headline']}")
         if e(s.get("outlet", "")) not in index:
             errors.append(f"missing outlet tag for {s['headline']}")
+        if e(s.get("callout_label", "")) not in index or e(s.get("callout_text", "")) not in index:
+            errors.append(f"missing call-out for {s['headline']}")
+    if index.count('class="callout"') != latest["_count"]:
+        errors.append("call-out box count does not match story count")
     n_articles = index.count('<article class="story')
     if n_articles != latest["_count"]:
         errors.append(f"story count mismatch: {n_articles} vs {latest['_count']}")

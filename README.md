@@ -78,6 +78,8 @@ Each index headline links to its full analysis further down the page (`#story-ag
 
 `slant_meter` is an integer from 1 to 10, where 10 is the most slanted.
 
+Each story also needs `callout_label` (`The Big Slant` or `What They Left Out / Massaged`) and `callout_text`, rendered as a highlighted box at the bottom of The Slant. `big_slant` is accepted as an alias for `callout_text`.
+
 `sources` is optional. If omitted, the story's `url` is used as the single source. Every URL must be a real link on `nytimes.com`, `washingtonpost.com`, or `latimes.com`.
 
 The older flat format, a single `stories` list, still builds as one list without the two-column index. Stories in that format still need `outlet` and `slant_meter`.

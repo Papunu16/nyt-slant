@@ -305,3 +305,24 @@ footer p { margin: 6px 0 0; max-width: 640px; }
 @media (max-width: 760px) {
   .explainer p { padding: 14px 0; font-size: 17px; }
 }
+
+/* Call-out at the bottom of The Slant */
+.callout {
+  margin: 18px 0 0;
+  padding: 14px 16px 14px 18px;
+  background: #161214;
+  border: 1px solid #3a2428;
+  border-left: 4px solid var(--accent-bright);
+}
+.side-dems .callout { border-left-color: var(--steel); background: #12161a; border-color: #2a343c; }
+.callout-label {
+  margin: 0 0 6px;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--accent-bright);
+}
+.side-dems .callout-label { color: var(--steel); }
+.callout-text { margin: 0; font-size: 17px; line-height: 1.5; color: var(--ink); }
