@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of an enforcement badge">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <path d="M320 54 L430 96 V176 C430 246 382 292 320 314 C258 292 210 246 210 176 V96 Z" fill="#18202b" stroke="#f3f1ec" stroke-width="8"/>
+  <path d="M320 118 L338 158 H380 L346 182 L358 224 L320 200 L282 224 L294 182 L260 158 H302 Z" fill="#b91c1c"/>
+  <path d="M168 300 H472" stroke="#9fb3c8" stroke-width="6"/>
+
+</svg>

@@ -28,7 +28,9 @@
         "She does quote opponents, including veterans who called the plan “grotesque,” “tacky,” “garish” and “authoritarian,” and she quotes the government’s own filing. What she doesn’t do is give the administration a serious defense of the security argument beyond mocking it. The closer is a wish: “We may be saved from this monstrosity yet.”"
       ],
       "callout_label": "The Big Slant",
-      "callout_text": "The headline promises a public-safety disaster. The column delivers a character sketch of “Trump’s disastrous second administration,” with the arch as the prop. “Abominable,” “monstrosity” and “most inane Department of Justice motion ever filed” are the columnist’s judgments, not findings from a court."
+      "callout_text": "The headline promises a public-safety disaster. The column delivers a character sketch of “Trump’s disastrous second administration,” with the arch as the prop. “Abominable,” “monstrosity” and “most inane Department of Justice motion ever filed” are the columnist’s judgments, not findings from a court.",
+      "image": "stories/2026-12-27/arch.svg",
+      "image_alt": "Editorial illustration of a triumphal arch in red, white and blue"
     },
     {
       "headline": "How Mike Johnson Elevated a Christian Worldview",
@@ -45,7 +47,9 @@
         "Because the body is behind the paywall, we are not quoting lines we could not read. On the headline and deck alone, the frame is clear: an outgoing Republican leader is remembered for advancing a religious worldview, and the sharper term on offer is Christian nationalism."
       ],
       "callout_label": "What They Left Out / Massaged",
-      "callout_text": "“Some call Christian nationalism” is the massage. The label is in the summary, but the “some” is unnamed. A reader gets the charge without seeing who made it, or how Johnson describes his own faith. The full article is paywalled, so this call is limited to the headline and summary."
+      "callout_text": "“Some call Christian nationalism” is the massage. The label is in the summary, but the “some” is unnamed. A reader gets the charge without seeing who made it, or how Johnson describes his own faith. The full article is paywalled, so this call is limited to the headline and summary.",
+      "image": "stories/2026-12-27/johnson.svg",
+      "image_alt": "Editorial illustration of a lectern beneath a star"
     },
     {
       "headline": "Trump Officials Advance Effort to Disempower Inspectors General",
@@ -62,7 +66,9 @@
         "The full text is paywalled, so we are not inventing quotes from inside the piece. What is visible is the gap between a headline that asserts a campaign to weaken the watchdogs and a summary that still uses the word “accused.”"
       ],
       "callout_label": "The Big Slant",
-      "callout_text": "Headline: officials “Advance Effort to Disempower Inspectors General.” Summary: the administration “is accused of meddling.” The Times put the harder claim in the headline and the qualifier in the deck. Paywalled; analyzed from the headline and summary."
+      "callout_text": "Headline: officials “Advance Effort to Disempower Inspectors General.” Summary: the administration “is accused of meddling.” The Times put the harder claim in the headline and the qualifier in the deck. Paywalled; analyzed from the headline and summary.",
+      "image": "stories/2026-12-27/inspectors.svg",
+      "image_alt": "Editorial illustration of a shield and magnifying glass"
     },
     {
       "headline": "Rushed into the job, some ICE recruits made unlawful arrests and used deadly force",
@@ -79,7 +85,9 @@
         "The summary says the officers were “accused or criticized,” which is more careful than the headline’s flat “made unlawful arrests and used deadly force.” The rest of the article is paywalled, so we cannot say how much space the administration’s response gets. On what is public, the frame is a hiring rush that put dangerous, untrained officers on the street."
       ],
       "callout_label": "The Big Slant",
-      "callout_text": "“Rushed into the job” is the Post’s explanation, built into the headline. The deck is more careful: officers “accused or criticized.” The opening then leads with judges calling an officer “simply not a credible witness” and an investigation marked by “coordinated fabrication.” Paywalled after the opening."
+      "callout_text": "“Rushed into the job” is the Post’s explanation, built into the headline. The deck is more careful: officers “accused or criticized.” The opening then leads with judges calling an officer “simply not a credible witness” and an investigation marked by “coordinated fabrication.” Paywalled after the opening.",
+      "image": "stories/2026-12-27/ice.svg",
+      "image_alt": "Editorial illustration of an enforcement badge"
     },
     {
       "headline": "Hobbled at home, Trump focuses on foreign policy. He'll face hurdles there, too",
@@ -96,7 +104,9 @@
         "There is reported substance here: the blockade, Iran’s refusal to capitulate, the limits on Congress. But the analysis keeps returning to failure and vanity. Daniel Drezner is introduced as “a foreign policy scholar and frequent Trump critic,” and his prediction is the cleanest line in the piece: “He will continue to take wild swings to try to burnish his legacy. But he won’t get anywhere.”"
       ],
       "callout_label": "What They Left Out / Massaged",
-      "callout_text": "“Hobbled,” “lame duck,” “failed to quell,” “waning,” “wild swings.” The analysis treats Trump’s foreign-policy agenda as a legacy project already running out of road. A frequent critic gets the closing prediction that he “won’t get anywhere,” while the piece itself says Congress’s power to force him to change course is limited."
+      "callout_text": "“Hobbled,” “lame duck,” “failed to quell,” “waning,” “wild swings.” The analysis treats Trump’s foreign-policy agenda as a legacy project already running out of road. A frequent critic gets the closing prediction that he “won’t get anywhere,” while the piece itself says Congress’s power to force him to change course is limited.",
+      "image": "stories/2026-12-27/foreign.svg",
+      "image_alt": "Editorial illustration of a globe crossed by a red arc"
     }
   ],
   "toward_democrats": [
@@ -115,7 +125,9 @@
         "The policy talk stays on friendly ground: universal healthcare, taxing the rich, voters who feel “people are getting screwed.” Differences are softened into “the mechanics of getting things done.” Kiros says progressives who want to abolish ICE and moderates who want oversight “share a great deal of end goals.” The reader is invited to see a big, populist, basically unified Democratic majority ready to set the 2028 agenda."
       ],
       "callout_label": "The Big Slant",
-      "callout_text": "MS NOW tells readers the new Democratic majority “may be more united on the answers than they’re given credit for,” then builds the story around incoming members saying the moderate-left split is overblown. The dairy farmer, the smokejumper and the union firefighter are the portrait. The harder fights, including abolishing ICE versus reforming it, get recast as shared “end goals.”"
+      "callout_text": "MS NOW tells readers the new Democratic majority “may be more united on the answers than they’re given credit for,” then builds the story around incoming members saying the moderate-left split is overblown. The dairy farmer, the smokejumper and the union firefighter are the portrait. The harder fights, including abolishing ICE versus reforming it, get recast as shared “end goals.”",
+      "image": "stories/2026-12-27/house-dems.svg",
+      "image_alt": "Editorial illustration of the U.S. Capitol"
     },
     {
       "headline": "How Californians in Congress seek to lead on federal AI safety",
@@ -132,7 +144,9 @@
         "The piece is not a cartoon. It notes growing bipartisan and industry support for safety standards, gives Obernolte a role, and reports a Democratic “turf war” over which committee leads. Still, the frame is a Democratic rescue after Republican drift, with California Democrats as the adults arriving to impose guardrails."
       ],
       "callout_label": "What They Left Out / Massaged",
-      "callout_text": "“Congress dragged its feet” spreads the blame, then the story hands the fix to Democrats and quotes Lieu blaming Republicans for letting the industry “run wild.” Bipartisan work, including Obernolte’s, is in the piece, but it arrives after the rescue narrative is set."
+      "callout_text": "“Congress dragged its feet” spreads the blame, then the story hands the fix to Democrats and quotes Lieu blaming Republicans for letting the industry “run wild.” Bipartisan work, including Obernolte’s, is in the piece, but it arrives after the rescue narrative is set.",
+      "image": "stories/2026-12-27/ai.svg",
+      "image_alt": "Editorial illustration of connected AI nodes"
     },
     {
       "headline": "Warnock makes a case for a Southerner to run in 2028. Is it him?",
@@ -148,7 +162,9 @@
         "The article is paywalled past that opening, so we are not claiming later paragraphs we could not read. On the headline and the start, the Post is introducing Warnock as the Democrat who saw the South coming, not as a candidate whose record is being tested."
       ],
       "callout_label": "The Big Slant",
-      "callout_text": "“Surprised many people. Sen. Raphael Warnock was not among them.” The profile opens by making him the Democrat who was ahead of the party. “Is it him?” keeps the 2028 question warm and friendly. Paywalled after the opening; analyzed from the headline and the start of the story."
+      "callout_text": "“Surprised many people. Sen. Raphael Warnock was not among them.” The profile opens by making him the Democrat who was ahead of the party. “Is it him?” keeps the 2028 question warm and friendly. Paywalled after the opening; analyzed from the headline and the start of the story.",
+      "image": "stories/2026-12-27/warnock.svg",
+      "image_alt": "Editorial illustration of a speaker at a podium"
     },
     {
       "headline": "Progressive Rep. Ro Khanna is pitching a 21st-century ‘New Deal’ as he eyes a White House bid",
@@ -165,7 +181,9 @@
         "To its credit, the story does say Khanna has not said how much revenue a billionaire tax would raise or what the package would cost, and it notes the deficits and the debt. That caveat is real. It still sits inside a profile that treats the New Deal label as the natural way to understand a progressive wish list."
       ],
       "callout_label": "What They Left Out / Massaged",
-      "callout_text": "The missing price tag is disclosed, then surrounded by New Deal grandeur and allies calling the scale “the principal selling point.” The story lets Khanna’s historical branding set the terms, and gives his advisers the lines about who is and isn’t a real populist."
+      "callout_text": "The missing price tag is disclosed, then surrounded by New Deal grandeur and allies calling the scale “the principal selling point.” The story lets Khanna’s historical branding set the terms, and gives his advisers the lines about who is and isn’t a real populist.",
+      "image": "stories/2026-12-27/khanna.svg",
+      "image_alt": "Editorial illustration of rising bars"
     },
     {
       "headline": "A mass shooting survivor is about to use her new statewide office to push gun laws",
@@ -182,7 +200,9 @@
         "The piece is paywalled after the opening, so we cannot say whether gun-rights critics or the Republican she unseated get a serious hearing later. On the headline, the summary and the opening, the Post presents Jauregui as a survivor carrying a cause into statewide office."
       ],
       "callout_label": "The Big Slant",
-      "callout_text": "The headline makes her a “mass shooting survivor” before it makes her a lieutenant governor, and the opening stays with survivor’s guilt and the night 60 people were killed. That is a powerful and sympathetic way to introduce a Democrat’s gun-law agenda. Paywalled after the opening."
+      "callout_text": "The headline makes her a “mass shooting survivor” before it makes her a lieutenant governor, and the opening stays with survivor’s guilt and the night 60 people were killed. That is a powerful and sympathetic way to introduce a Democrat’s gun-law agenda. Paywalled after the opening.",
+      "image": "stories/2026-12-27/jauregui.svg",
+      "image_alt": "Editorial illustration of a legislative document"
     }
   ]
 }

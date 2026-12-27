@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a lectern beneath a star">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <path d="M320 58 L338 112 H392 L348 144 L364 198 L320 166 L276 198 L292 144 L248 112 H302 Z" fill="none" stroke="#9fb3c8" stroke-width="6"/>
+  <rect x="214" y="214" width="212" height="18" fill="#f3f1ec"/>
+  <path d="M246 232 H394 L372 300 H268 Z" fill="#1c2430" stroke="#f3f1ec" stroke-width="6"/>
+  <rect x="292" y="188" width="56" height="28" fill="#b91c1c"/>
+
+</svg>

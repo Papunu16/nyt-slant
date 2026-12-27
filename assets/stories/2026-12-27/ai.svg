@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of connected AI nodes">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <g stroke="#9fb3c8" stroke-width="5" fill="none">
+    <path d="M180 110 H300 L360 170 H470"/>
+    <path d="M170 250 H270 L330 190 H460"/>
+    <path d="M300 110 V250"/>
+    <path d="M360 170 V250"/>
+  </g>
+  <circle cx="180" cy="110" r="16" fill="#f3f1ec"/>
+  <circle cx="300" cy="110" r="16" fill="#b91c1c"/>
+  <circle cx="360" cy="170" r="18" fill="#f3f1ec"/>
+  <circle cx="470" cy="170" r="16" fill="#9fb3c8"/>
+  <circle cx="170" cy="250" r="16" fill="#9fb3c8"/>
+  <circle cx="270" cy="250" r="16" fill="#f3f1ec"/>
+  <circle cx="330" cy="190" r="14" fill="#dc2626"/>
+  <circle cx="460" cy="250" r="16" fill="#f3f1ec"/>
+  <circle cx="360" cy="250" r="14" fill="#b91c1c"/>
+
+</svg>

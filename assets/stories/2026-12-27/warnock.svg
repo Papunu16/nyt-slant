@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a speaker at a podium">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <path d="M120 250 C200 210 250 230 320 196 C400 158 470 188 530 150" fill="none" stroke="#9fb3c8" stroke-width="6"/>
+  <path d="M120 286 H530" stroke="#3a3a40" stroke-width="4"/>
+  <rect x="286" y="168" width="68" height="118" fill="#1d3348" stroke="#f3f1ec" stroke-width="6"/>
+  <path d="M270 168 H370 L348 132 H292 Z" fill="#b91c1c"/>
+  <circle cx="320" cy="112" r="16" fill="#f3f1ec"/>
+
+</svg>

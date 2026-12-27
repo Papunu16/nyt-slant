@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a watchdog shield and magnifying glass">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <path d="M320 62 L468 112 V196 C468 262 404 304 320 322 C236 304 172 262 172 196 V112 Z" fill="#1a1f28" stroke="#f3f1ec" stroke-width="8"/>
+  <circle cx="308" cy="184" r="52" fill="none" stroke="#9fb3c8" stroke-width="10"/>
+  <path d="M346 222 L392 268" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+
+</svg>

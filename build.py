@@ -215,7 +215,7 @@ def masthead(ed, home_href):
   <div class="wrap">
     <p class="kicker">A daily read of seven outlets: NYT, Washington Post, Los Angeles Times, Politico, The Atlantic, CNN and MS NOW</p>
     <h1 class="sr-only"><a href="{home_href}">{e(SITE_NAME)}</a></h1>
-    <a class="logo-link" href="{home_href}"><img class="logo" src="{home_href}slant-logo.png" width="1088" height="300" alt="SLANT"></a>
+    <a class="logo-link" href="{home_href}"><img class="logo" src="{home_href}slant-logo.png" width="961" height="300" alt="SLANT"></a>
     <p class="subhead">{e(SUBHEAD)}</p>
     <div class="edition-line">
       {num_html}<strong>{e(label_for(ed))}</strong><span class="rule" aria-hidden="true"></span><span>{ed["_count"]} analyses</span>
@@ -295,7 +295,19 @@ def sources_html(s):
       </div>"""
 
 
-def story_html(slug, side_title, i, s, show_nyt_headline):
+def story_image_html(s, prefix):
+    src = s.get("image")
+    if not src:
+        return ""
+    alt = s.get("image_alt") or s.get("headline") or ""
+    return (
+        f'<figure class="story-art">'
+        f'<img src="{e(prefix + src)}" alt="{e(alt)}" width="640" height="360" loading="lazy">'
+        f'</figure>'
+    )
+
+
+def story_html(slug, side_title, i, s, show_nyt_headline, prefix=""):
     feeds = s.get("feeds") or []
     sec_text = " &middot; ".join(e(f) for f in feeds) if feeds else e(s.get("section", ""))
     byline = f'<span class="byline">By {e(s["byline"])}</span>' if s.get("byline") else ""
@@ -320,6 +332,7 @@ def story_html(slug, side_title, i, s, show_nyt_headline):
         {meter_html(s)}
         {topic}
         {heading}
+        {story_image_html(s, prefix)}
         {deck}
         {sources_html(s)}
         <div class="block facts">
@@ -339,14 +352,14 @@ def story_html(slug, side_title, i, s, show_nyt_headline):
     </article>"""
 
 
-def analyses_html(ed):
+def analyses_html(ed, prefix=""):
     parts = []
     for key, slug, title in SIDES:
         group = ed.get(key) or []
         if not group:
             continue
         show_nyt = slug == "against"
-        stories = "\n".join(story_html(slug, title, i, s, show_nyt) for i, s in enumerate(group, 1))
+        stories = "\n".join(story_html(slug, title, i, s, show_nyt, prefix) for i, s in enumerate(group, 1))
         parts.append(f"""  <section class="side-group side-{slug}" id="group-{slug}" aria-label="{e(title)}">
     <div class="side-head">
       <h2>{e(title)}</h2>
@@ -357,8 +370,8 @@ def analyses_html(ed):
     return "\n".join(parts)
 
 
-def legacy_html(ed):
-    stories = "\n".join(story_html("against", "Slant Against Trump / GOP", i, s, True) for i, s in enumerate(ed["stories"], 1))
+def legacy_html(ed, prefix=""):
+    stories = "\n".join(story_html("against", "Slant Against Trump / GOP", i, s, True, prefix) for i, s in enumerate(ed["stories"], 1))
     return f'<section class="side-group side-against">\n{stories}\n</section>'
 
 
@@ -405,10 +418,10 @@ def edition_page(ed, editions, is_home):
     prefix = "" if is_home else "../"
     if ed["_dual"]:
         top = index_html(ed)
-        body_stories = analyses_html(ed)
+        body_stories = analyses_html(ed, prefix)
     else:
         top = ""
-        body_stories = legacy_html(ed)
+        body_stories = legacy_html(ed, prefix)
     body = f"""{masthead(ed, prefix or "./")}
 <div class="explainer">
   <div class="wrap">
@@ -438,7 +451,7 @@ def archive_index(editions):
   <div class="wrap">
     <p class="kicker">A daily read of seven outlets: NYT, Washington Post, Los Angeles Times, Politico, The Atlantic, CNN and MS NOW</p>
     <h1 class="sr-only"><a href="../">{e(SITE_NAME)}</a></h1>
-    <a class="logo-link" href="../"><img class="logo" src="../slant-logo.png" width="1088" height="300" alt="SLANT"></a>
+    <a class="logo-link" href="../"><img class="logo" src="../slant-logo.png" width="961" height="300" alt="SLANT"></a>
     <p class="subhead">{e(SUBHEAD)}</p>
     <div class="edition-line"><strong>Archive</strong><span class="rule" aria-hidden="true"></span><span>{len(editions)} edition{"s" if len(editions) != 1 else ""}</span></div>
   </div>
@@ -503,6 +516,9 @@ def build():
     if not logo.exists():
         raise SystemExit("assets/slant-logo.png is missing")
     shutil.copyfile(logo, OUT / "slant-logo.png")
+    stories_src = ASSETS_DIR / "stories"
+    if stories_src.exists():
+        shutil.copytree(stories_src, OUT / "stories")
     (OUT / "index.html").write_text(edition_page(editions[0], editions, True), encoding="utf-8")
     for ed in editions:
         (OUT / "editions" / f"{ed['date']}.html").write_text(edition_page(ed, editions, False), encoding="utf-8")

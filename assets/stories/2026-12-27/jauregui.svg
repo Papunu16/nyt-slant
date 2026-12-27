@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a legislative document">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <rect x="214" y="70" width="212" height="230" rx="6" fill="#18202b" stroke="#f3f1ec" stroke-width="7"/>
+  <path d="M250 128 H390" stroke="#9fb3c8" stroke-width="8"/>
+  <path d="M250 168 H390" stroke="#9fb3c8" stroke-width="8"/>
+  <path d="M250 208 H350" stroke="#9fb3c8" stroke-width="8"/>
+  <path d="M286 258 L314 284 L372 226" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

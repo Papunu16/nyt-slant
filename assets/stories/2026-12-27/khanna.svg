@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of rising bars">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <rect x="150" y="230" width="54" height="62" fill="#9fb3c8"/>
+  <rect x="226" y="196" width="54" height="96" fill="#f3f1ec"/>
+  <rect x="302" y="156" width="54" height="136" fill="#9fb3c8"/>
+  <rect x="378" y="112" width="54" height="180" fill="#f3f1ec"/>
+  <rect x="454" y="78" width="54" height="214" fill="#b91c1c"/>
+  <path d="M140 300 H530" stroke="#f3f1ec" stroke-width="6"/>
+
+</svg>
