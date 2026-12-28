@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a medical cross beside a clipboard">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <rect x="220" y="80" width="200" height="230" rx="10" fill="#18202b" stroke="#f3f1ec" stroke-width="6"/>
+  <rect x="280" y="64" width="80" height="30" rx="6" fill="#9fb3c8"/>
+  <rect x="304" y="130" width="32" height="96" fill="#b91c1c"/>
+  <rect x="272" y="162" width="96" height="32" fill="#b91c1c"/>
+  <path d="M250 260 H390" stroke="#9fb3c8" stroke-width="6"/>
+
+</svg>

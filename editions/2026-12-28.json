@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-28",
+  "edition_label": "Monday, December 28, 2026",
+  "edition_number": 3,
+  "sources_checked": [
+    "NYT Homepage, Politics, U.S. and Opinion RSS",
+    "Washington Post Politics, National and Opinions RSS",
+    "Los Angeles Times Politics, Opinion and World-Nation RSS",
+    "Politico Politics, Congress, White House and Health Care RSS",
+    "The Atlantic Politics",
+    "CNN Politics",
+    "MS NOW (ms.now and msnbc.com)"
+  ],
+  "intro": "Ten stories. Two columns. Five on the left lean against Trump and the GOP. Five on the right lean toward Democrats and progressive causes. Facts first. Then the slant. Each one gets a Slant Meter from 1 to 10, and a call-out on the sharpest point. The source pool is seven outlets: The New York Times, The Washington Post, the Los Angeles Times, Politico, The Atlantic, CNN and MS NOW.",
+  "against_gop": [
+    {
+      "headline": "Republicans began the 119th Congress with big hopes. They end it in chaos.",
+      "outlet": "MS NOW",
+      "url": "https://www.ms.now/news/republicans-119th-congress-end-in-chaos",
+      "section": "News",
+      "published": "December 28, 2026",
+      "byline": "Mychael Schnell",
+      "slant_meter": 7,
+      "facts": "MS NOW’s Dec. 28 look back at the 119th Congress recounts the smallest House majority in almost a century, the longest government shutdown in history, censure fights and three forced resignations. It notes that Republicans passed a reconciliation bill that cut Medicaid and extended tax cuts, plus a bipartisan housing bill, permitting reform and a farm bill. It closes on the GOP’s midterm losses and the near-unanimous override of Trump’s veto of legislation forcing release of more Epstein files.",
+      "slant": [
+        "The headline delivers the verdict before the first paragraph: Republicans “end it in chaos,” and the deck piles on “major electoral losses, a series of political setbacks and a growing willingness to defy Trump.” The highlight reel is all lowlights: “The vanishing town hall. Censure wars… The shouting matches. So, so many shouting matches.”",
+        "Johnson’s “It wasn’t always pretty” gets a narrator’s jab, “That’s putting it mildly,” and the GOP opens the Congress with “wide eyes, puffed chests and big plans” before landing on “massive midterm losses.” To its credit, the story gives Republicans their favorable accounting, listing the reconciliation bill, housing, permitting and the farm bill, but that is one beat.",
+        "The quotes that follow are Massie on the president who “self-immolated,” Bacon saying Republicans paid for following Trump, and Burchett’s “Yes” on Trump’s grip slipping. The chaos frame is the spine of the story."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "“Republicans began the 119th Congress with wide eyes, puffed chests and big plans.” That’s the writer’s caricature, not a quote from any Republican. The GOP’s legislative wins get one paragraph; the chaos gets the headline, the deck and the ending.",
+      "image": "stories/2026-12-28/chaos.svg",
+      "image_alt": "Editorial illustration of the U.S. Capitol with a cracked dome"
+    },
+    {
+      "headline": "The Most Outrageous Member of Congress Hasn’t Even Been Sworn In Yet",
+      "outlet": "The Atlantic",
+      "url": "https://www.theatlantic.com/politics/2026/12/anthony-constantino-republican-congress/689968/",
+      "section": "Politics",
+      "published": "December 26, 2026",
+      "byline": "Madeleine Carlisle",
+      "slant_meter": 8,
+      "facts": "The Atlantic’s profile of incoming New York Republican Rep. Anthony Constantino, published Dec. 26 and updated Dec. 27, covers his Sticker Mule fortune, his profane clashes with reporters and local Republicans, Trump’s endorsement, and his narrow win in November. It notes two pending defamation suits against him, one of which he denies and one in which he says he mixed up two men with the same name. Constantino says he won “in a down year” despite opposition from the state GOP.",
+      "slant": [
+        "The headline crowns him before he takes the oath: “The Most Outrageous Member of Congress,” and the deck introduces him as “a businessman turned boxer turned MAGA rapper” who “heads to Congress ready to fight.” The piece opens on his insults to a Times Union reporter, quoted in full, and keeps returning to the profanity.",
+        "The writer sets the scene for her own interview: “my stomach flipped. What creative burst of profanity would he hurl my way?” His critics get the clean lines, like a GOP chairwoman calling him “a complete and total utter embarrassment to the district.”",
+        "The framing ties him to Trump throughout: he is “recommitting to Trumpism, in both substance and style,” and has “embraced the Trumpian precept that politics is best conducted as one endless provocation.” Constantino does get to speak, including his claim that he gives “the president a lot of credit,” but the profile is built to make one freshman stand in for a whole movement."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "“The Most Outrageous Member of Congress Hasn’t Even Been Sworn In Yet.” That’s a ranking, not a reported fact, and it’s the headline. The profile spends its opening on his profanity and its analysis on “Trumpism,” so the verdict arrives before the biography.",
+      "image": "stories/2026-12-28/outrage.svg",
+      "image_alt": "Editorial illustration of a microphone with jagged sound lines"
+    },
+    {
+      "headline": "‘Investigation 18’: Federal law enforcement is trying to unmask anonymous online critics of Trump’s immigration efforts",
+      "outlet": "CNN",
+      "url": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+      "section": "Politics",
+      "published": "December 28, 2026",
+      "byline": "Katelyn Polantz",
+      "slant_meter": 6,
+      "facts": "CNN reports that federal law enforcement is using grand jury subpoenas to get account details from social media companies for dozens of anonymous online critics of DHS and its immigration efforts, in a probe referred to in court papers as “Investigation 18.” The ACLU, representing users, calls it a “bad faith dragnet.” Chief Judge James Boasberg said several of the subpoenas he reviewed had probable cause, or close to it, and that “These are not innocuous statements”; courts have declined to block the subpoenas.",
+      "slant": [
+        "The headline calls the targets “anonymous online critics of Trump’s immigration efforts,” which frames the story as the government going after critics, not investigators looking at threats. CNN does report the posts described in court records, including “Burn ICE to the ground. Burn DHS to the ground. Salt the earth,” and “I want to kill ICE,” and it reports Boasberg’s probable-cause finding.",
+        "But the weight of the piece sits with the ACLU: a whole section is headed “Confused, shocked, scared,” built on the ACLU’s description of users, while the judge’s finding that the statements are “not innocuous” lands in the final lines. The story is careful, but the framing and the emotional center lean toward the critics."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The headline says “critics.” The court record CNN itself quotes includes “I want to kill ICE” and “Burn ICE to the ground.” The judge’s “These are not innocuous statements” is saved for the last paragraph, after a section titled “Confused, shocked, scared.”",
+      "image": "stories/2026-12-28/unmask.svg",
+      "image_alt": "Editorial illustration of a magnifying glass over a speech bubble"
+    },
+    {
+      "headline": "Small businesses are struggling. Some blame SBA’s tough new lending rules",
+      "outlet": "Los Angeles Times",
+      "url": "https://www.latimes.com/business/story/2026-12-28/small-businesses-struggle-some-blame-sba-tough-new-lending-rules",
+      "section": "Business",
+      "published": "December 28, 2026",
+      "byline": "Laurence Darmiento",
+      "slant_meter": 6,
+      "facts": "The Los Angeles Times reports that SBA rules issued in March bar green card holders from most of the agency’s loan programs and tighten credit standards. SBA-guaranteed 7(a) and 504 loans fell to 62,205 loans totaling $39.5 billion in the fiscal year ended Oct. 31, from a record 84,400 loans worth $44.8 billion the year before, and the agency blamed a halt during the 43-day shutdown. SBA chief Kelly Loeffler says the changes curb pandemic-era fraud and prioritize U.S. citizens.",
+      "slant": [
+        "The headline hedges with “Some blame,” but the story leads with a sympathetic case: a legal immigrant locked out of SBA loans, saying “I’m just going to have to save, save, save.” The loaded language comes from the writer and the critics, with the story saying the changes limit programs to citizens “despite immigrants’ high rate of entrepreneurship,” and that critics contend the changes “choked funds for the neediest of borrowers.”",
+        "It also cites “lingering inflation fanned by Trump’s tariffs and Iran war.” Loeffler gets real space for her fraud argument, her point that only 4% of SBA loans went to immigrants, the higher borrowing cap and record business formations.",
+        "But the closing voices are a Moody’s economist tying stress to tariffs, immigration policy and the Iran war, and an owner who removed her green-card-holding husband from the business, while incoming Democratic chair Ed Markey calls the administration’s agenda “reckless, anti-Main Street.”"
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The SBA says the drop in loan volume came from the 43-day shutdown. The story reports that explanation once, but the surrounding narrative ties the strain to the administration’s rules, tariffs and the Iran war. Readers get the agency’s reason, then a pile of reasons pointing the other way.",
+      "image": "stories/2026-12-28/sba.svg",
+      "image_alt": "Editorial illustration of a small storefront beside a loan document"
+    },
+    {
+      "headline": "Trump says he plans to ban money transfers to Somalia",
+      "outlet": "CNN",
+      "url": "https://www.cnn.com/2026/12/27/politics/trump-ban-wire-transfers-somalia",
+      "section": "Politics",
+      "published": "December 27, 2026",
+      "byline": "Alison Main",
+      "slant_meter": 6,
+      "facts": "CNN reports that President Trump said Sunday he will ban money transfers, or remittances, from the U.S. to Somalia, saying he wants to “protect American National Security.” He claimed the money “routinely winds up in the hands of criminals, terrorists, and radical jihadists.” CNN notes remittances account for some 25% of Somalia’s GDP, according to the World Bank, and that a federal judge last week temporarily blocked the administration from removing thousands of Somali refugees.",
+      "slant": [
+        "The headline is straight, but the framing starts in the first line, which calls this “the latest move in a series of actions that will affect the Somali community in the country.” Then the story widens from remittances to a pattern, saying Trump and top officials “have ramped up efforts to target Somalis in the US as Trump has spoken about the community in antagonistic terms, referring to Somalis as ‘garbage.’”",
+        "It calls the deportation push “Trump’s mass deportation campaign — a hallmark of his second term in office.” CNN quotes Trump’s own words on “scammers,” and notes it asked the White House how the order would be enforced, but the story doesn’t include an administration explanation beyond the Truth Social post.",
+        "The context it chooses is the refugee removals, the TPS rollback and the Minnesota enforcement surge, which casts the remittance ban as one more strike at Somalis."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "A story about a remittance ban spends much of its length on refugee removals, TPS and “Trump’s mass deportation campaign.” The “garbage” quote is real, but it pulls the reader from a policy announcement to a character judgment.",
+      "image": "stories/2026-12-28/somalia.svg",
+      "image_alt": "Editorial illustration of a paper plane carrying a coin across a line"
+    }
+  ],
+  "toward_democrats": [
+    {
+      "headline": "A 90-year-old Texas man mows lawns to fill a Social Security gap. Many seniors are in the same boat.",
+      "outlet": "MS NOW",
+      "url": "https://www.ms.now/news/90-year-old-man-mows-lawns-social-security",
+      "section": "News",
+      "published": "December 28, 2026",
+      "byline": "Maya Eaglin",
+      "slant_meter": 6,
+      "facts": "MS NOW profiles Don Francisco Marquez, 90, of Fort Worth, who mows neighbors’ lawns because, he says, his Social Security check doesn’t cover his expenses. The story says the share of adults over 65 who work rose from about 14% in 2004 to 19.5% in 2024. It notes Social Security Administration employment dropped by more than 2,000 this year, and cites a KFF analysis on Medicare changes after the reconciliation law.",
+      "slant": [
+        "The story is a human-interest piece, and a moving one, but the policy voice is Rep. Joaquin Castro, a Texas Democrat, who says “The economy is very painful, especially for seniors right now,” and hopes “this new Congress” will work on “universal healthcare coverage.” Castro also says supporters of the cuts became “very ideological, very doctrinaire,” proving conservatism by wanting to “strip benefits from a bunch of people, including seniors.”",
+        "The story notes Trump said he wanted the law to reduce fraud, but no Republican or administration official is quoted responding to Castro. The ending looks to Washington: “millions of other older Americans, forced to work late into their lives, have no idea how long they will have to wait for legislative change and real relief.”",
+        "The kindness of neighbors is the heart of the piece. The implied fix is Democratic legislation."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The only elected official quoted is Democrat Joaquin Castro, who pitches universal health care and blames “ideological” conservatives. No one who supported the benefit changes is quoted beyond a one-line mention of Trump’s fraud rationale.",
+      "image": "stories/2026-12-28/senior.svg",
+      "image_alt": "Editorial illustration of a lawn mower beside a cane"
+    },
+    {
+      "headline": "2026 was a brutal year for crypto. 2027 is going to be even worse.",
+      "outlet": "MS NOW",
+      "url": "https://www.ms.now/opinion/trump-cryptocurrency-bitcoin-democrats-ai",
+      "section": "Opinion",
+      "published": "December 27, 2026",
+      "byline": "Max Burns",
+      "slant_meter": 7,
+      "facts": "MS NOW opinion writer Max Burns argues that crypto had a brutal 2026, with Bitcoin down more than 46% since January to around $47,000, and that incoming Democratic majorities will push tougher oversight. He notes Democrats have criticized the CLARITY Act and that Sens. Elizabeth Warren and Sherrod Brown want more transparency, and MS NOW identifies Burns as a Democratic strategist.",
+      "slant": [
+        "This is opinion, and the author is a Democratic strategist. The opening sets the tone: Trump “was profiting from his family’s crypto company while at the same time championing a raft of pro-crypto regulatory changes. What could possibly go wrong?”",
+        "The Republican crypto laws get dismissive labels, with the GENIUS Act called “a bundle of kid-glove crypto regulations,” while Democrats can put “guardrails on an industry” and Democratic regulation brings “some much-needed transparency about crypto’s secretive moguls.” The closer casts hearings as leverage: Democrats could force Trump’s hand with “a string of high-profile public hearings that drag the crypto industry’s messy guts into the spotlight.”",
+        "The industry’s case for lighter rules is not argued on its merits. The piece reads as a preview of the Democratic agenda, written by someone rooting for it."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "The author is identified as “a Democratic strategist,” and the column treats Democratic crypto regulation as “much-needed transparency.” The Republican approach is “kid-glove.” That’s advocacy, and the label is disclosed, but the framing is one-sided.",
+      "image": "stories/2026-12-28/crypto.svg",
+      "image_alt": "Editorial illustration of a falling coin and a downward arrow"
+    },
+    {
+      "headline": "Emboldened congressional Democrats are eager to reshape the Supreme Court",
+      "outlet": "Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/",
+      "section": "Politics",
+      "published": "December 28, 2026",
+      "byline": "Justin Jouvenal, Julian Mark",
+      "slant_meter": 6,
+      "facts": "The Washington Post’s Dec. 28 story reports that Sen. Richard Blumenthal warned the Supreme Court, days before it heard a case on state bans on AR-15-style rifles, that overturning the laws could lead to the court being remade. He said striking down similar laws in about 12 states would galvanize a push to add justices or impose term limits. The article is paywalled after the opening; this analysis is based on the headline, the Post’s summary and the opening paragraphs.",
+      "slant": [
+        "The Post’s own summary describes “A high court that has aggressively pushed the law rightward and blessed much of Trump’s agenda,” the paper’s characterization of the court, placed in the summary before the reader reaches the story. The headline calls Democrats “Emboldened” and “eager to reshape the Supreme Court,” a confident frame for a party about to take power.",
+        "The opening casts Blumenthal’s warning as an “ultimatum,” delivered at an “emotional news conference” recalling Sandy Hook. Because the rest is behind the paywall, we aren’t quoting lines we couldn’t read, but on what’s visible, the setup treats Democratic court reform as a response to a court the summary has already described as aggressive and aligned with Trump."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "“A high court that has aggressively pushed the law rightward and blessed much of Trump’s agenda.” That’s in the Post’s summary, and it’s an editorial judgment about the court presented as the backdrop for Democratic plans. Paywalled after the opening; analyzed from the headline, summary and opening.",
+      "image": "stories/2026-12-28/scotus.svg",
+      "image_alt": "Editorial illustration of a courthouse with columns"
+    },
+    {
+      "headline": "Jamie Raskin’s being asked about 2028. But he’s got big plans for 2027.",
+      "outlet": "Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/12/28/jamie-raskins-being-asked-about-2028-hes-got-big-plans-2027/",
+      "section": "Politics",
+      "published": "December 28, 2026",
+      "byline": "Erin Cox",
+      "slant_meter": 5,
+      "facts": "The Washington Post’s Dec. 28 profile says Rep. Jamie Raskin has been fielding questions about 2028 since Rep. Alexandria Ocasio-Cortez decided not to run for president. It says Raskin has repeatedly said he is excited to run the House Judiciary Committee. The article is paywalled after the opening; this analysis is based on the headline, the Post’s summary and the opening paragraphs.",
+      "slant": [
+        "The opening flatters. Raskin “has become something of a fantasy draft pick for the 2028 race” among Democrats “searching for a progressive standard-bearer.”",
+        "The Post’s summary uses the same phrase: “Progressives see the Maryland Democrat as a fantasy draft pick for the presidential race.” The headline keeps 2028 in play even as it says his focus is 2027.",
+        "The rest of the article is paywalled, so we aren’t claiming later paragraphs we couldn’t read. On the headline, summary and opening, the Post introduces Raskin as a sought-after progressive prospect, not as a figure under scrutiny."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "“A fantasy draft pick for the 2028 race.” The phrase appears in both the opening and the summary, casting Raskin as the progressive everyone wants. Paywalled after the opening; analyzed from the headline, summary and start of the story.",
+      "image": "stories/2026-12-28/raskin.svg",
+      "image_alt": "Editorial illustration of a gavel on a desk"
+    },
+    {
+      "headline": "Democrats put insurers in crosshairs over care denials",
+      "outlet": "Politico",
+      "url": "https://www.politico.com/news/2026/12/27/democrats-put-insurers-in-cross-hairs-over-care-denials-01226571",
+      "section": "Health Care",
+      "published": "December 27, 2026",
+      "byline": "Robert King",
+      "slant_meter": 5,
+      "facts": "Politico reports that Congress this month passed its first bill to rein in insurers’ use of prior authorization, and that House and Senate Democrats plan to bring major insurance executives in for hearings next year, with Sens. Bernie Sanders and Ron Wyden planning a hearing with major insurer executives. The article is paywalled after the opening; this analysis is based on the headline, the deck and the opening paragraphs.",
+      "slant": [
+        "The headline casts Democrats as the ones taking aim: “Democrats put insurers in crosshairs over care denials.” The deck frames insurers as on defense: “Insurers plan to tout voluntary commitments to ease denials but it may not be enough.”",
+        "The opening defines prior authorization as “a tool they sometimes employ to control costs by denying patient care,” and says “patient advocates and doctors say insurers abuse” it to deny necessary care. The insurer view of why prior authorization exists isn’t in the visible text.",
+        "The rest is paywalled, so we aren’t quoting lines we couldn’t read. On what’s visible, the story sets up Democrats as the reformers and insurers as the abusers, with the insurers’ side left for later, if it appears."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "Prior authorization is introduced as a tool insurers use “to control costs by denying patient care,” and the deck says insurers’ voluntary commitments “may not be enough.” In the visible opening, the insurers’ case isn’t there. Paywalled after the opening.",
+      "image": "stories/2026-12-28/insurers.svg",
+      "image_alt": "Editorial illustration of a medical cross beside a clipboard"
+    }
+  ]
+}

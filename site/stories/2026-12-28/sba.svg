@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a small storefront beside a loan document">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <path d="M180 160 L320 80 L460 160 Z" fill="#b91c1c"/>
+  <rect x="200" y="160" width="240" height="130" fill="#18202b" stroke="#f3f1ec" stroke-width="6"/>
+  <rect x="290" y="210" width="60" height="80" fill="#1d3348" stroke="#9fb3c8" stroke-width="5"/>
+  <rect x="222" y="186" width="44" height="40" fill="#9fb3c8"/>
+  <rect x="374" y="186" width="44" height="40" fill="#9fb3c8"/>
+
+</svg>

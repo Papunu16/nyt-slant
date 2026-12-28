@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a courthouse with columns">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <path d="M170 140 L320 70 L470 140 Z" fill="#1d3348" stroke="#9fb3c8" stroke-width="6"/>
+  <rect x="180" y="140" width="280" height="16" fill="#f3f1ec"/>
+  <rect x="200" y="156" width="24" height="120" fill="#f3f1ec"/>
+  <rect x="262" y="156" width="24" height="120" fill="#f3f1ec"/>
+  <rect x="354" y="156" width="24" height="120" fill="#f3f1ec"/>
+  <rect x="416" y="156" width="24" height="120" fill="#f3f1ec"/>
+  <rect x="170" y="276" width="300" height="18" fill="#b91c1c"/>
+
+</svg>

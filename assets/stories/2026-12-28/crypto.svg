@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a falling coin and a downward arrow">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <circle cx="250" cy="170" r="80" fill="#1d3348" stroke="#f3f1ec" stroke-width="6"/>
+  <path d="M250 120 V220 M228 140 H266 Q284 140 284 156 Q284 170 266 170 H228 M228 170 H270 Q290 170 290 186 Q290 202 270 202 H228" fill="none" stroke="#f3f1ec" stroke-width="6"/>
+  <path d="M380 110 L440 180 L470 150 L500 250" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M470 250 H500 V220" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+
+</svg>

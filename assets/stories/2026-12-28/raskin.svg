@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a gavel on a desk">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+
+  <rect x="180" y="250" width="280" height="30" rx="6" fill="#1d3348" stroke="#f3f1ec" stroke-width="6"/>
+  <rect x="250" y="150" width="140" height="50" rx="8" fill="#b91c1c" stroke="#f3f1ec" stroke-width="6" transform="rotate(-20 320 175)"/>
+  <path d="M330 200 L420 250" stroke="#9fb3c8" stroke-width="12" stroke-linecap="round"/>
+
+</svg>
