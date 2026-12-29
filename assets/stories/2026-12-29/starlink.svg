@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a satellite sending a broken signal">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<g transform="rotate(-25 320 130)">
+<rect x="140" y="100" width="115" height="65" fill="#1d3348" stroke="#9fb3c8" stroke-width="6"/>
+<rect x="385" y="100" width="115" height="65" fill="#1d3348" stroke="#9fb3c8" stroke-width="6"/>
+<path d="M255 132 H385 M197 100 V165 M443 100 V165" stroke="#9fb3c8" stroke-width="5"/>
+<rect x="285" y="85" width="70" height="95" rx="6" fill="#f3f1ec"/>
+</g>
+<path d="M310 205 L295 235 H325 L305 265" fill="none" stroke="#dc2626" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 315 V295 H390 V315 M315 295 V278" fill="none" stroke="#9fb3c8" stroke-width="6"/>
+<path d="M450 235 A65 65 0 0 1 515 300 M450 205 A95 95 0 0 1 545 300" fill="none" stroke="#9fb3c8" stroke-width="6" stroke-linecap="round"/>
+<path d="M150 240 L205 295 M205 240 L150 295" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+</svg>

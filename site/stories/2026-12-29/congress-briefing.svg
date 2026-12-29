@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a congressional hearing table with a classified folder">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M180 80 H285 L310 105 H410 V245 H180 Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round"/>
+<path d="M215 140 H370 M215 170 H345" stroke="#9fb3c8" stroke-width="6" stroke-linecap="round"/>
+<rect x="285" y="190" width="95" height="34" fill="none" stroke="#dc2626" stroke-width="6" transform="rotate(-10 330 207)"/>
+<path d="M455 160 H455 M455 160 Q455 125 480 125" fill="none"/>
+<rect x="460" y="105" width="34" height="65" rx="17" fill="#f3f1ec"/>
+<path d="M445 150 Q445 190 477 190 Q509 190 509 150 M477 190 V250" fill="none" stroke="#9fb3c8" stroke-width="6"/>
+<path d="M100 250 H540 V275 H100 Z" fill="#f3f1ec"/>
+<rect x="125" y="275" width="390" height="35" fill="#b91c1c"/>
+</svg>

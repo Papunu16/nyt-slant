@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a medical cross and a stack of coins">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M200 70 H275 V145 H350 V220 H275 V295 H200 V220 H125 V145 H200 Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round"/>
+<path d="M225 182 H290" stroke="#dc2626" stroke-width="0"/>
+<g fill="#121214" stroke="#9fb3c8" stroke-width="6">
+<ellipse cx="455" cy="285" rx="70" ry="20"/>
+<ellipse cx="455" cy="255" rx="70" ry="20"/>
+<ellipse cx="455" cy="225" rx="70" ry="20"/>
+</g>
+<circle cx="465" cy="125" r="47" fill="#b91c1c" stroke="#f3f1ec" stroke-width="6"/>
+<path d="M465 98 V152 M480 110 Q450 102 450 117 Q450 126 465 126 Q483 128 480 140 Q475 150 448 143" fill="none" stroke="#f3f1ec" stroke-width="5" stroke-linecap="round"/>
+</svg>

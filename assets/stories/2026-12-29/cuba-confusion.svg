@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a fighter jet above several question marks">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M120 205 L310 165 L390 95 L415 100 L370 170 L475 185 L505 155 L520 160 L505 205 L455 215 L350 205 L285 275 L260 270 L290 198 L130 222 Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round"/>
+<path d="M120 270 H75 M180 295 H110" stroke="#9fb3c8" stroke-width="6" stroke-linecap="round"/>
+<g fill="none" stroke="#dc2626" stroke-width="8" stroke-linecap="round">
+<path d="M475 65 Q475 40 502 40 Q530 40 530 65 Q530 82 502 92 V108"/>
+<path d="M535 250 Q535 225 562 225 Q590 225 590 250 Q590 267 562 277 V290"/>
+</g>
+<circle cx="502" cy="128" r="5" fill="#dc2626"/><circle cx="562" cy="310" r="5" fill="#dc2626"/>
+</svg>

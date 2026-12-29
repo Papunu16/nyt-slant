@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a gift box opening to reveal a rocket">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M320 45 Q365 90 365 155 V225 H275 V155 Q275 90 320 45 Z" fill="#f3f1ec" stroke="#f3f1ec" stroke-width="5"/>
+<circle cx="320" cy="130" r="21" fill="#1d3348" stroke="#121214" stroke-width="5"/>
+<path d="M275 180 L240 230 V250 L278 225 M365 180 L400 230 V250 L362 225" fill="#dc2626" stroke="#dc2626" stroke-width="5" stroke-linejoin="round"/>
+<rect x="205" y="220" width="230" height="90" fill="#1d3348" stroke="#f3f1ec" stroke-width="6"/>
+<path d="M190 200 L285 185 L292 215 L200 232 Z M450 200 L355 185 L348 215 L440 232 Z" fill="#b91c1c" stroke="#f3f1ec" stroke-width="5" stroke-linejoin="round"/>
+<rect x="305" y="223" width="30" height="84" fill="#dc2626"/>
+<circle cx="130" cy="270" r="30" fill="none" stroke="#9fb3c8" stroke-width="6"/>
+<circle cx="510" cy="130" r="38" fill="none" stroke="#9fb3c8" stroke-width="6"/>
+<path d="M130 255 V285 M510 110 V150" stroke="#9fb3c8" stroke-width="6"/>
+</svg>

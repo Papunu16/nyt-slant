@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a red political emblem split into two pieces">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M310 65 L170 115 V200 Q175 275 300 315 L290 250 L325 210 L285 165 L320 120 Z" fill="#b91c1c" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round"/>
+<path d="M350 65 L490 115 V200 Q485 275 350 315 L335 250 L365 210 L325 165 L360 120 Z" fill="#1d3348" stroke="#9fb3c8" stroke-width="6" stroke-linejoin="round"/>
+<path d="M110 170 H65 M115 220 H80 M525 170 H575 M525 220 H560" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
+</svg>
