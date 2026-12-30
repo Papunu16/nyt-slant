@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of campaign podiums with microphones">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<g stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round">
+<path d="M80 180 H220 L205 300 H95 Z" fill="#1d3348"/>
+<path d="M420 180 H560 L545 300 H435 Z" fill="#1d3348"/>
+<path d="M240 155 H400 L385 310 H255 Z" fill="#b91c1c"/>
+</g>
+<g fill="none" stroke="#9fb3c8" stroke-width="7" stroke-linecap="round"><path d="M150 180 V135 M490 180 V135 M320 155 V105"/></g>
+<g fill="#f3f1ec"><rect x="136" y="105" width="28" height="43" rx="14"/><rect x="476" y="105" width="28" height="43" rx="14"/><rect x="305" y="70" width="30" height="48" rx="15"/></g>
+<path d="M320 190 L330 212 L354 214 L336 230 L341 254 L320 242 L299 254 L304 230 L286 214 L310 212 Z" fill="#f3f1ec"/>
+</svg>

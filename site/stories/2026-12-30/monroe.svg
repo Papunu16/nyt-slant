@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a globe showing the Americas beside a torn document">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<circle cx="245" cy="180" r="115" fill="#1d3348" stroke="#f3f1ec" stroke-width="6"/>
+<path d="M165 115 L215 85 L270 100 L255 135 L220 150 L235 180 L205 190 L175 160 Z M245 195 L290 185 L315 220 L285 275 L260 280 L250 235 Z" fill="#9fb3c8"/>
+<path d="M400 70 H535 L540 145 L520 165 L545 190 L530 220 L540 295 H400 Z" fill="#f3f1ec"/>
+<path d="M420 110 H510 M420 145 H495 M420 225 H505 M420 260 H485" stroke="#121214" stroke-width="7" stroke-linecap="round"/>
+<path d="M390 185 L555 165" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+</svg>

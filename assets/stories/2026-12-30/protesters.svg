@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of protest signs linked by a dashed line to a microphone">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M180 190 L165 305 M320 165 L325 305" stroke="#f3f1ec" stroke-width="10"/>
+<rect x="95" y="90" width="155" height="105" rx="5" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" transform="rotate(-6 170 140)"/>
+<rect x="255" y="60" width="145" height="105" rx="5" fill="#f3f1ec" stroke="#f3f1ec" stroke-width="6" transform="rotate(5 320 110)"/>
+<path d="M125 130 H220 M128 158 H195" stroke="#9fb3c8" stroke-width="8" stroke-linecap="round"/>
+<path d="M285 100 H370 M285 128 H345" stroke="#b91c1c" stroke-width="8" stroke-linecap="round"/>
+<rect x="465" y="150" width="65" height="100" rx="32" fill="#b91c1c" stroke="#f3f1ec" stroke-width="6"/>
+<path d="M445 220 Q445 280 497 280 Q550 280 550 220 M497 280 V310 M460 310 H535" fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linecap="round"/>
+</svg>

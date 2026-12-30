@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of moving boxes and a chair in front of the Capitol">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M175 160 Q175 90 320 75 Q465 90 465 160 Z" fill="#1d3348" stroke="#9fb3c8" stroke-width="5"/>
+<path d="M320 75 V45 M160 165 H480" stroke="#9fb3c8" stroke-width="6"/>
+<rect x="130" y="185" width="170" height="115" fill="#9fb3c8" stroke="#f3f1ec" stroke-width="6"/>
+<path d="M130 220 H300 M215 185 V220" stroke="#121214" stroke-width="6"/>
+<rect x="320" y="140" width="130" height="160" fill="#1d3348" stroke="#f3f1ec" stroke-width="6"/>
+<path d="M320 180 H450 M385 140 V180" stroke="#f3f1ec" stroke-width="5"/>
+<path d="M490 170 V300 M575 225 V300 M490 225 H575 M490 170 H530" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90 303 H590" stroke="#f3f1ec" stroke-width="5"/>
+</svg>

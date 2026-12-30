@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a ballot and a gavel beside a dollar bill">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<rect x="100" y="150" width="255" height="135" rx="8" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" transform="rotate(-8 220 215)"/>
+<circle cx="227" cy="217" r="38" fill="none" stroke="#9fb3c8" stroke-width="6"/>
+<path d="M227 195 V240 M240 204 Q220 195 216 208 Q214 218 228 218 Q243 220 238 230 Q230 238 214 230" fill="none" stroke="#9fb3c8" stroke-width="5"/>
+<g transform="rotate(-35 450 150)"><rect x="380" y="100" width="145" height="65" rx="8" fill="#b91c1c" stroke="#f3f1ec" stroke-width="6"/><rect x="438" y="165" width="28" height="135" rx="8" fill="#f3f1ec"/></g>
+<rect x="380" y="290" width="180" height="22" rx="5" fill="#9fb3c8"/>
+</svg>

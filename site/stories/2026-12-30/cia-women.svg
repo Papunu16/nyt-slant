@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a ladder with several broken rungs">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M230 40 L190 310 M410 40 L450 310" stroke="#f3f1ec" stroke-width="12" stroke-linecap="round"/>
+<path d="M225 85 H415 M219 135 H421" stroke="#9fb3c8" stroke-width="12" stroke-linecap="round"/>
+<path d="M213 185 H290 M355 185 H428" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+<path d="M207 235 H245 M390 235 H434" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+<path d="M200 285 H441" stroke="#9fb3c8" stroke-width="12" stroke-linecap="round"/>
+<circle cx="520" cy="110" r="27" fill="#f3f1ec"/>
+<path d="M520 140 L480 225 H560 Z M520 225 V285" fill="#b91c1c" stroke="#f3f1ec" stroke-width="5" stroke-linejoin="round"/>
+</svg>

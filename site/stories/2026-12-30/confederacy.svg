@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a cracked monument on a pedestal">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M285 70 L320 40 L355 70 L370 220 H270 Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round"/>
+<path d="M320 95 L302 130 L337 155 L315 195" fill="none" stroke="#dc2626" stroke-width="7" stroke-linejoin="round"/>
+<rect x="235" y="220" width="170" height="35" fill="#f3f1ec"/>
+<rect x="200" y="255" width="240" height="50" fill="#9fb3c8"/>
+<path d="M110 305 H530" stroke="#f3f1ec" stroke-width="6" stroke-linecap="round"/>
+<g fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round"><path d="M150 120 L190 145 M130 185 H180 M490 120 L450 145 M510 185 H460"/></g>
+</svg>

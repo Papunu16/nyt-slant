@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a divided Capitol dome">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M110 290 H530 M140 270 H500 M175 270 V195 H465 V270" fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round"/>
+<path d="M155 195 L305 160 L305 120 Q205 125 195 180 Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round"/>
+<path d="M335 195 L480 195 L445 180 Q430 125 335 120 Z" fill="#b91c1c" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round"/>
+<path d="M320 55 L305 95 L335 125 L310 160 L330 200 L305 240 L325 275" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215 200 V265 M260 200 V265 M380 200 V265 M425 200 V265" stroke="#9fb3c8" stroke-width="10"/>
+</svg>

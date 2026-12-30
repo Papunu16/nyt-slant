@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a lone figure facing a circle of disapproving speech bubbles">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<circle cx="320" cy="175" r="32" fill="#f3f1ec"/>
+<path d="M270 280 Q270 218 320 218 Q370 218 370 280 Z" fill="#b91c1c" stroke="#f3f1ec" stroke-width="6"/>
+<g fill="#1d3348" stroke="#9fb3c8" stroke-width="5" stroke-linejoin="round">
+<path d="M75 65 H195 V130 H125 L100 153 V130 H75 Z"/>
+<path d="M445 65 H565 V130 H540 V153 L515 130 H445 Z"/>
+<path d="M75 210 H190 V275 H115 V300 L95 275 H75 Z" transform="translate(0 0)"/>
+<path d="M450 210 H565 V275 H540 L520 300 V275 H450 Z"/>
+</g>
+<g stroke="#dc2626" stroke-width="7" stroke-linecap="round"><path d="M120 83 L150 113 M150 83 L120 113 M490 83 L520 113 M520 83 L490 113 M118 228 L146 256 M146 228 L118 256 M493 228 L521 256 M521 228 L493 256"/></g>
+</svg>
