@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-31",
+  "edition_label": "Thursday, December 31, 2026",
+  "edition_number": 6,
+  "sources_checked": [
+    "NYT Homepage, Politics, U.S. and Opinion RSS",
+    "Washington Post Politics, National and Opinions RSS",
+    "Los Angeles Times Politics, Opinion, California and World-Nation RSS",
+    "Politico Politics, Congress, White House and other topic RSS",
+    "The Atlantic Politics and All RSS",
+    "CNN Politics",
+    "MS NOW (ms.now and msnbc.com)"
+  ],
+  "intro": "Ten stories. Two columns. Five on the left lean against Trump and the GOP. Five on the right lean toward Democrats and progressive causes. Facts first. Then the slant. Each one gets a Slant Meter from 1 to 10, and a call-out on the sharpest point. The source pool is seven outlets: The New York Times, The Washington Post, the Los Angeles Times, Politico, The Atlantic, CNN and MS NOW.",
+  "against_gop": [
+    {
+      "headline": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "outlet": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+      "section": "Politics",
+      "published": "December 29, 2026",
+      "byline": "Anton Troianovski and Edward Wong",
+      "slant_meter": 7,
+      "facts": "The New York Times compares the Trump administration’s claim that Cuba’s ties to Russia and China helped justify this week’s U.S. strikes with Trump’s cordial relations with the leaders of those two countries. The article says Trump has questioned tougher measures against China and did not invite Ukraine’s president to a summit in Florida. It also notes that much of his administration still treats Russia and China as competitors.",
+      "slant": [
+        "The headline sets the verdict before you get to the first sentence: Trump cites a threat, but he “Befriends” the people behind it. The Times calls his stance on Cuba “bellicose,” says he went out of his way “to play nice with Xi,” and puts the whole thing in “an already jumbled US foreign policy.”",
+        "That’s opinion language in a straight news story, and it keeps piling on with “rhetorical whiplash” and Trump’s “expansionist” approach to the Western Hemisphere. The word “putative” is used for Russian and Chinese threats to Greenland, which the Times says many experts dismissed.",
+        "The Times also quotes the Kremlin and Beijing condemning the strikes, and ends the available syndicated text with analysts withholding judgment on the administration’s claims. This analysis is based on the syndicated copy published by Deccan Herald."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The Times repeatedly characterizes Trump’s diplomacy with Russia and China as personal friendliness and “rhetorical whiplash,” while giving only a brief mention to its own reporting that his administration continued intelligence support for Ukraine and some efforts to restrict China’s access to AI chips.",
+      "image": "stories/2026-12-31/cuba-russia-china.svg",
+      "image_alt": "Editorial illustration of a globe between two flags"
+    },
+    {
+      "headline": "Trump officials race to advance his plan for Lincoln Memorial promenade",
+      "outlet": "Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/12/30/trumps-newest-construction-plan-promenade-races-into-reviews/",
+      "section": "Politics",
+      "published": "December 30, 2026",
+      "byline": "Dan Diamond and Jake Spring",
+      "slant_meter": 7,
+      "facts": "The Washington Post reports that the Trump administration plans to bring its proposed Lincoln Memorial promenade before the National Capital Planning Commission on December 31. The project would add a walkway and plaza west of the memorial, and the commission is being asked to waive its approval process. The National Park Service has spent $1 million from park-pass revenue on design and legal work.",
+      "slant": [
+        "The Post’s headline says Trump officials “race” to advance the plan, and the story is built around critics who are alarmed, puzzled or worse. It says the Park Service “siphoned money” from national park passes, a word that makes a transfer of funds sound like theft.",
+        "The most flattering description in the administration’s favor, Trump’s own line about a simple and beautiful design, is quickly followed by an anonymous insider calling it a “monstrosity.” The Post lists Democrats’ vows to stop the projects and mentions Trump’s “dwindling time in office,” which adds little beyond a jab.",
+        "One D.C. runner who supports making the area safer for pedestrians gets the final word, but only after a long parade of opposition. This analysis is based on the syndicated copy published by the Anchorage Daily News."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "The Post describes the use of park-pass revenue with the loaded verb “siphoned,” even though the article itself doesn’t identify any finding that the spending was unauthorized.",
+      "image": "stories/2026-12-31/promenade.svg",
+      "image_alt": "Editorial illustration of a memorial at the end of a long walkway leading to an arch"
+    },
+    {
+      "headline": "Soaring payments, servicing chaos: Borrowers face hardship in Trump’s student loan overhaul",
+      "outlet": "Los Angeles Times",
+      "url": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden",
+      "section": "California",
+      "published": "December 31, 2026",
+      "byline": "Andrew Khouri",
+      "slant_meter": 6,
+      "facts": "Millions of federal student loan borrowers are moving out of the Biden administration’s SAVE repayment plan after the Trump administration agreed to end it to settle a lawsuit by Republican state attorneys general. Many borrowers face higher monthly payments, and some report problems with their loan servicers. Courts had blocked SAVE after the plan was launched in 2023.",
+      "slant": [
+        "Count the hardship words before you even start reading: “Soaring payments,” “servicing chaos,” “hardship,” and all of it pinned to Trump. The first paragraph opens with “Sticker shock” and monthly bills “ballooning.”",
+        "The Times calls SAVE “a more generous and lenient” program, as though leniency were the only measure that matters. When the administration calls the program illegal, the Times puts “illegal” in quotation marks and presents it purely as the administration’s view.",
+        "To its credit, the article eventually mentions the courts, the estimated $475 billion cost to taxpayers and a conservative critic. Those details arrive well after the reader has been told whom to blame."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The headline attributes the end of SAVE to “Trump’s student loan overhaul,” while the article delays until later paragraphs that federal courts had already put the plan on hold and that the Penn Wharton Budget Model estimated its cost at $475 billion over 10 years.",
+      "image": "stories/2026-12-31/student-loans.svg",
+      "image_alt": "Editorial illustration of a graduation cap above rising bills"
+    },
+    {
+      "headline": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+      "outlet": "CNN",
+      "url": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
+      "section": "Politics",
+      "published": "December 30, 2026",
+      "byline": "Kylie Atwood, Natasha Bertrand, Zachary Cohen",
+      "slant_meter": 7,
+      "facts": "CNN reports, citing three anonymous sources, that a recent CIA assessment found Cuba’s homemade drones could not reach the continental United States. The intelligence says the drones were intended to defend Cuba against a possible U.S. incursion. The White House told CNN that Trump’s strikes removed a threat from an anti-American communist regime.",
+      "slant": [
+        "CNN puts quotation marks around “precision” when describing the strikes, a small punctuation choice that invites readers to doubt the administration’s own term. It then states flatly, “But intelligence from his own government didn’t support that conclusion.”",
+        "The report is based on anonymous sources describing an assessment that readers can’t see, and the CIA declined to comment. CNN later writes that the administration had “acknowledged that there wasn’t an imminent threat,” without quoting anyone on the record making that acknowledgment.",
+        "When Trump refers to further weapons he called classified, CNN follows with his comments and says it remains unclear what evidence he reviewed. Skepticism about a military strike is fair, but CNN presents its sources’ account as settling the question."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "CNN relies on three unnamed sources for its central finding, and it never quotes an official statement supporting its claim that the administration “acknowledged that there wasn’t an imminent threat.”",
+      "image": "stories/2026-12-31/cuba-drones.svg",
+      "image_alt": "Editorial illustration of a drone above an island and a question mark"
+    },
+    {
+      "headline": "White House sells Georgia arms months after Trump family Tbilisi deal",
+      "outlet": "MS NOW",
+      "url": "https://www.ms.now/news/white-house-arms-sale-georgia-trump-tower-tbilisi",
+      "section": "News",
+      "published": "December 31, 2026",
+      "byline": "Ilya Marritz, David Rohde, Julia Jester",
+      "slant_meter": 6,
+      "facts": "The Trump administration approved an $11.7 million sale of carbine rifles to Georgia three months after Georgia’s prime minister promoted a Trump-branded tower in Tbilisi. Members of both parties in Congress objected to the timing and to Georgia’s relations with Russia, China and Iran. MS NOW reports that no evidence has emerged linking the real estate deal to the arms sale.",
+      "slant": [
+        "The headline ties the arms sale to the Trump family deal, and the two events are welded together in the opening paragraph. To its credit, MS NOW says in the second paragraph that “No evidence has emerged” linking them.",
+        "That disclaimer doesn’t stop the article from giving prominent space to Sen. Richard Blumenthal, who says the timing raises “clear corruption questions.” MS NOW calls the sale “unilateral” and says its timing “effectively deprives” Congress of a say.",
+        "The article does quote the State Department saying Congress had been “fully consulted,” and it includes Republican Joe Wilson’s criticism of the sale. Still, the framing invites a corruption suspicion that the reporting itself says it can’t prove."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "MS NOW builds its headline and lead around the sequence of the Trump family project and the arms sale, while acknowledging that no evidence has emerged that the two are linked.",
+      "image": "stories/2026-12-31/georgia-arms.svg",
+      "image_alt": "Editorial illustration of a tower beside a shipping crate"
+    }
+  ],
+  "toward_democrats": [
+    {
+      "headline": "Column: Affordability or accountability? Congress needs to do both",
+      "outlet": "Los Angeles Times",
+      "url": "https://www.latimes.com/opinion/story/2026-12-31/affordability-or-accountability-congress-needs-to-do-both",
+      "section": "Opinion",
+      "published": "December 31, 2026",
+      "byline": "Jackie Calmes",
+      "slant_meter": 9,
+      "facts": "In a Los Angeles Times column, Jackie Calmes argues that the incoming Democratic Congress should pursue both affordability measures and investigations of the Trump administration. She describes Democrats’ plans for their first 100 days, including raising the minimum wage and restoring benefit programs. Calmes says separate committees can carry out investigations at the same time.",
+      "slant": [
+        "Calmes is writing a labeled opinion column, and she doesn’t spare a single adjective. Trump is accused of “wanton disregard for constitutional constraints,” his ballroom is a “monstrosity,” and he is “an out-of-control president.”",
+        "Democrats, meanwhile, have promised “affordability initiatives that Americans crave,” and when Calmes quotes Democratic Rep. Pete Aguilar, she adds that he “correctly said” the party would tackle both priorities. She describes Republican changes to Medicaid, Obamacare and SNAP as benefits Republicans “shaved last year.”",
+        "The column treats Democratic promises as the obvious remedy and includes no counterargument from Republicans."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "Calmes inserts her own endorsement into the column by writing that Democratic Rep. Pete Aguilar “correctly said” Democrats would tackle affordability and accountability on day one.",
+      "image": "stories/2026-12-31/calmes.svg",
+      "image_alt": "Editorial illustration of a Capitol dome above a scale holding a grocery bag and a gavel"
+    },
+    {
+      "headline": "Can Texas Democrats Get Anything Done?",
+      "outlet": "The Atlantic",
+      "url": "https://www.theatlantic.com/politics/2026/12/texas-democrats-abortion/689924/",
+      "section": "Politics",
+      "published": "December 31, 2026",
+      "byline": "Gabby Deutch",
+      "slant_meter": 6,
+      "facts": "The Atlantic examines what Texas Democrats can accomplish after winning every statewide office on November’s ballot and control of the state House. Republicans still control the state Senate, limiting changes to abortion law and other policies. Democrats are considering incremental abortion-law changes ahead of the legislative session that opens January 12.",
+      "slant": [
+        "The Atlantic opens on a sentimental note, with Texas Democrats drying their “happy tears” after a victory that ended decades in the minority. It calls the state’s abortion ban “one of the strictest and most punitive” in the country and describes the political debate in terms of “abortion protections.”",
+        "That’s the advocates’ vocabulary. Incoming Democrats are presented as reasonable compromisers, and the article says Governor-elect Gina Hinojosa “has presented herself as a commonsense peacemaker,” distancing her from predecessors and their “political flamethrowing.”",
+        "The author does include quotes from anti-abortion groups and honestly reports that abortion was not central to the Democrats’ platform. But the overall picture still casts Democrats as the pragmatic side and Republicans as the obstacle."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "The Atlantic adopts the vocabulary of abortion-rights advocates by calling past abortion rights “abortion protections,” and describes the new governor’s cautious approach as that of “a commonsense peacemaker.”",
+      "image": "stories/2026-12-31/texas-democrats.svg",
+      "image_alt": "Editorial illustration of the outline of Texas with a star"
+    },
+    {
+      "headline": "What Just Happened? Wrapping Up a Pivotal Election Year.",
+      "outlet": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
+      "section": "Elections",
+      "published": "December 30, 2026",
+      "byline": "Caroline Soler, Ruth Igielnik and Christine Zhang",
+      "slant_meter": 5,
+      "facts": "The New York Times reviews data from the 2026 midterm elections, in which Democrats won control of both chambers of Congress. The analysis says voters across many demographic groups shifted toward Democrats, with cost of living and immigration among the top issues. It also notes that polls underestimated Democratic support.",
+      "slant": [
+        "Most of this piece is data, and it includes findings that cut against progressives, such as their weaker performance in some Senate races. The slant comes through in the word choices: Black voters drove “astonishing wins,” progressives made “strides,” and the election produced an “astounding number” of superlatives.",
+        "Republicans, by contrast, redrew districts “to help themselves” in an effort “to tilt the playing field in their favor.” The Times doesn’t describe similar efforts by Democrats in its discussion of redistricting.",
+        "It closes with a celebratory list of historic firsts among the winners, most of them Democrats. This analysis is based on the syndicated copy published by the Las Vegas Sun."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The Times section on redistricting discusses only Republican-drawn maps, describing them as an effort “to tilt the playing field,” and gives no comparable accounting of Democratic redistricting.",
+      "image": "stories/2026-12-31/election-wrap.svg",
+      "image_alt": "Editorial illustration of a ballot box and a rising bar chart"
+    },
+    {
+      "headline": "Democrats are falling for Trump’s voucher scheme",
+      "outlet": "MS NOW",
+      "url": "https://www.ms.now/opinion/voucher-tax-credit-whitmer-shapiro-newsom",
+      "section": "Opinion",
+      "published": "December 30, 2026",
+      "byline": "Christopher Lubienski",
+      "slant_meter": 8,
+      "facts": "Christopher Lubienski argues in an MS NOW opinion piece that Democratic governors should reject a new federal tax credit for donations to scholarship organizations. The credit, part of the Republicans’ 2025 tax package, allows taxpayers to claim up to $1,700 for such contributions. Governors have until January 1 to decide whether their states will participate.",
+      "slant": [
+        "The headline calls the program “Trump’s voucher scheme,” and that’s before the author, an education researcher, gets started. Lubienski writes that “Research is clear” that voucher programs fail, and that voters “have repeatedly rejected” them.",
+        "He selects studies from Indiana, Louisiana and Ohio that found learning losses, and he dismisses the supporters’ arguments in a few sentences. The phrase “free money” goes in quotation marks every time.",
+        "He closes by saying the program “answers to no one” and urging governors to “shield children” from it. This is a clearly labeled opinion column, but it’s a one-sided case for the progressive position on public education."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "Lubienski argues that the research on vouchers is clear while citing only studies reporting negative results; the column doesn’t include a response from a school-choice advocate or from any of the Democratic governors who chose to participate.",
+      "image": "stories/2026-12-31/vouchers.svg",
+      "image_alt": "Editorial illustration of a public school building and a stack of coins"
+    },
+    {
+      "headline": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+      "outlet": "Politico",
+      "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+      "section": "Politics",
+      "published": "December 31, 2026",
+      "byline": "Erin Doherty and Jessie Blaeser",
+      "slant_meter": 5,
+      "facts": "A new Politico poll found that 2024 Harris voters are more likely than 2024 Trump voters to say they could not support a candidate who disagrees with them on major issues. The survey covered topics including corruption, health care, abortion and the cost of living. It also found divisions within both parties ahead of the 2028 presidential race.",
+      "slant": [
+        "The headline oversimplifies its own poll: “Republicans don’t” have deal-breakers, yet the article later reports that majorities of Republican voters named corruption, the cost of living and immigration as deal-breakers. Politico describes Democratic voters by the length of their list of convictions and Republican voters as “more forgiving.”",
+        "It then turns to explanations built around “loyalty to the president and his MAGA movement,” quoting Republican strategists to that effect. That leaves Democratic voters looking like principled citizens and Republican voters looking like loyal followers.",
+        "The article does note that Democrats’ strictness will make their own primary harder, so the slant is moderate rather than overwhelming."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The headline says Democrats have a long list of deal-breakers and adds “Republicans don’t,” but the article reports that majorities of Republican voters called corruption, the cost of living and immigration deal-breakers.",
+      "image": "stories/2026-12-31/politico-poll.svg",
+      "image_alt": "Editorial illustration of two groups of ballot cards beside poll bars"
+    }
+  ]
+}

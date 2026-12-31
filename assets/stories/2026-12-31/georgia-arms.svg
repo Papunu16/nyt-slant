@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a tower beside a shipping crate">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M150 310V110L220 45L290 110V310Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><g stroke="#9fb3c8" stroke-width="8"><path d="M180 125H260M180 165H260M180 205H260M180 245H260"/></g>
+<rect x="345" y="165" width="190" height="145" fill="#9fb3c8" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M345 165L535 310M535 165L345 310M370 165H510" fill="none" stroke="#121214" stroke-width="7"/>
+<path d="M320 100H520M490 75L525 100L490 125" fill="none" stroke="#dc2626" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M80 312H580" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

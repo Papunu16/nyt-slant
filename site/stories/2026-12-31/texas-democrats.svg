@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of the outline of Texas with a star">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M235 50H355V105H395L380 145L430 160L465 145L500 180L450 220L435 265L390 275L375 320L340 290L315 245L260 235L225 190L175 185L165 150L210 135L235 140Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 125L328 160L365 160L335 182L346 218L315 196L284 218L295 182L265 160L302 160Z" fill="#f3f1ec"/>
+<circle cx="110" cy="110" r="18" fill="#b91c1c"/><circle cx="545" cy="265" r="18" fill="#9fb3c8"/>
+</svg>

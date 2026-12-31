@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of two groups of ballot cards beside poll bars">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<rect x="115" y="60" width="180" height="245" rx="10" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="350" y="60" width="180" height="245" rx="10" fill="#121214" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="8" stroke-linecap="round"><path d="M145 110L158 123L180 98M200 112H265M145 165L158 178L180 153M200 167H265M145 220L158 233L180 208M200 222H265M145 270L158 283L180 258M200 272H265"/></g>
+<g stroke="#b91c1c" stroke-width="10" stroke-linecap="round"><path d="M385 112H495M385 167H465M385 222H480M385 272H440"/></g>
+</svg>

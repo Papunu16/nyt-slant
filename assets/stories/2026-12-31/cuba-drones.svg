@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a drone above an island and a question mark">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M150 115L490 235M490 115L150 235" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><g fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="150" cy="110" rx="75" ry="18"/><ellipse cx="490" cy="110" rx="75" ry="18"/><ellipse cx="150" cy="240" rx="75" ry="18"/><ellipse cx="490" cy="240" rx="75" ry="18"/></g>
+<rect x="255" y="135" width="130" height="80" rx="30" fill="#9fb3c8" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="320" cy="175" r="22" fill="#b91c1c"/>
+<path d="M110 310Q180 270 260 290T430 285T545 310Q390 330 280 320T110 310Z" fill="#1d3348" stroke="#9fb3c8" stroke-width="5"/>
+</svg>

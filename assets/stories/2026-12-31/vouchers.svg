@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a public school building and a stack of coins">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M90 135L260 65L430 135Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="110" y="140" width="300" height="160" fill="#121214" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="260" cy="110" r="15" fill="#f3f1ec"/>
+<g fill="#9fb3c8"><rect x="140" y="170" width="60" height="50"/><rect x="320" y="170" width="60" height="50"/><rect x="140" y="240" width="60" height="35"/><rect x="320" y="240" width="60" height="35"/></g><rect x="230" y="210" width="60" height="90" fill="#b91c1c"/>
+<g fill="#9fb3c8" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="505" cy="285" rx="60" ry="20"/><path d="M445 285V250Q505 215 565 250V285M445 250V215Q505 180 565 215V250"/></g><ellipse cx="505" cy="215" rx="60" ry="20" fill="#dc2626" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M75 303H580" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

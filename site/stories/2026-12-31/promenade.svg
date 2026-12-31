@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a memorial at the end of a long walkway leading to an arch">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<path d="M175 125L320 65L465 125Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M170 137H470M170 218H470" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 145V210M248 145V210M296 145V210M344 145V210M392 145V210M440 145V210" stroke="#9fb3c8" stroke-width="13"/>
+<path d="M285 225L180 325H460L355 225Z" fill="#1d3348" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M320 245V265M320 282V310" stroke="#dc2626" stroke-width="8"/>
+<circle cx="535" cy="105" r="48" fill="#121214" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M535 75V105L558 120" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
+</svg>
