@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a courthouse and scales of justice">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#4f7fa6"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M320 60V300M240 305H400M160 110H480"/><path d="M170 110L120 220H220Z M470 110L420 220H520Z"/><path d="M120 220Q170 270 220 220 M420 220Q470 270 520 220" fill="#1d3348"/><circle cx="320" cy="60" r="12" fill="#dc2626" stroke="#dc2626"/></g>
+</svg>

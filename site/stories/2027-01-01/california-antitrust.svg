@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of office buildings beneath a magnifying glass">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#4f7fa6"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M120 310V120H235V310M235 310V65H370V310M370 310V155H460" fill="#1d3348"/><path d="M150 155H205M150 195H205M150 235H205M270 105H335M270 145H335M270 185H335M270 225H335" stroke="#9fb3c8"/><path d="M80 310H560"/><circle cx="450" cy="185" r="65" fill="#121214" stroke="#dc2626" stroke-width="12"/><path d="M497 232L555 295" stroke="#dc2626" stroke-width="18"/></g>
+</svg>

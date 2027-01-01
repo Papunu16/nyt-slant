@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a gavel above a document">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><rect x="190" y="175" width="260" height="140" rx="5" fill="#1d3348"/><path d="M220 220H415M220 250H415M220 280H350" stroke="#9fb3c8"/><g transform="rotate(-30 320 120)"><rect x="220" y="85" width="130" height="70" rx="10" fill="#9fb3c8"/><path d="M285 155V205"/><path d="M350 120H475" stroke-width="16"/></g></g>
+</svg>

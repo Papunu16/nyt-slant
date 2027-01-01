@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a thermometer beside the Earth">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#4f7fa6"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><circle cx="365" cy="180" r="120" fill="#1d3348"/><path d="M290 110L335 90L365 125L340 160L370 185L350 220L300 210L280 170Z M410 95L455 125L475 175L430 190L410 230L430 270L385 295L390 250L395 220" fill="#9fb3c8"/><rect x="145" y="65" width="45" height="205" rx="22" fill="#121214"/><circle cx="167" cy="280" r="35" fill="#dc2626" stroke="#dc2626"/><path d="M167 275V120" stroke="#dc2626" stroke-width="16"/></g>
+</svg>

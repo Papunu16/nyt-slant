@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of two opposing groups facing each other">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M320 55V305" stroke="#9fb3c8" stroke-dasharray="10 12"/><path d="M90 160H250M215 125L250 160L215 195" stroke="#dc2626" stroke-width="10"/><path d="M550 200H390M425 165L390 200L425 235" stroke="#9fb3c8" stroke-width="10"/><circle cx="150" cy="90" r="25" fill="#1d3348"/><circle cx="490" cy="270" r="25" fill="#1d3348"/><path d="M105 290L150 215L195 290Z" fill="#1d3348"/><path d="M445 145L490 70L535 145Z" fill="#1d3348"/></g>
+</svg>

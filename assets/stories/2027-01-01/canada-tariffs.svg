@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a car beside a rising price tag">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M100 230V175L145 160L190 105H340L400 165L435 180V240H100Z" fill="#1d3348"/><path d="M165 160H380M205 120L175 160M270 110V160"/><circle cx="170" cy="245" r="32" fill="#121214"/><circle cx="360" cy="245" r="32" fill="#121214"/><path d="M465 100L525 65L585 125L530 185Z" fill="#9fb3c8"/><circle cx="525" cy="100" r="8" fill="#121214"/><path d="M530 290V205M500 235L530 205L560 235" stroke="#dc2626" stroke-width="10"/></g>
+</svg>

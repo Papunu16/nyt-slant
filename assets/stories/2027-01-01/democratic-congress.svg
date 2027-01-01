@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of the Capitol dome above a sunrise">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#4f7fa6"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M120 300H520M140 275H500M155 180H485M175 180L320 105L465 180Z" fill="#1d3348"/><path d="M250 120Q250 60 320 55Q390 60 390 120" fill="#1d3348"/><path d="M320 55V30"/><path d="M185 190V265M250 190V265M320 190V265M390 190V265M455 190V265" stroke="#9fb3c8" stroke-width="15"/><path d="M80 130H130M510 130H560M100 90L140 110M540 90L500 110" stroke="#dc2626"/></g>
+</svg>

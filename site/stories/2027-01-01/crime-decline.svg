@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a police badge beside a falling chart">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M200 55L290 90V185Q285 270 200 310Q115 270 110 185V90Z" fill="#1d3348"/><path d="M200 120L216 155L254 159L225 184L234 222L200 202L166 222L175 184L146 159L184 155Z" fill="#9fb3c8"/><path d="M340 70V300H575"/><path d="M360 110L410 150L455 135L500 215L555 245" stroke="#dc2626" stroke-width="10"/></g>
+</svg>

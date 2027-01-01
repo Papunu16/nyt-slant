@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a shield beneath incoming missiles">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+<g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M320 100L420 140V215Q410 285 320 320Q230 285 220 215V140Z" fill="#1d3348"/><path d="M320 105V315"/><path d="M320 140L415 178V215Q408 275 320 305Z" fill="#9fb3c8"/><path d="M130 55L205 145M175 140L205 145L198 115M510 55L440 145M470 140L440 145L447 115" stroke="#dc2626" stroke-width="10"/><path d="M320 40V72" stroke="#dc2626" stroke-width="10"/></g>
+</svg>
