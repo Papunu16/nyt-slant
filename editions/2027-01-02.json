@@ -1,0 +1,219 @@
+{
+  "date": "2027-01-02",
+  "edition_label": "Saturday, January 2, 2027",
+  "edition_number": 8,
+  "sources_checked": [
+    "NYT Homepage, Politics, U.S. and Opinion RSS",
+    "Washington Post Politics, National and Opinions RSS",
+    "Los Angeles Times Politics, Opinion, California and World-Nation RSS",
+    "Politico Politics, Congress, White House and other topic RSS",
+    "The Atlantic Politics and All RSS",
+    "CNN Politics",
+    "MS NOW (ms.now and msnbc.com)"
+  ],
+  "intro": "Ten stories. Two columns. Five on the left lean against Trump and the GOP. Five on the right lean toward Democrats and progressive causes. Facts first. Then the slant. Each one gets a Slant Meter from 1 to 10, and a call-out on the sharpest point. The source pool is seven outlets: The New York Times, The Washington Post, the Los Angeles Times, Politico, The Atlantic, CNN and MS NOW.",
+  "against_gop": [
+    {
+      "headline": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+      "outlet": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+      "section": "Politics",
+      "published": "January 1, 2027",
+      "byline": "Elizabeth Williamson",
+      "slant_meter": 8,
+      "facts": "The New York Times reports that the Kennedy Center is closed and that more than a third of the board seats held by Trump’s allies are in flux. The board added Trump’s name to the building in December 2025, a federal judge ordered it removed, and Trump is still pursuing the renaming in court.",
+      "slant": [
+        "The headline announces “Chaos” before the reader gets a single fact, and pins it on “Trump’s Trustees.”",
+        "The Times then writes that the board, “After doing his bidding,” is “both instrument and victim of his damage to the center itself,” which settles the question of blame in the narrator’s own voice.",
+        "Richard Grenell is introduced as “a bombastic loyalist” who conducted “mass firings,” while his predecessor gets the respectful label “a nationally known arts administrator.”",
+        "The Times does include Grenell’s argument that the center’s financial problems came from its former leadership, but gives it one sentence. This analysis uses the full article as republished by The Boston Globe, because the original New York Times page could not be loaded."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "The Times describes the board in its own words as “both instrument and victim of his damage to the center itself,” turning an editorial verdict into reported prose.",
+      "image": "stories/2027-01-02/kennedy-center.svg",
+      "image_alt": "Editorial illustration of a performing arts center marquee"
+    },
+    {
+      "headline": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+      "outlet": "CNN",
+      "url": "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons",
+      "section": "Politics",
+      "published": "January 1, 2027",
+      "byline": "Natasha Bertrand and Katie Bo Lillis",
+      "slant_meter": 6,
+      "facts": "CNN reports, citing two people familiar with the intelligence, that Iran is developing chemical weapons and wants to use them against U.S. and Israeli targets. The Trump administration used that intelligence as part of its justification for resuming major strikes on Iran, while CNN’s sources said no imminent threat had been identified.",
+      "slant": [
+        "CNN’s headline reports a serious threat and then immediately undercuts it with “but intel shows no imminent threat, sources say.”",
+        "CNN says the administration used the intelligence “as part of its justification” for the strikes, and it gives Democratic Rep. Jim Himes a long quote denouncing the president’s “incoherent claims” and calling him “lawless and out of control.”",
+        "When CNN turns to the declassified intelligence report, it adds that “it’s unclear when the report was produced” and describes its scenarios as “hypothetical scenarios.”",
+        "To its credit, CNN reports the administration’s warnings and says the intelligence has made clear Iran’s desire to use such weapons. Still, the story closes by suggesting Iran would likely attack inside the U.S. only if the Trump administration escalated further, leaving the reader to put the blame on Washington."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "CNN’s final paragraph suggests Iran would likely attack inside the U.S. only if “the Trump administration further escalated its war against Tehran — something it did on Friday night.”",
+      "image": "stories/2027-01-02/iran-intelligence.svg",
+      "image_alt": "Editorial illustration of an intelligence document beside a warning symbol"
+    },
+    {
+      "headline": "Trump Takes Another Shot at Iran",
+      "outlet": "The Atlantic",
+      "url": "https://www.theatlantic.com/national-security/2027/01/iran-strikes-trump-israel/689999",
+      "section": "National Security",
+      "published": "January 1, 2027",
+      "byline": "Nancy A. Youssef and Jonathan Lemire",
+      "slant_meter": 8,
+      "facts": "The United States and Israel resumed large-scale attacks on Iran on January 1, ten months after the war began. The Atlantic reports that the strikes included the largest U.S. nonnuclear bomb and argues that the two countries did not explain how they expected to win.",
+      "slant": [
+        "The Atlantic’s subtitle delivers the verdict up front: the U.S. and Israel “offered no explanation for why this time will be different.”",
+        "The opening line has Trump having “launched strikes and slung threats” in an effort “to bend Iran to his will,” a phrasing that makes a national security campaign sound like a personal power trip.",
+        "The authors guess at motives, writing that the Americans and Israelis “apparently hope that more of the same tactics might yield a different result,” and then say Trump “has become fixated on Tehran.”",
+        "They describe an earlier cycle in which Trump “would bluster and then fail to follow through.” Only the opening portion of this article was accessible, so this analysis is limited to the headline, subtitle and first two paragraphs."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "The Atlantic attributes personal motives to Trump, saying he “has become fixated on Tehran” and tried “to bend Iran to his will,” in the opening paragraphs.",
+      "image": "stories/2027-01-02/atlantic-iran.svg",
+      "image_alt": "Editorial illustration of an aircraft above a target"
+    },
+    {
+      "headline": "Trump’s new press secretary is another performer. America deserves answers.",
+      "outlet": "MS NOW",
+      "url": "https://www.ms.now/opinion/mike-waltz-press-secretary-unqualified",
+      "section": "Opinion",
+      "published": "January 2, 2027",
+      "byline": "Symone D. Sanders Townsend",
+      "slant_meter": 9,
+      "facts": "Mike Waltz, a former congressman, national security adviser and U.S. ambassador to the United Nations, became White House press secretary on January 1. In an MS NOW opinion column, Symone D. Sanders Townsend argues that Waltz is unqualified and says the administration owes the public answers about its military operations.",
+      "slant": [
+        "The column wastes no time: “Waltz is unqualified for this job.” That verdict comes right before the author lists his service as a congressman, national security adviser and ambassador, which reads like an odd résumé for someone supposedly unfit to speak for the government.",
+        "Then comes the mind-reading: Waltz was picked because “He is willing to say anything,” and performing for the president is “the prerequisite for anyone who faces the public.”",
+        "The author goes further, declaring that “Trump’s White House has been lying from that podium since the beginning,” and supports that sweeping accusation with Sean Spicer’s 2017 crowd-size remarks.",
+        "The Pentagon’s denial of Democratic allegations about classification gets a single short sentence. This is labeled opinion, but the label doesn’t turn speculation about a man’s motives into evidence."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The column asserts that Waltz “is willing to say anything” without quoting any statement Waltz made as press secretary.",
+      "image": "stories/2027-01-02/press-secretary.svg",
+      "image_alt": "Editorial illustration of a press briefing podium and microphones"
+    },
+    {
+      "headline": "White House looks at using Cold War-era law to punish allies of Cuban government",
+      "outlet": "Politico",
+      "url": "https://www.politico.com/news/2026/12/31/white-house-looks-at-using-cold-war-era-law-to-punish-allies-of-cuban-government-01232115",
+      "section": "White House",
+      "published": "December 31, 2026",
+      "byline": "Sophia Cai",
+      "slant_meter": 6,
+      "facts": "President Trump signed a memo directing the attorney general to prioritize enforcement under the Communist Control Act of 1954 against people involved with the Cuban government. Politico reports that White House advisers had considered whether the law could be used against some members of the Democratic Socialists of America; the memo names no individuals or groups.",
+      "slant": [
+        "Politico’s headline chooses the word “punish,” and its first paragraph describes the directive as a “broadly worded memo.”",
+        "The story leads with anonymous advisers discussing a possible use against the Democratic Socialists of America, then acknowledges that the memo itself does not name anyone or define what counts as involvement.",
+        "A Harvard professor calls the move “a completely mindless invocation of the act,” and Politico leaves the criticism standing as an expert judgment.",
+        "When the counterargument arrives from conservative lawyer Mike Davis, Politico introduces him as someone “closely aligned with the White House” who advocates for “hardline legal tactics.” The article does quote Trump’s stated aim of preventing illegal conspiracies with Cuba, which gives readers the administration’s own explanation."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "Politico attaches a partisan characterization to the lawyer defending the administration, saying he “often advocates for hardline legal tactics to advance the MAGA agenda,” while presenting the Harvard critic simply by his academic title.",
+      "image": "stories/2027-01-02/communist-control-act.svg",
+      "image_alt": "Editorial illustration of a legal memorandum and a magnifying glass"
+    }
+  ],
+  "toward_democrats": [
+    {
+      "headline": "Democrats will control 2028 elections in key states after blue wave wiped out Trump allies",
+      "outlet": "CNN",
+      "url": "https://www.cnn.com/2027/01/02/politics/democrats-election-officials-2028-battlegrounds",
+      "section": "Politics",
+      "published": "January 2, 2027",
+      "byline": "Jeremy Herb, Tierney Sneed and Gabe Cohen",
+      "slant_meter": 8,
+      "facts": "Democrats will hold the office of chief election official in nearly every battleground state for the 2028 presidential election, CNN reports. Incoming Democratic officials are proposing changes to voter registration, mail voting and election administration in several states.",
+      "slant": [
+        "CNN starts by saying the midterms “wiped out” GOP officials who embraced “Trump’s lies about election fraud,” and the casting stays that lopsided throughout.",
+        "CNN says the new Democratic officials “will form a bulwark” against the administration and later describes their legislative push as a way to make it harder for the administration “to meddle with elections.”",
+        "Democratic proposals “expand voting protections,” while the Republican measures they would undo are “restrictions.” Same subject, two very different dictionaries.",
+        "CNN also puts scare quotes around “election integrity” when describing activists hired by a Republican-aligned election board staffer. One Republican official does get a sentence defending Ohio’s voter rolls, but the next paragraph immediately undercuts him with a reference to “mass purges.”"
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "CNN portrays Democrats as giving voters more access, with a path to “expand voting protections and roll back Republican-backed restrictions,” adopting the Democrats’ own description of both parties’ policies.",
+      "image": "stories/2027-01-02/election-officials.svg",
+      "image_alt": "Editorial illustration of a ballot box and a ballot"
+    },
+    {
+      "headline": "A record number of Black senators is worth celebrating — but it must come with real change",
+      "outlet": "MS NOW",
+      "url": "https://www.ms.now/opinion/seven-black-senators-colom-stratton-filibuster",
+      "section": "Opinion",
+      "published": "January 2, 2027",
+      "byline": "Laphonza Butler",
+      "slant_meter": 8,
+      "facts": "Seven Black senators will serve together when the new Congress is sworn in on January 3, the most in U.S. history. In an MS NOW opinion column, former Democratic senator Laphonza Butler celebrates the milestone and urges the incoming Congress to overcome obstacles such as the Senate filibuster.",
+      "slant": [
+        "Butler writes that voters in November “demanded” relief from living costs and “an end to the corruption and self-dealing,” presenting the Democratic agenda as the unanimous instruction of the electorate.",
+        "She describes the Supreme Court as one “that seems more responsive to powerful interests than ordinary Americans,” with “seems” doing very little to soften the charge.",
+        "The filibuster is “one of Washington’s most powerful tools of obstruction” and a “procedural weapon” tied to segregationist senators. No argument for keeping the filibuster appears.",
+        "Meanwhile, her former Democratic colleagues and the new members are “serious about making life more affordable” and “restoring faith in government.” It’s a signed opinion piece, and it makes no pretense of offering the other side."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "Butler claims that eliminating barriers such as the filibuster would deliver “the priorities the American people voted for,” equating the new Democratic majority’s priorities with those of all voters.",
+      "image": "stories/2027-01-02/black-senators.svg",
+      "image_alt": "Editorial illustration of the Senate chamber dome"
+    },
+    {
+      "headline": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more",
+      "outlet": "Los Angeles Times",
+      "url": "https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling",
+      "section": "California",
+      "published": "December 31, 2026",
+      "byline": "Sonja Sharp",
+      "slant_meter": 6,
+      "facts": "Outgoing California Gov. Gavin Newsom commuted the death sentences of 167 prisoners and asked the California Supreme Court to allow commutations for hundreds more. The court had declined to approve his broader request affecting inmates with multiple felony convictions.",
+      "slant": [
+        "The Los Angeles Times opens by calling Newsom’s commutations “the largest single act of mass mercy in modern U.S. history.” That’s a compassionate word choice, and it’s the newspaper’s own.",
+        "The court decision that stopped him becomes “a stinging defeat,” a phrase that puts the reader on the governor’s side of the loss.",
+        "Later, the paper refers to “Supporters of mass mercy,” again adopting the language of the people pushing to end the sentences, while the opposing side is labeled simply opponents.",
+        "Fairness requires noting that the article quotes the justices and a district attorney who objected, and the district attorney raises the concerns of victims’ families. Still, the sympathetic vocabulary is all on the governor’s side."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "The Los Angeles Times describes Newsom’s commutations as “mass mercy” in its opening paragraph and later calls proponents “Supporters of mass mercy,” repeatedly using the most sympathetic possible label.",
+      "image": "stories/2027-01-02/newsom-commutations.svg",
+      "image_alt": "Editorial illustration of prison bars and an open gate"
+    },
+    {
+      "headline": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+      "outlet": "Washington Post",
+      "url": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
+      "section": "Nation",
+      "published": "January 1, 2027",
+      "byline": "Maegan Vazquez",
+      "slant_meter": 5,
+      "facts": "More than 1,500 federal and state laws took effect on January 1, according to an estimate cited by The Washington Post. They include lower negotiated prices for 15 drugs covered by Medicare, minimum wage increases in 16 states, new Medicaid work requirements and restrictions on Affordable Care Act subsidies for some immigrants.",
+      "slant": [
+        "The Post leads with the good news for progressive policies: lower drug prices from the Inflation Reduction Act of 2022 and higher minimum wages.",
+        "Then comes Trump’s 2025 law, which the Post says will “strip support for Affordable Care Act coverage from thousands of eligible immigrants.” The word “strip” makes a change in eligibility sound like a seizure.",
+        "The article explains the Medicaid requirement, noting that work, volunteering, school and job training all count, which is useful context.",
+        "It does not quote anyone explaining why Congress passed the Medicaid or subsidy changes, while its only quoted source on the subsidy change is the National Immigration Law Center, an advocacy group. This is a relatively mild case of slant, and it was read in full as republished by The Seattle Times because the original Washington Post page could not be loaded."
+      ],
+      "callout_label": "What They Left Out / Massaged",
+      "callout_text": "The Post says Trump’s law will “strip support” from “eligible immigrants,” and relies on the National Immigration Law Center without including the administration’s or Republicans’ rationale.",
+      "image": "stories/2027-01-02/new-laws.svg",
+      "image_alt": "Editorial illustration of a calendar beside a prescription bottle"
+    },
+    {
+      "headline": "How One Democrat Overcame Attacks on Transgender Issues",
+      "outlet": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+      "section": "Politics",
+      "published": "January 1, 2027",
+      "byline": "Lisa Lerer",
+      "slant_meter": 7,
+      "facts": "Sherrod Brown lost his Ohio Senate seat in 2024 and won a Senate race in 2026 after shifting discussions away from transgender issues and toward the economy. The New York Times reports that Brown told aides early on that he would not change his position on those issues.",
+      "slant": [
+        "The headline already gives Brown a heroic arc: “How One Democrat Overcame Attacks on Transgender Issues.”",
+        "The Times calls the 2024 Republican ads “a barrage of ads assailing his support for trans rights,” and elsewhere describes them as “anti-transgender attacks.” That language treats criticism of Brown’s positions as an attack on transgender people themselves.",
+        "Brown, by contrast, is the candidate who “would not demonize transgender people” and who redirected voters to the economy, “a topic far more central to voters.”",
+        "The Times does acknowledge that “trans issues remained unpopular with a majority of voters,” which complicates the flattering portrait. The full article was not accessible, so this analysis is based only on the headline, the Times’ summary and excerpts republished elsewhere."
+      ],
+      "callout_label": "The Big Slant",
+      "callout_text": "The Times labels Republican campaign ads “anti-transgender attacks,” while portraying Brown’s decision to change the subject as a focus on “a topic far more central to voters.”",
+      "image": "stories/2027-01-02/sherrod-brown.svg",
+      "image_alt": "Editorial illustration of campaign microphones and a podium"
+    }
+  ]
+}

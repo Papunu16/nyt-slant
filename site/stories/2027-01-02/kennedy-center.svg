@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a performing arts center marquee">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+  <g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M100 100H540V165H100Z" fill="#1d3348"/><path d="M150 165L160 310H240L220 165M490 165L480 310H400L420 165" fill="#9fb3c8"/><path d="M100 310H540"/><path d="M320 15L335 48L370 52L344 75L351 100L320 84L289 100L296 75L270 52L305 48Z" fill="#dc2626" stroke="#dc2626"/><path d="M310 175L290 220L335 240L305 295" stroke="#dc2626" stroke-width="9"/><circle cx="150" cy="132" r="9"/><circle cx="235" cy="132" r="9"/><circle cx="320" cy="132" r="9"/><circle cx="405" cy="132" r="9"/><circle cx="490" cy="132" r="9"/></g>
+</svg>

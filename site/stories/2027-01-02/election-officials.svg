@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a ballot box and a ballot">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#4f7fa6"/>
+  <g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><rect x="180" y="160" width="280" height="150" rx="6" fill="#1d3348"/><path d="M250 185H390" stroke="#121214" stroke-width="12"/><path d="M260 175L275 45H410L390 175" fill="#f3f1ec"/><path d="M305 110L330 135L375 80" stroke="#dc2626" stroke-width="10"/><path d="M180 215H460" stroke="#9fb3c8"/><path d="M100 310H540"/></g>
+</svg>

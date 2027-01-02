@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of prison bars and an open gate">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#4f7fa6"/>
+  <g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M140 45H500V310H140Z" fill="#1d3348"/><path d="M170 45V310M220 45V310" stroke="#9fb3c8"/><path d="M420 45V310M470 45V310" stroke="#9fb3c8"/><path d="M270 60L385 90V330L270 300Z" fill="#121214"/><path d="M310 75V310M345 82V318" stroke="#f3f1ec"/><path d="M360 185H365" stroke="#dc2626" stroke-width="12"/><path d="M90 310H550"/></g>
+</svg>

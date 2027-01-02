@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a legal memorandum and a magnifying glass">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+  <g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M155 45H410V310H155Z" fill="#1d3348"/><path d="M190 90H370M190 130H370M190 170H300M190 210H280M190 250H280"/><circle cx="395" cy="190" r="75" fill="#121214" stroke="#9fb3c8" stroke-width="12"/><path d="M450 245L525 315" stroke="#dc2626" stroke-width="20"/><path d="M370 190H420" stroke="#dc2626" stroke-width="9"/></g>
+</svg>

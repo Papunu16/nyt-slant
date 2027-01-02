@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of an intelligence document beside a warning symbol">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+  <g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M145 45H330L380 95V310H145Z" fill="#1d3348"/><path d="M330 45V95H380M180 125H340M180 165H340M180 205H290"/><path d="M180 250H330" stroke="#9fb3c8"/><path d="M455 115L565 305H345Z" fill="#121214"/><path d="M455 175V240" stroke="#dc2626" stroke-width="12"/><circle cx="455" cy="275" r="6" fill="#dc2626" stroke="#dc2626"/></g>
+</svg>

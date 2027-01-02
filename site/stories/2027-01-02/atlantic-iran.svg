@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of an aircraft above a target">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#b91c1c"/>
+  <g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><circle cx="430" cy="190" r="115" fill="#1d3348"/><circle cx="430" cy="190" r="70"/><circle cx="430" cy="190" r="25" fill="#dc2626" stroke="#dc2626"/><path d="M430 50V95M430 285V330M290 190H335M525 190H570"/><g transform="rotate(-20 190 140)"><path d="M75 140Q75 122 110 122H265Q300 140 265 158H110Q75 158 75 140Z" fill="#9fb3c8"/><path d="M160 122L125 55H160L225 122M160 158L125 225H160L225 158M105 122L85 90H70L75 140L70 190H85L105 158" fill="#9fb3c8"/></g></g>
+</svg>

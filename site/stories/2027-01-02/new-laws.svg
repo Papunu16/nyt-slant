@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Editorial illustration of a calendar beside a prescription bottle">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="10" y="10" width="620" height="340" fill="none" stroke="#3a3a40" stroke-width="2"/>
+  <rect x="10" y="10" width="8" height="340" fill="#4f7fa6"/>
+  <g fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><rect x="125" y="65" width="230" height="240" rx="8" fill="#1d3348"/><path d="M125 125H355M180 40V90M300 40V90"/><path d="M165 165H195M225 165H255M285 165H315M165 215H195M225 215H255M285 215H315M165 265H195M225 265H255" stroke="#9fb3c8"/><rect x="400" y="120" width="130" height="185" rx="15" fill="#121214"/><rect x="390" y="75" width="150" height="48" rx="6" fill="#9fb3c8"/><path d="M465 165V255M420 210H510" stroke="#dc2626" stroke-width="14"/></g>
+</svg>
